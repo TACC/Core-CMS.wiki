@@ -5,6 +5,7 @@
     - …
 - Instructions
     - [[Test CMS Changes]]
+    - [[Add CMS Page Using Template]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
 - Proposals
