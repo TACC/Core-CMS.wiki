@@ -2,30 +2,34 @@
 
 # Via Local CMS Docker Image on Local Standalone CMS
 
-0. Stop (i.e. bring `down`) the docker containers.
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS/blob/main/README.md).
-2. Checkout relevant branch.
-3. Run command `npm run build`.
-4. Start (i.e. bring `up`) the docker containers.
+1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
+1. Checkout relevant branch.
+1. Run command `npm run build`.
+1. Start (i.e. bring `up`) the docker containers.
 
 # Via Remote CMS Docker Image on Local Standalone CMS
 
-> These steps have not been thoroughly verified.
+> __Warning__: These steps have __not__ been thoroughly verified.
 
-0. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS).
+1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
-2. Checkout relevant branch.
-3. Delete `/static` directory.
-4. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
-5. Start (i.e. re-`build` and bring `up`) the docker containers.
+1. Checkout relevant branch.
+1. Delete `/static` directory.
+1. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
+1. Rebuild the CMS docker container.
+1. Start (i.e. bring `up`) the docker containers.
+1. In the CMS container, run `python manage.py collectstatic --no-input`.
 
 # Via Remote CMS Docker Image on Local Portal (with CMS)
 
-> These steps have not been thoroughly verified.
+> __Warning__: These steps have __not__ been thoroughly verified.
 
-0. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
+1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
-2. Checkout relevant branch.
-3. Delete `/server/cms/static` directory.
-4. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
-5. Start (i.e. re-`build` and bring `up`) the docker containers.
+1. Checkout relevant branch.
+1. Delete `/server/cms/static` directory.
+1. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
+1. Rebuild the CMS docker container.
+1. Start (i.e. bring `up`) the docker containers.
+1. In the CMS container, run `python manage.py collectstatic --no-input`.
