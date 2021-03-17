@@ -26,6 +26,6 @@
 0. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
 2. Checkout relevant branch.
-3. Delete `/static` directory.
+3. Delete `/server/cms/static` directory.
 4. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
 5. Start (i.e. re-`build` and bring `up`) the docker containers.
