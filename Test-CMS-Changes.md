@@ -1,5 +1,3 @@
-> **Draft**: These instructions are a bare-bones unpolished set of steps that point to some available resources.
-
 # Via Local CMS Docker Image on Local Standalone CMS
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS/blob/main/README.md).
