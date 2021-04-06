@@ -15,7 +15,7 @@
 1. Checkout relevant branch.
 1. Delete `/static` directory.
 1. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
-1. Rebuild the CMS docker container.
+1. [Rebuild the `cms` docker container _without cache_][rebuild-container].
 1. Start (i.e. bring `up`) the docker containers.
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
 
@@ -28,6 +28,8 @@
 1. Checkout relevant branch.
 1. Delete `/server/cms/static` directory.
 1. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
-1. Rebuild the CMS docker container.
+1. [Rebuild the `cms` docker container _without cache_][rebuild-container].
 1. Start (i.e. bring `up`) the docker containers.
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
+
+[rebuild-container]: https://stackoverflow.com/a/50802581/11817077
