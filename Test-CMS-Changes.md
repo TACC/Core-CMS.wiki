@@ -11,7 +11,7 @@
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
 1. Checkout relevant branch.¹
-1. Delete CMS local `static` directory __and__ all local `build` directories.²
+1. Delete local CMS `static` directory __and__ all local `build` directories.²
 
     <details><summary>Steps</summary>
 
@@ -61,7 +61,7 @@
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
 1. Checkout relevant branch.¹
-1. Delete CMS local `static` directory __and__ all local `build` directories.²
+1. Delete local CMS `static` directory.²
 
     <details><summary>Steps</summary>
 
