@@ -10,6 +10,7 @@
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
+1. Ensure CMS secrets are up to date and accurate.
 1. Checkout relevant branch.¹
 1. Delete local CMS `static` directory __and__ all local `build` directories.²
 
@@ -29,12 +30,11 @@
 
     1. `docker-compose build --no-cache cms` (beware of `-f`)³
     1. `docker-compose up --force-recreate --no-deps -d cms` (beware of `-f`)³
-    1. Start (i.e. bring `up`) the docker containers.
-    1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 
     </details>
 
 1. Start (i.e. bring `up`) the docker containers.
+1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
 
 <details><summary>Footnotes</summary>
@@ -61,6 +61,7 @@
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
 1. Checkout relevant branch.¹
+1. Ensure CMS secrets are up to date and accurate.
 1. Delete local CMS `static` directory.²
 
     <details><summary>Steps</summary>
@@ -72,9 +73,15 @@
 
 1. In the relevant `docker-compose` config file, update the `services`:`cms`:`image` value to a provided docker image tag.
 1. [Rebuild the `cms` docker container _without cache_][rebuild-container].
+
+    <details><summary>Steps</summary>
+
+    1. `docker-compose  -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms`
+
+    </details>
+
 1. Start (i.e. bring `up`) the docker containers.
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
-
 
 <details><summary>Footnotes</summary>
 
