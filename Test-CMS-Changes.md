@@ -76,7 +76,9 @@
 
     <details><summary>Steps</summary>
 
-    1. `docker-compose  -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms`
+    ```
+    docker-compose  -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms
+    ```
 
     </details>
 
