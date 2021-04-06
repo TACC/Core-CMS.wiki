@@ -37,30 +37,13 @@
 1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
 
-<details><summary>Footnotes</summary>
-
-1. Which branch?
-    - For testing changes to *any files __except__ `secrets.py`*, checkout `main` as a precaution to avoid an inaccurate test.
-      > The files to test _should_ come from the image, not your local machine. If you have locally checked out `main`, and any files in the docker are _unintentionally_ synced from your local environment to the docker, then they are the _wrong_ files, thus more likely to cause a test failure.
-    - For testing changes to *`secrets.py`*, checkout relevant branch __and__ edit `volumes` in relevant `docker-compose` files to sync the `secrets.py` file:
-
-      ```
-            - ${PWD}/taccsite_cms/secrets.py:/code/taccsite_cms/secrets.py
-      ```
-
-2. Why delete? To be sure that any static files in the CMS docker container originate from the image and were not synced from your local environment.
-3. Do __*NOT*__ use `-f docker-compose.dev.yml` (nor `docker-compose.custom.yml` based on `docker-compose.dev.yml`), because the `- .:/code` entry for `volumes` will overwrite the containers files originating from the image.
-4. The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
-
-</details>
-
 # Via Remote CMS Docker Image on Local Portal (with CMS)
 
 > __Warning__: These steps have __not__ been thoroughly verified.
 
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
-1. Checkout relevant branch.¹
+1. Checkout relevant branch.⁵
 1. Ensure CMS secrets are up to date and accurate.
 1. Delete local CMS `static` directory.²
 
@@ -83,14 +66,28 @@
     </details>
 
 1. Start (i.e. bring `up`) the docker containers.
+1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
+
+---
 
 <details><summary>Footnotes</summary>
 
-1. So that the CMS test is against the correct Portal code:
+1. Which branch?
+    - For testing changes to *any files __except__ `secrets.py`*, checkout `main` as a precaution to avoid an inaccurate test.
+      > The files to test _should_ come from the image, not your local machine. If you have locally checked out `main`, and any files in the docker are _unintentionally_ synced from your local environment to the docker, then they are the _wrong_ files, thus more likely to cause a test failure.
+    - For testing changes to *`secrets.py`*, checkout relevant branch __and__ edit `volumes` in relevant `docker-compose` files to sync the `secrets.py` file:
+
+      ```
+            - ${PWD}/taccsite_cms/secrets.py:/code/taccsite_cms/secrets.py
+      ```
+
+2. Why delete? To be sure that any static files in the CMS docker container originate from the image and were not synced from your local environment.
+3. Do __*NOT*__ use `-f docker-compose.dev.yml` (nor `docker-compose.custom.yml` based on `docker-compose.dev.yml`), because the `- .:/code` entry for `volumes` will overwrite the containers files originating from the image.
+4. The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
+5. So that the CMS test is against the correct Portal code:
     - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
     - _If_ the CMS branch does __not__ have an accompanying Portal branch, _then_ checkout `main`.
-2. Why delete? To be sure that any static files in the CMS docker container originate from the image and were not synced from your local environment.
 
 </details>
 
