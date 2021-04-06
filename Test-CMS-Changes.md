@@ -10,7 +10,7 @@
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
-1. Checkout `main` branch.¹
+1. Checkout relevant branch.¹
 1. Delete CMS local `static` directory __and__ all local `build` directories.²
 
     <details><summary>Steps</summary>
@@ -39,7 +39,15 @@
 
 <details><summary>Footnotes</summary>
 
-1. Why `main` (not the branch to test)? Because the files to test _should_ come from the image, not your local machine. If you have locally checked out `main`, and any files in the docker are _unintentionally_ synced from your local environment to the docker, then they are the _wrong_ files, thus more likely to cause a test failure.
+1. Which branch?
+    - For testing changes to *any files __except__ `secrets.py`*, checkout `main` as a precaution to avoid an inaccurate test.
+      > The files to test _should_ come from the image, not your local machine. If you have locally checked out `main`, and any files in the docker are _unintentionally_ synced from your local environment to the docker, then they are the _wrong_ files, thus more likely to cause a test failure.
+    - For testing changes to *`secrets.py`*, checkout relevant branch __and__ edit `volumes` in relevant `docker-compose` files to sync the `secrets.py` file:
+
+      ```
+            - ${PWD}/taccsite_cms/secrets.py:/code/taccsite_cms/secrets.py
+      ```
+
 2. Why delete? To be sure that any static files in the CMS docker container originate from the image and were not synced from your local environment.
 3. Do __*NOT*__ use `-f docker-compose.dev.yml` (nor `docker-compose.custom.yml` based on `docker-compose.dev.yml`), because the `- .:/code` entry for `volumes` will overwrite the containers files originating from the image.
 4. The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
