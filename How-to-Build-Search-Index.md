@@ -9,7 +9,7 @@ Site search requires an index of content available to search.
 1. Login to docker shell:
 
     ```
-    docker exec -it core_portal_cms /bin/bash
+    docker exec -it core_cms /bin/bash
     ```
 
 2. Index all searchable content:
