@@ -6,6 +6,7 @@
 - Instructions
     - [[Test CMS Changes]]
     - [[Add CMS Page Using Template]]
+    - [[How to Build Search Index]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
 - Proposals
