@@ -47,7 +47,7 @@
 
     2. Create New Symlink Directories
         ```
-        ln -s __PATH_TO_LOCAL_CORE_CMS__/taccsite_cms/templates __PATH_TO_LOCAL_CORE_PORTAL__/server/cms/taccsite_cms/templates
+        ln -s __PATH_TO_LOCAL_CORE_CMS__/taccsite_cms __PATH_TO_LOCAL_CORE_PORTAL__/server/cms/taccsite_cms
         ln -s __PATH_TO_LOCAL_CORE_CMS__/taccsite_custom __PATH_TO_LOCAL_CORE_PORTAL__/server/cms/taccsite_custom
         ```
         > You may add more symlinks if you need to edit more files than these sync.
