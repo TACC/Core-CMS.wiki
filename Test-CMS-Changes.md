@@ -1,3 +1,7 @@
+# Via Remote CMS Docker Image on Remote Server
+
+1. Deploy branch on available development server for the relevant project.
+
 # Via Local CMS Docker Image on Local Standalone CMS
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS/blob/main/README.md).
