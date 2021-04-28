@@ -8,7 +8,7 @@
 1. Run command `npm run build`.
 1. (If building from a different CMS image) Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
 
-    <details><summary>Steps to Choose</summary>
+    <details><summary>Commands to Run</summary>
 
     - If you *did* change CMS image:³
         1. `docker-compose build --no-cache cms`
