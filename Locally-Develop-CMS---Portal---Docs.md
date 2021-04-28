@@ -14,8 +14,8 @@
         1. `docker-compose build --no-cache cms`
         2. `docker-compose up --force-recreate --no-deps -d cms`
     - If you *did __not__* change CMS image:
-        1. `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml build --no-cache cms`
-        2. `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms`
+        1. `docker-compose -f server/conf/docker/docker-compose.custom.yml build --no-cache cms`
+        2. `docker-compose -f server/conf/docker/docker-compose.custom.yml up --force-recreate --no-deps -d cms`
 
     > The `make stop` and `make start` commands are not adequate.
 
