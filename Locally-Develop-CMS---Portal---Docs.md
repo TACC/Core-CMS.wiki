@@ -35,19 +35,7 @@
     - `_LDAP_ENABLED = False` (or you will be unable to login to Portal)
 
 1. Checkout relevant branch.⁵
-1. In the relevant `docker-compose` config file, add to the `services`:`cms`:`volumes` directories to sync beyond `static` and `media`.
-
-    <details><summary>Volumes to Add</summary>
-
-    ```
-          - ../../cms/taccsite_cms/templates:/code/taccsite_cms/templates
-          - ../../cms/taccsite_custom:/code/taccsite_custom
-    ```
-    > You may add more volumes if you need to edit more files than these sync.
-
-    </details>
-
-1. Add symlinks to CMS content:
+1. Add symlinks in Portal to sync local CMS content:
 
     <details><summary>Symlinks to Create</summary>
 
@@ -65,6 +53,31 @@
         > You may add more symlinks if you need to edit more files than these sync.
 
     </details>
+
+1. Update the relevant `docker-compose` config file to sync local CMS content:
+
+    <details><summary>Volumes to Add to CMS</summary>
+
+    Add these to `services`:`cms`:`volumes`:
+    ```
+          - ../../cms/taccsite_cms/templates:/code/taccsite_cms/templates
+          - ../../cms/taccsite_custom:/code/taccsite_custom
+    ```
+    > This syncs templates static assets and source files.
+
+    </details>
+    <details><summary>Volumes to Add to Nginx</summary>
+
+    Add these to `services`:`nginx`:`volumes`:
+    ```
+          - ../../cms/static:/srv/www/portal/server/cms/static
+          - ../../cms/static:/srv/www/portal/server/cms/media
+    ```
+    > This ensures that Nginx container has actual directory contents, not a broken symlink.
+
+    </details>
+
+    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
 
 1. Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
 
