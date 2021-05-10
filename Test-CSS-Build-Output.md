@@ -33,7 +33,7 @@
 1. __Confirm there is *no* error output.__
 1. Overwrite previously copied built CSS with copy of newly built CSS:\*†
     - `rsync -a --delete taccsite_cms/static/site_cms/css/build/ taccsite_cms/static/site_cms/css/build.test/`
-    - `rsync -a --delete taccsite_custom/the-project/static/frontera-cms/css/build/ taccsite_custom/the-project/static/the-project/css/build.test/`
+    - `rsync -a --delete taccsite_custom/the-project/static/the-project/css/build/ taccsite_custom/the-project/static/the-project/css/build.test/`
 1. Review diff of `build.test/`'s files in working directory to staging/index.
     - `git diff`
 1. Ensure only _expected differences_‡ appear.
