@@ -22,7 +22,7 @@
 1. Add/stage the new `build.test` directories (so you can compare them when they change):
     1. `git add taccsite_cms/static/site_cms/css/build.test`
     2. `cd taccsite_custom`
-    3. `git add relevant-project/static/relevant-project/css/build.test`
+    3. `git add the-project/static/the-project/css/build.test`
     4. `cd ../`
 1. Checkout `quick/simplify-css-processing`.
     - `git checkout quick/simplify-css-processing`
