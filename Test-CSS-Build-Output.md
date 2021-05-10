@@ -1,10 +1,12 @@
-# Steps Overview
+# Steps
+
+## Overview
 
 1. Build Core and relevant project CSS on `main` (using its submodule commit).
 1. Build Core and relevant project CSS on relevant branch to test (using its submodule commit). 
 1. Confirm that built files have no unexpected difference.
 
-# Detailed Steps
+## Unabridged
 
 1. Checkout `main`:
     - `git checkout main`
@@ -34,11 +36,10 @@
     - `rsync -a --delete taccsite_custom/frontera-cms/static/frontera-cms/css/build/ taccsite_custom/frontera-cms/static/frontera-cms/css/build.test/`
 1. Review diff of `build.test/`'s files in working directory to staging/index.
     - `git diff`
-1. Ensure only "Expected Differences" appear.
+1. Ensure only _expected differences_‡ appear.
 
 > \* This is done so you can later compare the changes between built files on two branches using `git diff` (n.b. you copy the `build` directory so it can be tracked with Git _because the `build` directory is ignored by Git_).
+>
 > † [Use `rsync` to avoid OSX `cp` issues.](https://stackoverflow.com/a/53349667/11817077)
-
-# Expected Differences
-
-Refer to the PR or issue which linked you to this guide.
+>
+> ‡ Refer to the PR or issue which linked you to this guide.
