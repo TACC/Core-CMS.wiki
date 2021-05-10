@@ -8,6 +8,7 @@
     - [[Add CMS Page Using Template]]
     - [[How to Build Search Index]]
     - [[Locally Develop CMS + Portal + Docs]]
+    - [[Test CSS Build Output]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
 - Proposals
