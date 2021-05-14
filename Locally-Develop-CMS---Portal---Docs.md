@@ -24,75 +24,6 @@
 1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
 
-## Portal
-
-1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal) in which you know how to develop.
-1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
-1. Ensure relevant CMS secrets are up to date and accurate.
-1. Ensure specific CMS secrets are set as follows:
-
-    - `_PORTAL = True` (so the CMS knows it is hosted with a Portal)
-    - `_LDAP_ENABLED = False` (or you will be unable to login to Portal)
-
-1. Checkout relevant branch.⁵
-1. Add symlinks in Portal to sync local CMS content:
-
-    <details><summary>Symlinks to Create</summary>
-
-    1. Replace Auto-Generated Directories with Symlinks
-        ```
-        ln -Fs __PATH_TO_LOCAL_CORE_CMS__/static __PATH_TO_LOCAL_CORE_PORTAL__/server/cms/static
-        ```
-        > Do not replace the `media/` directory, because that is tied to the Portal's CMS database, which these instructions do not describe how to sync.
-
-    2. Create New Symlink Directories
-        ```
-        ln -s __PATH_TO_LOCAL_CORE_CMS__/taccsite_cms __PATH_TO_LOCAL_CORE_PORTAL__/server/cms/taccsite_cms
-        ln -s __PATH_TO_LOCAL_CORE_CMS__/taccsite_custom __PATH_TO_LOCAL_CORE_PORTAL__/server/cms/taccsite_custom
-        ```
-        > You may add more symlinks if you need to edit more files than these sync.
-
-    </details>
-
-1. Update the relevant `docker-compose` config file to sync local CMS content:
-
-    <details><summary>Volumes to Add to CMS</summary>
-
-    Add these to `services`:`cms`:`volumes`:
-    ```
-          - ../../cms/taccsite_cms/templates:/code/taccsite_cms/templates
-          - ../../cms/taccsite_custom:/code/taccsite_custom
-    ```
-    > This syncs templates static assets and source files.
-
-    </details>
-    <details><summary>Volumes to Add to Nginx</summary>
-
-    Add these to `services`:`nginx`:`volumes`:
-    ```
-          - ../../cms/static:/srv/www/portal/server/cms/static
-          - ../../cms/static:/srv/www/portal/server/cms/media
-    ```
-    > This ensures that Nginx container has actual directory contents, not a broken symlink.
-
-    </details>
-
-    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
-
-1. Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
-
-    <details><summary>Commands to Run</summary>
-
-    1. `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml build --no-cache cms`
-    2. `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms`
-
-    > The `make stop` and `make start` commands are not adequate.
-
-    </details>
-
-1. Start (i.e. bring `up`) the docker containers.
-1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
-
 ## Docs
 
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
@@ -121,5 +52,74 @@
 > ⁵ So that the CMS test is against the correct Portal code:
 >     - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
 >     - _If_ the CMS branch does __not__ have an accompanying Portal branch, _then_ checkout `main`.
+
+## Portal
+
+1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal) in which you know how to develop.
+1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
+1. Ensure relevant CMS secrets are up to date and accurate.
+1. Ensure specific CMS secrets are set as follows:
+
+    - `_PORTAL = True` (so the CMS knows it is hosted with a Portal)
+    - `_LDAP_ENABLED = False` (or you will be unable to login to Portal)
+
+1. Checkout relevant branch.⁵
+1. Add symlink in Portal to sync local stand-alone CMS content:
+
+    <details><summary>Symlinks to Create</summary>
+
+    1. Replace Directory of Volume Mounts with Symlink to Stand-Alone CMS
+        ```
+        rm -rf __PATH_TO_LOCAL_CORE_PORTAL__/server/cms
+        ln -s __PATH_TO_LOCAL_CORE_CMS__ __PATH_TO_LOCAL_CORE_PORTAL__/server/cms-standalone
+        ```
+
+    1. Replace Directory / Volume Mounts with Symlink to Stand-Alone Docs Output
+        ```
+        rm -rf __PATH_TO_LOCAL_CORE_PORTAL__/server/docs
+        ln -s __PATH_TO_LOCAL_DOCS_REPO__/site __PATH_TO_LOCAL_CORE_PORTAL__/server/docs
+        ```
+
+    </details>
+
+1. Update the relevant `docker-compose` config file to sync local stand-alone CMS content:
+
+    <details><summary>Volumes to Add to CMS</summary>
+
+    Add these to __the top of__ `services`:`cms`:`volumes`:
+    ```
+          - ../../cms-standalone:/code
+          - ../../cms-on-portal/media:/code/media
+    ```
+    > Adding to the top ensures that the secrets volume below overrides the volumes we add. This is desirable because the Portal's CMS secrets connect to the appropriate and available Portal CMS database (the stand-alone CMS's database is not accessible from the Portal).
+
+    </details>
+    <details><summary>Volumes to Add to Nginx</summary>
+
+    Add these to `services`:`nginx`:`volumes`:
+    ```
+          - ../../cms-standalone/static:/srv/www/portal/server/cms/static
+          - ../../cms-on-portal/media:/srv/www/portal/server/cms/media
+    ```
+    > This ensures that Nginx container has actual directory contents, not a broken symlink.
+
+    </details>
+
+    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
+
+1. Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
+
+    <details><summary>Commands to Run</summary>
+
+    ```
+    docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms
+    ```
+
+    > The `make stop` and `make start` commands are not adequate.
+
+    </details>
+
+1. Start (i.e. bring `up`) the docker containers.
+1. (If `cms` service has error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 
 [rebuild-container]: https://stackoverflow.com/a/50802581/11817077
