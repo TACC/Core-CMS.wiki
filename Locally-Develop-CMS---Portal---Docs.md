@@ -67,7 +67,7 @@
     1. Replace Directory / Volume Mounts with Symlink to Stand-Alone Docs Output
         ```
         rm -rf __PATH_TO_LOCAL_CORE_PORTAL__/server/docs
-        ln -s __PATH_TO_LOCAL_DOCS_REPO__/site __PATH_TO_LOCAL_CORE_PORTAL__/server/docs
+        ln -s __PATH_TO_LOCAL_DOCS_REPO__/site __PATH_TO_LOCAL_CORE_PORTAL__/server/docs-standalone
         ```
 
     </details>
@@ -90,6 +90,7 @@
     ```
           - ../../cms-standalone/static:/srv/www/portal/server/cms/static
           - ../../cms-on-portal/media:/srv/www/portal/server/cms/media
+          - ../../docs-standalone:/srv/www/portal/server/docs
     ```
     > This ensures that Nginx container has actual directory contents, not a broken symlink.
 
