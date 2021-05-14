@@ -43,16 +43,6 @@
 
     > \* The environment can be your local machine, a `venv`, or a Docker container if that is possible with the repo.
 
-## Footnotes
-
-> ³ __Warning__: _If_ you `-f docker-compose...yml`, _then_ the (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
-> 
-> ⁴ The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
-> 
-> ⁵ So that the CMS test is against the correct Portal code:
->     - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
->     - _If_ the CMS branch does __not__ have an accompanying Portal branch, _then_ checkout `main`.
-
 ## Portal
 
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal) in which you know how to develop.
@@ -121,5 +111,15 @@
 
 1. Start (i.e. bring `up`) the docker containers.
 1. (If `cms` service has error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
+
+## Footnotes
+
+> ³ __Warning__: _If_ you `-f docker-compose...yml`, _then_ the (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
+> 
+> ⁴ The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
+> 
+> ⁵ So that the CMS test is against the correct Portal code:
+>     - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
+>     - _If_ the CMS branch does __not__ have an accompanying Portal branch, _then_ checkout `main`.
 
 [rebuild-container]: https://stackoverflow.com/a/50802581/11817077
