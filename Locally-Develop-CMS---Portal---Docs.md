@@ -66,14 +66,14 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     1. Replace Directory of Volume Mounts with Symlink to Stand-Alone CMS
         ```
-        rm -rf __PATH_TO_LOCAL_CORE_PORTAL__/server/cms
-        ln -s __PATH_TO_LOCAL_CORE_CMS__ __PATH_TO_LOCAL_CORE_PORTAL__/server/cms-standalone
+        rm -rf $(__PATH_TO_LOCAL_CORE_PORTAL__)/server/cms
+        ln -s $(__PATH_TO_LOCAL_CORE_CMS__) $(__PATH_TO_LOCAL_CORE_PORTAL__)/server/cms-standalone
         ```
 
     1. Replace Directory / Volume Mounts with Symlink to Stand-Alone Docs Output
         ```
-        rm -rf __PATH_TO_LOCAL_CORE_PORTAL__/server/docs
-        ln -s __PATH_TO_LOCAL_DOCS_REPO__/site __PATH_TO_LOCAL_CORE_PORTAL__/server/docs-standalone
+        rm -rf $(__PATH_TO_LOCAL_CORE_PORTAL__)/server/docs
+        ln -s $(__PATH_TO_LOCAL_DOCS_REPO__)/site $(__PATH_TO_LOCAL_CORE_PORTAL__)/server/docs-standalone
         ```
 
     </details>
