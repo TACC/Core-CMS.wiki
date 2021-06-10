@@ -3,26 +3,32 @@
 ## CMS
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS) in which you know how to develop.
-1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
 1. Checkout relevant branch.⁵
 1. Run command `npm run build`.
-1. (If building from a different CMS image) Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
+
+### If You Did _Not_ Use a Custom Docker Compose File, Then Do So
+
+If you used `make build` and `make start`, you are using a docker compose file with container name(s) that will conflict with Portal.
+
+1. Copy `docker-compose.dev.yml` as `docker-compose.custom.yml`.
+1. In the `docker-compose.custom.yml` file, replace "core_cms_postgres" with "sad_core_cms_postgres".
+1. (If no `taccsite_cms/settings.py` file) Copy `taccsite_cms/default_settings.py` as `taccsite_cms/settings.py`.
+1. In the `taccsite_cms/settings.py` file, replace "core_cms_postgres" with "sad_core_cms_postgres".
+1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
+1. Rebuild the `cms` docker container using custom docker compose file.
 
     <details><summary>Commands to Run</summary>
 
-    - If you *did* change CMS image:³
-        1. `docker-compose build --no-cache cms`
-        2. `docker-compose up --force-recreate --no-deps -d cms`
-    - If you *did __not__* change CMS image:
+    - If building from a _different_ CMS image, then rebuild _without cache_ ([source][rebuild-container]):
         1. `docker-compose -f docker-compose.custom.yml build --no-cache cms`
         2. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d cms`
-
-    > The `make stop` and `make start` commands are not adequate.
+    - If building from the _same_ CMS image, then you may simply restart containers:
+        1. `docker-compose -f docker-compose.custom.yml up`
 
     </details>
-1. Start (i.e. bring `up`) the docker containers.
+1. In the CMS container, collect static assets.³
 1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
-1. In the CMS container, run `python manage.py collectstatic --no-input`.
+1. (If building assets locally) In the CMS container, run `python manage.py collectstatic --no-input`.
 
 ## Docs
 
@@ -115,7 +121,7 @@
 
 ## Footnotes
 
-> ³ __Warning__: _If_ you `-f docker-compose...yml`, _then_ the (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
+> ³ When you rebuild, the Node build output may be absent (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
 > 
 > ⁴ The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
 > 
