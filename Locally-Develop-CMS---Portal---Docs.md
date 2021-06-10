@@ -126,7 +126,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 > ⁴ The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
 > 
 > ⁵ So that the CMS test is against the correct Portal code:
->     - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
->     - _If_ the CMS branch does __not__ have an accompanying Portal branch, _then_ checkout `main`.
+> - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
+> - _If_ the CMS branch does __not__ have an accompanying Portal branch, _then_ checkout `main`.
 
 [rebuild-container]: https://stackoverflow.com/a/50802581/11817077
