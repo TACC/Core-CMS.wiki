@@ -85,9 +85,9 @@ If you used `make build` and `make start`, you are using a docker compose file w
     Add these to __the top of__ `services`:`cms`:`volumes`:
     ```
           - ../../cms-standalone:/code
-          - ../../cms/media:/code/media
     ```
     > Adding to the top ensures that the secrets volume below overrides the volumes we add. This is desirable because the Portal's CMS secrets connect to the appropriate and available Portal CMS database (the stand-alone CMS's database is not accessible from the Portal).
+    > Do not add a `- ../../cms-standalone/media:/code/media`, because... (I forgot).
 
     </details>
     <details><summary>Volumes to Add to Nginx</summary>
