@@ -47,7 +47,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 1. In the environment\*, run `mkdocs build`.
 
-    > \* The environment can be your local machine, a `venv`, or a Docker container if that is possible with the repo.
+    > \* The environment can be your local machine, a `venv`, or a Docker container. Instructions are not provided.
 
 ## Portal
 
