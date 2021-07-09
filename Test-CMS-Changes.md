@@ -87,7 +87,7 @@
       ```
 
 2. Why delete? To be sure that any static files in the CMS docker container originate from the image and were not synced from your local environment.
-3. Do __*NOT*__ use `-f docker-compose.dev.yml` (nor `docker-compose.custom.yml` based on `docker-compose.dev.yml`), because the `- .:/code` entry for `volumes` will overwrite the containers files originating from the image.
+3. __If__ you intend to test a remote image _**without** local modification_, __then__ do __not__ use `-f docker-compose.dev.yml` (nor `docker-compose.custom.yml` based on `docker-compose.dev.yml`), because the `- .:/code` entry for `volumes` will overwrite the containers files originating from the image.
 4. The first start _may_ hit a database contact error, `Name or service not known`. The second start should not.
 5. So that the CMS test is against the correct Portal code:
     - _If_ the CMS branch has an accompanying Portal branch, _then_ checkout that accompanying Portal branch.
