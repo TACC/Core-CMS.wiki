@@ -119,6 +119,16 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. Start (i.e. bring `up`) the docker containers.
 1. (If `cms` service has error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 
+## Troubleshooting
+
+<details><summary>CMS Container Error, <code>ModuleNotFoundError: No module named 'test_without_migrations'</code></summary>
+
+1. `docker exec -it core_portal_cms /bin/bash`
+    - `pip3 install --no-cache-dir -r requirements.txt`
+2. Follow Portal steps starting at 8 ("Rebuild the `cms` docker container...")
+
+</details>
+
 ## Footnotes
 
 > ³ When you rebuild, the Node build output may be absent (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
