@@ -32,6 +32,42 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 ## Docs
 
+### Method A
+
+> This method is newly documented, and may be unreliable or not streamlined.
+
+1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
+1. Checkout relevant branch.⁵
+1. Run `make build`.
+1. Copy the docker tag from the output:
+
+    <details><summary>Truncated Example Output</summary>
+
+    > `... taccwma/frontera-tech-docs:1234567 ...`
+
+    Where `1234567` is a string of characters.
+
+    </details>
+
+### Method B
+
+> This method is newly documented, and may be unreliable or not streamlined.
+
+1. Have an existing [Frontera_Docs](https://jenkins01.tacc.utexas.edu/job/Frontera_Docs/) build to use.
+1. Copy the docker tag from the build output:
+
+    <details><summary>Truncated Example Output</summary>
+
+    > `... taccwma/frontera-docs:1234567 ...`
+
+    Where `1234567` is a string of characters.
+
+    </details>
+
+### Method C
+
+> These steps may be unreliable, but perhaps only because of minor mistakes in the instructions.
+
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
 1. In the relevant `docker-compose` config file, disable in the `services`:`cms`:`volumes` directories __not__ to sync.
@@ -47,7 +83,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 1. In the environment\*, run `mkdocs build`.
 
-    > \* The environment can be your local machine, a `venv`, or a Docker container. Instructions are not provided.
+    > \* The environment can be your local machine, a `venv`, or a Docker container.
 
 ## Portal
 
@@ -87,7 +123,10 @@ If you used `make build` and `make start`, you are using a docker compose file w
           - ../../cms-standalone:/code
     ```
     > Adding to the top ensures that the secrets volume below overrides the volumes we add. This is desirable because the Portal's CMS secrets connect to the appropriate and available Portal CMS database (the stand-alone CMS's database is not accessible from the Portal).
+
     > Do not add a `- ../../cms-standalone/media:/code/media`, because... (I forgot).
+
+    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
 
     </details>
     <details><summary>Volumes to Add to Nginx</summary>
@@ -100,9 +139,15 @@ If you used `make build` and `make start`, you are using a docker compose file w
     ```
     > This ensures that Nginx container has actual directory contents, not a broken symlink.
 
+    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
+
     </details>
 
-    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
+    <details><summary>(for "Docs" "Method A" and "Method B" only) Values to Change</summary>
+
+    Replace the `services`:`docs`:`image` with the one from "Docs" "Method A/B" step 4.
+
+    </details>
 
 1. Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
 
@@ -110,6 +155,18 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     ```
     docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d cms
+    ```
+
+    > The `make stop` and `make start` commands are not adequate.
+
+    </details>
+
+1. Rebuild the `docs` docker container _without cache_. ([source][rebuild-container])
+
+    <details><summary>Commands to Run</summary>
+
+    ```
+    docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d docs
     ```
 
     > The `make stop` and `make start` commands are not adequate.
