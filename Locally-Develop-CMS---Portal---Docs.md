@@ -39,7 +39,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
 1. Run `make build`.
-1. Copy the docker tag from the output:
+1. Save the docker tag from the output:
 
     <details><summary>Truncated Example Output</summary>
 
@@ -54,7 +54,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 > This method is newly documented, and may be unreliable or not streamlined.
 
 1. Have an existing [Frontera_Docs](https://jenkins01.tacc.utexas.edu/job/Frontera_Docs/) build to use.
-1. Copy the docker tag from the build output:
+1. Save the docker tag from the build output:
 
     <details><summary>Truncated Example Output</summary>
 
