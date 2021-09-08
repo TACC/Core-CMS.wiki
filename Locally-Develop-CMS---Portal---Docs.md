@@ -121,11 +121,14 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 ## Troubleshooting
 
-<details><summary>CMS Container Error, <code>ModuleNotFoundError: No module named 'test_without_migrations'</code></summary>
+<details><summary>Header Content Returns Server Error</summary>
 
-1. `docker exec -it core_portal_cms /bin/bash`
+1. Check CMS container logs.
+    - If you see `ModuleNotFoundError: No module named 'test_without_migrations'`, continue.
+    - If you see something else, then this document has no specific guidance.
+2. `docker exec -it core_portal_cms /bin/bash`
     - `pip3 install --no-cache-dir -r requirements.txt`
-2. Follow Portal steps starting at 8 ("Rebuild the `cms` docker container...")
+3. Follow Portal steps starting at 8 ("Rebuild the `cms` docker container...")
 
 </details>
 
