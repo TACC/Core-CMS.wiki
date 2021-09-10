@@ -178,6 +178,16 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 
+1. (might be necessary) (could be overkill) Rebuild the `nginx` docker container _without cache_. ([source][rebuild-container])
+
+    <details><summary>Commands to Run</summary>
+
+    ```
+    docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml up --force-recreate --no-deps -d nginx
+    ```
+
+    </details>
+
 1. Start (i.e. bring `up`) the docker containers.
 1. (If `cms` service has error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 
