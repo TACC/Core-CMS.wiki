@@ -38,6 +38,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
+1. __For each change__, follow the next steps:
 1. Run `make build`.
 1. Save the docker tag from the output:
 
@@ -48,11 +49,13 @@ If you used `make build` and `make start`, you are using a docker compose file w
     Where `1234567` is a string of characters.
 
     </details>
+1. Repeat "Portal" step 7 at "[…] Values to Change".
 
 ### Method B
 
 > This method is newly documented, and may be unreliable or not streamlined.
 
+1. __For each change__, follow the next steps:
 1. Have an existing [Frontera_Docs](https://jenkins01.tacc.utexas.edu/job/Frontera_Docs/) build to use.
 1. Save the docker tag from the build output:
 
@@ -63,10 +66,9 @@ If you used `make build` and `make start`, you are using a docker compose file w
     Where `1234567` is a string of characters.
 
     </details>
+1. Repeat "Portal" step 7 at "[…] Values to Change".
 
 ### Method C
-
-> These steps may be unreliable, but perhaps only because of minor mistakes in the instructions.
 
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
@@ -83,7 +85,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 1. In the environment\*, run `mkdocs build`.
 
-    > \* The environment can be your local machine, a `venv`, or a Docker container.
+    > \* The environment can be your local machine, a Python virtual environment, or a Docker container.
 
 ## Portal
 
