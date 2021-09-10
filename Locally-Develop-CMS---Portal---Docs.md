@@ -85,6 +85,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 
+1. __For each change__, follow the next steps:
 1. In the environment\*, run `mkdocs build`.
 
     > \* The environment can be your local machine (a Python virtual environment is recommended) or a running docker container (but the Docs docker container is closed after build is complete—last confirmed on 2021-08).
