@@ -200,11 +200,18 @@ If you used `make build` and `make start`, you are using a docker compose file w
     - If you see something else, then this document has no specific guidance.
 2. `docker exec -it core_portal_cms /bin/bash`
     - `pip3 install --no-cache-dir -r requirements.txt`
-3. Follow Portal steps:
-    - 8 ("Rebuild the `cms` docker container...")
-    - 10 ("... Rebuild the nginx docker container ...")
-    - 11 ("Start (i.e. bring `up`) the docker containers.")
-    - 12 ("(If `cms` service has error contacting database) ...")
+3. Restart the CMS service. Options:
+    - Run a command to restart the server\
+      _Untested! What command?_
+    - Restart the CMS Docker. Options:\
+      _Recently discovered by author._
+        - In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
+    - Follow these Portal steps:\
+      _Author has had limited success._
+        - 8 ("Rebuild the `cms` docker container...")
+        - 10 ("... Rebuild the nginx docker container ...")
+        - 11 ("Start (i.e. bring `up`) the docker containers.")
+        - 12 ("(If `cms` service has error contacting database) ...")
 
 </details>
 
