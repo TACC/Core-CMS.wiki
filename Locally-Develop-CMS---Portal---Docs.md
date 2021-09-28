@@ -204,7 +204,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
     1. Restart the CMS Docker. Methods:
         - ✓ In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
         - ⚠️ (untested) — `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart cms`
-    2. Restart the Nging service / Rebuild the Nginx container:
+    2. Restart the Nging service / Rebuild the Nginx container. Methods:
         - ✓ "Portal" step #10 ("... Rebuild the nginx docker container ...")
         - ⚠️ (untested) — `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart nginx`
 
