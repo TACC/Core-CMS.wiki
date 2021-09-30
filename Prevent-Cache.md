@@ -1,4 +1,4 @@
-1. Create a file `taccsite_cms/settings.py` (if you do not already have one).
+1. Create a file `taccsite_cms/settings_local.py` (if you do not already have one).
 2. In that file, add what you want from these options (and more, see docs).
 
     _Refer to [Django Cache Docs](https://docs.djangoproject.com/en/2.2/topics/cache/#dummy-caching-for-development) for [our version (find `Django`)](https://github.com/TACC/Core-CMS/blob/main/requirements.txt)._
