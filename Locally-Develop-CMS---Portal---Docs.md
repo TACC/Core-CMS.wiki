@@ -193,20 +193,28 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 ## Troubleshooting
 
-<details><summary>Header Content Returns Server Error</summary>
+<details><summary>Header Content Load Returns Server Error</summary>
+
+The CMS service has likely crashed.
 
 1. Check CMS container logs.
     - If you see `ModuleNotFoundError: No module named 'test_without_migrations'`, then continue to next step.
+    - If you see `ModuleNotFoundError: No module named 'some_module.you_know_exists'`, then check `settings.py` for syntax error within `INSTALLED_APPS`.
     - If you see something else, then this document has no specific guidance.
 2. `docker exec -it core_portal_cms /bin/bash`
     - `pip3 install --no-cache-dir -r requirements.txt`
-3. Restart the CMS and Nginx:
-    1. Restart the CMS Docker. Methods:
-        - In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
-        - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart cms`
-    2. Restart the Nging service / Rebuild the Nginx container. Methods:
-        - In Docker Desktop's Dashboard, in the `core_portal_nginx`, click "↻" button.
-        - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart nginx`
+3. Restart the CMS service. Methods:
+    - In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
+    - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart cms`
+
+</details>
+<details><summary>The <code>cep.dev</code> URL Returns Server Error</summary>
+
+The Nginx service has likely crashed.
+
+1. Restart the Nginx service:
+    - In Docker Desktop's Dashboard, in the `core_portal_nginx`, click "↻" button.
+    - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart nginx`
 
 </details>
 
