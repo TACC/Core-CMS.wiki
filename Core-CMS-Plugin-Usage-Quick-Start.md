@@ -47,6 +47,6 @@ Some plugins may require one or more extra steps, which should be called out in 
 
 # Final Step
 
-5. Visit [http://\_\_YOUR_APP_URL_HOST\_\_/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the plugin.
+5. Visit [http://your.project.url.host/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the plugin.
 
 The plugin repository Readme file should describe how to test or use the plugin.
