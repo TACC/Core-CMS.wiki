@@ -2,7 +2,7 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
 
 # Basic Steps
 
-> ℹ &thinsp; A "\_\_PLUGIN_APP_NAME\_\_" and a `__PLUGIN_REPO_NAME__` should be provided by or determined from the plugin repo.
+> ℹ &thinsp; The "\_\_PLUGIN_APP_NAME\_\_" and `__PLUGIN_REPO_NAME__` should be provided by or determined from the plugin repo.
 
 1. Add a reference to \_\_PLUGIN_APP_NAME\_\_ in your Django project's dependency list e.g., `requirements.txt`, `pyproject.toml`.
 
