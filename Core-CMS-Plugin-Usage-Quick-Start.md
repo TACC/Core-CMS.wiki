@@ -42,7 +42,7 @@ Some plugins may require one or more extra steps, which should be called out in 
 - Add a specific property and value to your Django project's settings:
 
     ```
-    PLUGIN_NAME_SOME_PROP = 'specific_value'
+    __PLUGIN_NAME_SOME_PROP__ = 'specific_value'
     ```
 
 </details>
