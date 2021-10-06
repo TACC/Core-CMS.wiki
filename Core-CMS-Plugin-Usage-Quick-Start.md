@@ -39,10 +39,10 @@ Some plugins may require one or more extra steps, which should be called out in 
         url(r'^sysmon/', include('\_\_PLUGIN_APP_NAME\_\_.urls')),
     ```
 
-- Add a property and value to your Django project's settings:
+- Add a specific property and value to your Django project's settings:
 
     ```
-    PLUGIN_NAME_URL = 'specific_value'
+    PLUGIN_NAME_SOME_PROP = 'specific_value'
     ```
 
 </details>
