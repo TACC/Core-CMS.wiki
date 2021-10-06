@@ -1,7 +1,5 @@
 This page describes how to use a DjangoCMS plugin originally created for https://github.com/TACC/Core-CMS.
 
----
-
 # Basic Steps
 
 > ℹ &thinsp; A "\_\_PLUGIN_APP_NAME\_\_" and a `__PLUGIN_REPO_NAME__` should be provided by or determined from the plugin repo.
