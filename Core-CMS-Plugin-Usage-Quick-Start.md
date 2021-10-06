@@ -25,13 +25,11 @@ This page describes how to use a DjangoCMS plugin originally created for https:/
 
 3. Run `python manage.py migrate __PLUGIN_APP_NAME__` to create the plugin models.
 
-4. Visit [http://\_\_YOUR_APP_URL\_\_/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the plugin. 
-
 # More Steps
 
 Some plugins may require one or more extra steps, which should be called out in their repository Readme file.
 
-<details><summary>Examples</summary>
+<details><summary>4. (Examples)</summary>
 
 - Add a URLconf in your Django project's `urls.py` like this:
 
@@ -46,3 +44,9 @@ Some plugins may require one or more extra steps, which should be called out in 
     ```
 
 </details>
+
+# Final Step
+
+5. Visit [http://\_\_YOUR_APP_URL\_\_/](http://127.0.0.1:8000/ "The URL for your environment may be different than this.") and test the plugin.
+
+The plugin repository Readme file should describe how to test or use the plugin.
