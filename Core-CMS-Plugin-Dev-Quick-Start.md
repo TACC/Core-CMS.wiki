@@ -22,7 +22,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 ## 3. Update `requirements.txt` Dependency Versions
 
 - You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
-- You may update version of taccsite-cms dependency to match https://github.com/TACC/Core-CMS.
+- You may update version of `taccsite-cms` dependency to match https://github.com/TACC/Core-CMS.
     <details>
 
     This may come from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists.
@@ -32,11 +32,11 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 ## 4. Update `MANIFEST.in` Dependency Versions
 
 - Change `__PLUGIN_DIR__` to the name of the directory that has your plugin's files.
-- Remove/Add entries to accurately define what parts of your plugin need to be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
+- Remove/Add entries to accurately define what must be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
 
 ## 5. Confirm the `LICENSE` Used & the Copyright
 
-After more research, this step should be updated or removed.
+ℹ️ &nbsp; After more research, this step should be updated or removed.
 
 <details><summary>Resources</summary>
 
@@ -49,4 +49,4 @@ After more research, this step should be updated or removed.
 
 ## 6. Develop & Document Your Plugin
 
-Remember to update the `README.md` (after "Quick Start" step 1) with any steps specific to your plugin.
+Update the `README.md` (after "Quick Start" step 1) with any steps specific to your plugin.
