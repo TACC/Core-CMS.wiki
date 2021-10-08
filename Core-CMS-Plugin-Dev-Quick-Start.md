@@ -2,7 +2,11 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 # Steps
 
-## 1. Update `setup.py` `setup()` Arguments
+## 1. Rename the `__PLUGIN_DIR_NAME__` Directory
+
+The name should match the `name` value in `setup.py`'s `setup()`.
+
+## 2. Update `setup.py`'s `setup()` Arguments
 
 1. Update placeholder values and values inaccurate to your plugin, such as:
 
@@ -14,7 +18,7 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 2. Add any relevant `classifiers`. For options, https://pypi.org/classifiers/.
 
-## 2. Update `requirements.txt` Dependency Versions
+## 3. Update `requirements.txt` Dependency Versions
 
 - You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
 - You may update version of taccsite-cms dependency to match https://github.com/TACC/Core-CMS.
@@ -24,7 +28,7 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
     </details>
 
-## 3. Update `MANIFEST.in` Dependency Versions
+## 4. Update `MANIFEST.in` Dependency Versions
 
 - Change `__PLUGIN_DIR_NAME__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what parts of your plugin need to be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
