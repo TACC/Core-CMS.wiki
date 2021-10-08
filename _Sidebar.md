@@ -1,8 +1,6 @@
 > Add links to pages ([syntax](https://docs.github.com/en/github/building-a-strong-community/editing-wiki-content#adding-links)) to provide organization or hierarchy.
 
 - [[Home]]
-- Processes
-    - …
 - Instructions
     - [[Test CMS Changes]]
     - [[Add CMS Page Using Template]]
@@ -10,6 +8,7 @@
     - [[Locally Develop CMS + Portal + Docs]]
     - [[Test CSS Build Output]]
     - [[Prevent Cache]]
+    - [[Core CMS Plugins]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
 - Proposals
