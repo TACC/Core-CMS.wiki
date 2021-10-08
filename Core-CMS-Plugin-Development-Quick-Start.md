@@ -1,1 +1,0 @@
-See https://github.com/tacc-wbomar/Core-CMS-Plugin/wiki/Core-CMS-Plugin-Development-Quick-Start instead.
