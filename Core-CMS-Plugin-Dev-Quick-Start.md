@@ -49,4 +49,4 @@ After more research, this step should be updated or removed.
 
 ## 6. Develop & Document Your Plugin
 
-Remember to update the `README.md` (after "Quick Start" → "Next") with any steps specific to your plugin.
+Remember to update the `README.md` (after "Quick Start" step 1) with any steps specific to your plugin.
