@@ -1,0 +1,1 @@
+TACC CMS plugins are currently within the `taccsite_cms/contrib` directory of this repository. But they will each be migrated to their own repository. A template for such repositories currently exists at https://github.com/tacc-wbomar/Core-CMS-Plugin, but will later move to https://github.com/TACC/Core-CMS-Plugin.
