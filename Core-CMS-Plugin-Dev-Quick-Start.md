@@ -46,3 +46,7 @@ After more research, this step should be updated or removed.
 - https://www.utsystem.edu/documents/docs/general-counsel-documents/2010/software-standard-agreements
 
 </details>
+
+## 6. Develop & Document Your Plugin
+
+Remember to update the `README.md` (after "Quick Start" → "Next") with any steps specific to your plugin.
