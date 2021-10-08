@@ -2,7 +2,7 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 # Steps
 
-## 1. Rename the `__PLUGIN_DIR_NAME__` Directory
+## 1. Rename the `__PLUGIN_DIR__` Directory
 
 The name should match the `name` value in `setup.py`'s `setup()`.
 
@@ -30,5 +30,5 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 ## 4. Update `MANIFEST.in` Dependency Versions
 
-- Change `__PLUGIN_DIR_NAME__` to the name of the directory that has your plugin's files.
+- Change `__PLUGIN_DIR__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what parts of your plugin need to be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
