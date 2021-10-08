@@ -2,16 +2,24 @@ This page describes how to develop a DjangoCMS plugin for https://github.com/TAC
 
 # Steps
 
-1. Update `setup.py`.
+## 1. Update `setup.py` `setup()` Arguments
 
-    1. Update placeholder values and values inaccurate to your plugin, such as:
+1. Update placeholder values and values inaccurate to your plugin, such as:
 
-        - `name`
-        - `description`
-        - `url`
-        - `author`
-        - `author_email`
+    - `name`
+    - `description`
+    - `url`
+    - `author`
+    - `author_email`
 
-    2. Add any relevant `classifiers`. See https://pypi.org/classifiers/.
+2. Add any relevant `classifiers`. See https://pypi.org/classifiers/.
 
-2. …
+## 2. Update `requirements.txt` Dependency Versions
+
+- You may reference [TACC/Core-CMS:`requirements.txt`](https://github.com/TACC/Core-CMS/blob/main/requirements.txt) to set versions for common dependencies.
+- You may update version of taccsite-cms dependency to match https://github.com/TACC/Core-CMS.
+    <details>
+
+    This may come from https://github.com/TACC/Core-CMS/releases (minus the `v`) until a proper Python-based version exists.
+
+    </details>
