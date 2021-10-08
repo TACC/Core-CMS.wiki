@@ -17,6 +17,7 @@ The name should match the `name` value in `setup.py`'s `setup()`.
     - `author_email`
 
 2. Add any relevant `classifiers`. For options, https://pypi.org/classifiers/.
+    - The `License :: OSI Approved :: …` must match the `LICENSE` used. For help, see #5.
 
 ## 3. Update `requirements.txt` Dependency Versions
 
@@ -32,3 +33,16 @@ The name should match the `name` value in `setup.py`'s `setup()`.
 
 - Change `__PLUGIN_DIR__` to the name of the directory that has your plugin's files.
 - Remove/Add entries to accurately define what parts of your plugin need to be in the distribution. For help, see [Python's guide](https://packaging.python.org/guides/using-manifest-in/).
+
+## 5. Confirm the `LICENSE` Used & the Copyright
+
+After more research, this step should be updated or removed.
+
+<details><summary>Resources</summary>
+
+- https://guides.lib.utexas.edu/copyright/implementpolicy
+- https://research.utexas.edu/otc/for-inventors/software-open-source-copyright-licensing/
+- https://www.utsystem.edu/offices/general-counsel/intellectual-property
+- https://www.utsystem.edu/documents/docs/general-counsel-documents/2010/software-standard-agreements
+
+</details>
