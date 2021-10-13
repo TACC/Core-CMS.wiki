@@ -1,4 +1,4 @@
-# Goal
+# Intent
 
 Support addition of news articles that originate from the TACC news site.
 
