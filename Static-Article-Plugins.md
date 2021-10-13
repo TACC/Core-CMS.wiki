@@ -1,6 +1,6 @@
 # Goal
 
-Support addition of news articles that originate from a Core news site.
+Support addition of news articles that originate from the TACC news site.
 
 Ideally, we have a dynamic solution that pulls form the Core news site (https://github.com/TACC/Core-CMS/milestone/6).
 
