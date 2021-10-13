@@ -2,9 +2,13 @@
 
 Support addition of news articles that originate from the TACC news site.
 
-Ideally, we have a dynamic solution that pulls form the Core news site (https://github.com/TACC/Core-CMS/milestone/6).
+**Ideally**, we have a dynamic solution that pulls from one news site:
+- https://github.com/TACC/Core-CMS/milestone/6
+- https://github.com/TACC/Core-CMS/issues/122
 
-But, this was not feasible (Summer 2021)\*, thus https://github.com/TACC/Core-CMS/issues/142 and https://github.com/TACC/Core-CMS/issues/143.
+**But** this was not feasible (Summer 2021)\* **thus**:
+- https://github.com/TACC/Core-CMS/issues/142
+- https://github.com/TACC/Core-CMS/issues/143
 
 > \* Not feasible because of constraints on time, of knowledge, and from incomplete architecture.
 
