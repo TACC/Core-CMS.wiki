@@ -211,7 +211,7 @@ The CMS service has likely crashed.
     - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart cms`
 
 </details>
-<details><summary>The <a href="https://cep.dev/workbench" target="_blank"><code>cep.dev/workbench</code></a> URL Returns 502 Server Error</summary>
+<details><summary>Either <code>cep.dev</code> or <code>cep.dev/workbench</code> Returns 502 Server Error</summary>
 
 The Nginx service has likely crashed.
 
