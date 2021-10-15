@@ -51,6 +51,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 1. Repeat "Portal" step 7 at "[…] Values to Change".
+1. Repeat "Portal" step 9.
 
 ### Method B
 
@@ -69,6 +70,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 1. Repeat "Portal" step 7 at "[…] Values to Change".
+1. Repeat "Portal" step 9.
 
 ### Method C
 
@@ -140,7 +142,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
     ```
           - ../../cms-standalone/static:/srv/www/portal/server/cms/static
           - ../../cms/media:/srv/www/portal/server/cms/media
-          - ../../docs-standalone:/srv/www/portal/server/docs
+          - ../../docs-standalone:/srv/www/portal/server/docs # (only for "Docs" "Method C")
     ```
     > This ensures that Nginx container has actual directory contents, not a broken symlink.
 
@@ -148,7 +150,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 
-    <details><summary>(for "Docs" "Method A" and "Method B" only) Values to Change</summary>
+    <details><summary>Values to Change (only for "Docs" "Method A" and "Method B")</summary>
 
     Replace the `services`:`docs`:`image` with the one from "Docs" "Method A/B" step 4.
 
