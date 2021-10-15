@@ -205,6 +205,7 @@ The CMS service has likely crashed.
     - If you see something else, then this document has no specific guidance.
 2. `docker exec -it core_portal_cms /bin/bash`
     - `pip3 install --no-cache-dir -r requirements.txt`
+    - `exit`
 3. Restart the CMS service. Methods:
     - In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
     - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart cms`
