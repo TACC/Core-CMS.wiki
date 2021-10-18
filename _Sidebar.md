@@ -9,6 +9,7 @@
     - [[Test CSS Build Output]]
     - [[Prevent Cache]]
     - [[Core CMS Plugins]]
+    - [[How to Update Version]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
 - Proposals
