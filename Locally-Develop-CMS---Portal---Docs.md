@@ -34,8 +34,6 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 ### Method A
 
-> This method is newly documented, and may be unreliable or not streamlined.
-
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
 1. __For each change__, follow the next steps:
@@ -73,6 +71,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. Repeat "Portal" step 9.
 
 ### Method C
+
+> This method is the oldest Wes has documented, but it has been unreliable for him.
 
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
