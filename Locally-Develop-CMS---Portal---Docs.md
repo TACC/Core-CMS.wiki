@@ -2,7 +2,7 @@
 
 ## Notice
 
-This setup will result in __two__ CMS instances but __one__ CMS `/static`.
+This setup will result in __two__ CMS instances, but both volumes pull from __one__ CMS directory.
 
 <details>
 
