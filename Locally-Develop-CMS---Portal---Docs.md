@@ -2,11 +2,11 @@
 
 ## Notice
 
-This setup will result in __two__ CMS instances, but both volumes pull from __one__ CMS directory.
+This setup will result in __two__ CMS instances, but __one__ CMS directory with static assets, templates, settings, et cetera.
 
 <details>
 
-- __one__ CMS `/static` (shared between _standalone_ CMS and _Portal_ CMS)
+- __one__ set of CMS static assets, templates, and settings (shared between _standalone_ CMS and _Portal_ CMS)
 - __two__ sets of CMS pages (one each for _standalone_ CMS and _Portal_ CMS) i.e. two databases and `/media`'s
 - __one__ Docs `/docs` (shared between _standalone_ Docs and _Portal_ Docs)
 - __two__ sets of docker image layers for Docs (one each for _standalone_ Docs and _Portal_ Docs)
