@@ -22,9 +22,7 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 - add a link to the other CMS in the navigation of each:
     - "from Portal CMS to S.A.D. CMS" (use "Advanced settings" to redirect to http://localhost:8000)
     - "from S.A.D. CMS to Portal CMS" (use "Advanced settings" to redirect to https://cep.dev)
-- change the logo for each using:
-    - standalone CMS `taccsite_cms/settings.local.py`
-    - Portal CMS `server/conf/cms/secrets.py`
+- change the logo for each using their respective `secrets.py` files
 
 </details>
 
