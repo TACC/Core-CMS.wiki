@@ -11,10 +11,10 @@
 If you used `make build` and `make start`, you are using a docker compose file with container name(s) that will conflict with Portal.
 
 1. Copy `docker-compose.dev.yml` as `docker-compose.custom.yml`.
-1. In the `docker-compose.custom.yml` file, replace "core_cms_postgres" with "sad_core_cms_postgres", e.g.:
-    - "core_cms" → "sad_cms"
-    - "core_cms_postgres" → "sad_cms_postgres"
-    - "core_cms_postgres_data" → "sad_cms_postgres_data"
+1. In the `docker-compose.custom.yml` file, replace `core_cms` with `sad_core_cms`, e.g.:
+    - `core_cms` → `sad_cms`
+    - `core_cms_postgres` → `sad_cms_postgres`
+    - `core_cms_postgres_data` → `sad_cms_postgres_data`
     - ...
 1. (If no `taccsite_cms/settings.local.py` file),
     1. Create `taccsite_cms/settings.local.py`.
