@@ -1,5 +1,31 @@
 # Setup
 
+## Notice
+
+This setup will result in __two__ CMS instances and __two__ Docs containers, but __one__ CMS `/static` and __one__ Docs `/docs`.
+
+<details>
+
+- __one__ Docs `/docs` (shared between _standalone_ Docs and _Portal_ Docs)
+- __one__ CMS `/static` (shared between _standalone_ CMS and _Portal_ CMS)
+- __two__ containers for Docs (one each for _standalone_ Docs and _Portal_ Docs)
+- __two__ CMS's databases (one each for _standalone_ CMS and _Portal_ CMS)
+- __two__ CMS `/media`'s (one each for _standalone_ CMS and _Portal_ CMS)
+- __two__ sets of CMS pages (one each for _standalone_ CMS and _Portal_ CMS)
+- __two__ containers for Docs (one each for _standalone_ CMS and _Portal_ CMS)
+
+</details>
+
+Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will look identical.
+
+<details><summary>Suggestions</summary>
+
+- in _standalone_ CMS `secrets.py`, add `INCLUDES_CORE_PORTAL = False`
+- add unique homepage content to both CMS homepages
+- add unique titles for pages in the navigation
+
+</details>
+
 ## CMS
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS) in which you know how to develop.
