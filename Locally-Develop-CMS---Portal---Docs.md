@@ -107,7 +107,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
-1. In the relevant `docker-compose` config file, disable in the `services`:`cms`:`volumes` directories __not__ to sync.
+1. (might be necessary) In the relevant `docker-compose` config file, disable in the `services`:`cms`:`volumes` directories __not__ to sync.
 
     <details><summary>Volumes to Disable</summary>
 
