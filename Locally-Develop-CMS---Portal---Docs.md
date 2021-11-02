@@ -11,7 +11,7 @@
 If you used `make build` and `make start`, you are using a docker compose file with container name(s) that will conflict with Portal.
 
 1. Copy `docker-compose.dev.yml` as `docker-compose.custom.yml`.
-1. In the `docker-compose.custom.yml` file, replace `core_cms` with `sad_core_cms`, e.g.:
+1. In the `docker-compose.custom.yml` file, replace `core_cms` with `sad_cms`, e.g.:
     - `core_cms` → `sad_cms`
     - `core_cms_postgres` → `sad_cms_postgres`
     - `core_cms_postgres_data` → `sad_cms_postgres_data`
@@ -35,6 +35,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. In the CMS container, collect static assets.³
 1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. (If building assets locally) In the CMS container, run `python manage.py collectstatic --no-input`.
+
+> __Note__: Commands or changes that reference `core_cms` or `core_cms_...` should instead be `sad_cms` or `sad_cms_...`.
 
 ## Docs
 
