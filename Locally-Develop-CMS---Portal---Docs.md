@@ -8,7 +8,7 @@ This setup will result in __two__ CMS instances and __two__ Docs containers, but
 
 - __one__ Docs `/docs` (shared between _standalone_ Docs and _Portal_ Docs)
 - __one__ CMS `/static` (shared between _standalone_ CMS and _Portal_ CMS)
-- __two__ containers for Docs (one each for _standalone_ Docs and _Portal_ Docs)
+- __two__ sets of docker image layers for Docs (one each for _standalone_ Docs and _Portal_ Docs)
 - __two__ CMS's databases (one each for _standalone_ CMS and _Portal_ CMS)
 - __two__ CMS `/media`'s (one each for _standalone_ CMS and _Portal_ CMS)
 - __two__ sets of CMS pages (one each for _standalone_ CMS and _Portal_ CMS)
