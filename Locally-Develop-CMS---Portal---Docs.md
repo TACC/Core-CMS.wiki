@@ -19,7 +19,9 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 
 - in _standalone_ CMS `secrets.py`, add `INCLUDES_CORE_PORTAL = False`
 - add unique homepage content to both CMS homepages
-- add unique titles for pages in the navigation
+- add a link to the other CMS in the navigation of each:
+    - "from Portal CMS to S.A.D. CMS" (use "Advanced settings" to redirect to http://localhost:8000)
+    - "from S.A.D. CMS to Portal CMS" (use "Advanced settings" to redirect to https://cep.dev)
 
 </details>
 
