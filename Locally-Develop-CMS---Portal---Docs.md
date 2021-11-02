@@ -128,11 +128,6 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal) in which you know how to develop.
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
 1. Ensure relevant CMS secrets are up to date and accurate.
-1. Ensure specific CMS secrets are set as follows:
-
-    - `_PORTAL = True` (so the CMS knows it is hosted with a Portal)
-    - `_LDAP_ENABLED = False` (or you will be unable to login to Portal)
-
 1. Checkout relevant branch.⁵
 1. Add symlink in Portal to sync local stand-alone CMS content:
 
@@ -143,47 +138,37 @@ If you used `make build` and `make start`, you are using a docker compose file w
         rm -rf ${__PATH_TO_LOCAL_CORE_PORTAL__}/server/cms
         ln -s ${__PATH_TO_LOCAL_CORE_CMS__} ${__PATH_TO_LOCAL_CORE_PORTAL__}/server/cms-standalone
         ```
-
-    1. Replace Directory / Volume Mounts with Symlink to Stand-Alone Docs Output
+        Add `server/cms-standalone` on its own line in `.git/info/exclude`.*
+    2. (If using "Docs" "Method C") Replace Directory / Volume Mounts with Symlink to Stand-Alone Docs Output
         ```
         rm -rf ${__PATH_TO_LOCAL_CORE_PORTAL__}/server/docs
         ln -s ${__PATH_TO_LOCAL_DOCS_REPO__}/site ${__PATH_TO_LOCAL_CORE_PORTAL__}/server/docs-standalone
         ```
+        Add `server/docs-standalone` on its own line in `.git/info/exclude`.*
+
+    > * This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
 
     </details>
 
 1. Update the relevant `docker-compose` config file to sync local stand-alone CMS content:
 
-    <details><summary>Volumes to Change in CMS</summary>
-
-    Make these replacements in `services`:`cms`:`volumes`:
-
-    - `../../cms/` → `../../cms-standalone/`*
-
-    > \* __Except__ for `../../cms/media`, because it relies on Portal-specific CMS database. Changing it may cause problems with user upload of files in CMS.
-
-    </details>
-    <details><summary>Volumes to Add to Nginx</summary>
+    <details><summary>Volumes to Add to and Change in Nginx</summary>
 
     To ensure Nginx container has actual directory contents, not broken symlink(s).
 
-    1. Make these replacements in `services`:`nginx`:`volumes`:
+    1. Add these replacements in `services`:`nginx`:`volumes`:
+
+        - `../../cms/` → `../../cms-standalone/`
+
+    2. Make these replacements in `services`:`nginx`:`volumes`:
 
         - `../../cms/` → `../../cms-standalone/`*
 
-        Then add `server/cms-standalone` on its own line in `.git/info/exclude`.†
-
         > \* __Except__ for `../../cms/media`, because it was __not__ changed in `services`:`cms`:`volumes`.\
-        > † This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
 
-    2. (If using "Docs" "Method C") Make these replacements in `services`:`nginx`:`volumes`:
+    3. (If using "Docs" "Method C") Make these replacements in `services`:`nginx`:`volumes`:
 
-        - `../../docs/` → `../../docs-standalone/`*
-
-        Then add `server/cms-standalone` on its own line in `.git/info/exclude`.†
-
-        > \* Doing this for other Docs methods might not be a problem.\
-        > † This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
+        - `../../docs/` → `../../docs-standalone/`
 
     </details>
 
