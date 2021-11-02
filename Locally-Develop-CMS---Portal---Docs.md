@@ -243,6 +243,16 @@ The Nginx service has likely crashed.
 
 </details>
 
+## Workflow Changes
+
+### Build CMS Static Assets
+
+To make sure Stand-Alone CMS and Portal CMS both receive re-built CSS assets, run:
+
+```
+npm run build && docker exec -it sad_cms python3 manage.py collectstatic --no-input && docker exec -it core_portal_cms python3 manage.py collectstatic --no-input
+```
+
 ## Footnotes
 
 > ³ When you rebuild, the Node build output may be absent (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
