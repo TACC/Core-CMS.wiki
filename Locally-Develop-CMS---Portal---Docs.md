@@ -167,18 +167,23 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     To ensure Nginx container has actual directory contents, not broken symlink(s).
 
-    Make these replacements in `services`:`nginx`:`volumes`:
+    1. Make these replacements in `services`:`nginx`:`volumes`:
 
-    - `../../cms/` → `../../cms-standalone/`*
+        - `../../cms/` → `../../cms-standalone/`*
 
-    > \* __Except__ for `../../cms/media`, because it was __not__ changed in `services`:`cms`:`volumes`.
+        Then add `server/cms-standalone` on its own line in `.git/info/exclude`.†
 
+        > \* __Except__ for `../../cms/media`, because it was __not__ changed in `services`:`cms`:`volumes`.\
+        > † This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
 
-    (If using "Docs" "Method C") Make these replacements in `services`:`nginx`:`volumes`:
+    2. (If using "Docs" "Method C") Make these replacements in `services`:`nginx`:`volumes`:
 
-    - `../../docs/` → `../../docs-standalone/`*
+        - `../../docs/` → `../../docs-standalone/`*
 
-    > \* Doing this for other Docs methods might not be a problem.
+        Then add `server/cms-standalone` on its own line in `.git/info/exclude`.†
+
+        > \* Doing this for other Docs methods might not be a problem.\
+        > † This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
 
     </details>
 
