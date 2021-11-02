@@ -16,9 +16,9 @@ If you used `make build` and `make start`, you are using a docker compose file w
     - `core_cms_postgres` → `sad_cms_postgres`
     - `core_cms_postgres_data` → `sad_cms_postgres_data`
     - ...
-1. (If no `taccsite_cms/settings.local.py` file),
-    1. Create `taccsite_cms/settings.local.py`.
-    2. Copy `DATABASES = { ... }` from `taccsite_cms/settings.py` to `taccsite_cms/settings.local.py`.
+1. (If no `taccsite_cms/secrets.py` file),
+    1. Create `taccsite_cms/secrets.py`.
+    2. Copy `DATABASES = { ... }` from `taccsite_cms/settings.py` to `taccsite_cms/secrets.py`.
 1. In the `taccsite_cms/settings.local.py` file, replace "core_cms_postgres" with "sad_cms_postgres".
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
 1. Rebuild the `cms` docker container using custom docker compose file.
