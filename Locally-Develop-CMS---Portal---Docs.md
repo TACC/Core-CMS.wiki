@@ -131,29 +131,31 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 1. Update the relevant `docker-compose` config file to sync local stand-alone CMS content:
 
-    <details><summary>Volumes to Add to CMS</summary>
+    <details><summary>Volumes to Change in CMS</summary>
 
-    Add these to __the top of__ `services`:`cms`:`volumes`:
-    ```
-          - ../../cms-standalone:/code
-    ```
-    > Adding to the top ensures that the secrets volume below overrides the volumes we add. This is desirable because the Portal's CMS secrets connect to the appropriate and available Portal CMS database (the stand-alone CMS's database is not accessible from the Portal).
+    Make these replacements in `services`:`cms`:`volumes`:
 
-    > Do not add a `- ../../cms-standalone/media:/code/media`, because... (I forgot).
+    - `../../cms/` → `../../cms-standalone/`*
 
-    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
+    > \* __Except__ for `../../cms/media`, because it relies on Portal-specific CMS database. Changing it may cause problems with user upload of files in CMS.
 
     </details>
     <details><summary>Volumes to Add to Nginx</summary>
 
-    Add these to `services`:`nginx`:`volumes`:
-    ```
-          - ../../cms-standalone/static:/srv/www/portal/server/cms/static
-          - ../../docs-standalone:/srv/www/portal/server/docs # (only for "Docs" "Method C")
-    ```
-    > This ensures that Nginx container has actual directory contents, not a broken symlink.
+    To ensure Nginx container has actual directory contents, not broken symlink(s).
 
-    > You may add more, or tweak these, volumes if you need to edit more files than these will sync.
+    Make these replacements in `services`:`nginx`:`volumes`:
+
+    - `../../cms/` → `../../cms-standalone/`*
+
+    > \* __Except__ for `../../cms/media`, because it was __not__ changed in `services`:`cms`:`volumes`.
+
+
+    (If using "Docs" "Method C") Make these replacements in `services`:`nginx`:`volumes`:
+
+    - `../../docs/` → `../../docs-standalone/`*
+
+    > \* Doing this for other Docs methods might not be a problem.
 
     </details>
 
