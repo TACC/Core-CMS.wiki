@@ -2,7 +2,7 @@
 
 ## Notice
 
-This setup will result in __two__ CMS instances and __two__ Docs containers, but __one__ CMS `/static` and __one__ Docs `/docs`.
+This setup will result in __two__ CMS instances but __one__ CMS `/static`.
 
 <details>
 
