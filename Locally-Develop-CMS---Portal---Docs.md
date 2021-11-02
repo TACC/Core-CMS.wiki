@@ -25,10 +25,6 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 
 ## CMS
 
-1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS) in which you know how to develop.
-1. Checkout relevant branch.⁵
-1. Run command `npm run build`.
-
 ### If You Did _Not_ Use a Custom Docker Compose File, Then Do So
 
 If you used `make build` and `make start`, you are using a docker compose file with container name(s) that will conflict with Portal.
