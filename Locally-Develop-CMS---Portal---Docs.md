@@ -136,9 +136,11 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     <details><summary>Commands to Run</summary>
 
-    ```
-    docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d docs
-    ```
+    - If testing a change to requirements or docker config, then rebuild _without cache_ ([source][rebuild-container]):
+        1. `docker-compose -f docker-compose.custom.yml build --no-cache frontera_docs`
+        2. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d frontera_docs`
+    - If testing a change to just docs and assets, then you may recreate and restart:
+        2. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d frontera_docs`
 
     </details>
 1. Wait for build to complete (inside Docker container).
