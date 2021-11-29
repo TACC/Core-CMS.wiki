@@ -139,7 +139,6 @@ If you used `make build` and `make start`, you are using a docker compose file w
     ```
 
     </details>
-1. Repeat "Portal" step 8.
 
 ## Portal
 
