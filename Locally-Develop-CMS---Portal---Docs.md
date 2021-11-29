@@ -83,7 +83,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 1. Repeat "Portal" step 6 at "[…] Values to Change".
-1. Repeat "Portal" step 8.
+1. Wait for build to complete (inside Docker container).
+1. (necessary?) Repeat "Portal" step 8.
 
 </details>
 
@@ -106,7 +107,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
     </details>
 1. Repeat "Portal" step 6 at "[…] Values to Change".
-1. Repeat "Portal" step 6.
+1. Wait for build to complete (inside Docker container).
+1. (necessary?) Repeat "Portal" step 8.
 
 </details>
 
@@ -139,6 +141,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
     ```
 
     </details>
+1. Wait for build to complete (inside Docker container).
 
 ## Portal
 
