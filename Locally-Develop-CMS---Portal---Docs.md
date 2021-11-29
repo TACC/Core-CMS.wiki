@@ -64,6 +64,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 ### Method A
 
+> This method is newly documented, and may be unreliable or not streamlined.
+
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
 1. __For each change__, follow the next steps:
@@ -102,11 +104,13 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 ### Method C
 
-> This method is the oldest Wes has documented, but it has been unreliable for him.
-
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
-1. (might be necessary) In the relevant `docker-compose` config file, disable in the `services`:`cms`:`volumes` directories __not__ to sync.
+1. Copy `docker-compose.yml` as `docker-compose.custom.yml`.
+1. Add `server/docs-standalone` on its own line in `.git/info/exclude`.*
+
+    > * This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
+1. In the `docker-compose.custom.yml` file, disable a specific volume in `services`:`cms`:`volumes`.
 
     <details><summary>Volumes to Disable</summary>
 
@@ -118,9 +122,16 @@ If you used `make build` and `make start`, you are using a docker compose file w
     </details>
 
 1. __For each change__, follow the next steps:
-1. In the environment\*, run `mkdocs build`.
+1. Rebuild the `docs` docker container _without cache_. ([source][rebuild-container])
 
-    > \* The environment can be your local machine (a Python virtual environment is recommended) or a running docker container (but the Docs docker container is closed after build is complete—last confirmed on 2021-08).
+    <details><summary>Commands to Run</summary>
+
+    ```
+    docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d docs
+    ```
+
+    </details>
+1. Repeat "Portal" step 8.
 
 ## Portal
 
