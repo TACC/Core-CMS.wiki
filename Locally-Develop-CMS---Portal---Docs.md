@@ -66,6 +66,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
 
 > This method is newly documented, and may be unreliable or not streamlined.
 
+<details>
+
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
 1. __For each change__, follow the next steps:
@@ -83,9 +85,13 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. Repeat "Portal" step 6 at "[…] Values to Change".
 1. Repeat "Portal" step 8.
 
+</details>
+
 ### Method B
 
 > This method is newly documented, and may be unreliable or not streamlined.
+
+<details>
 
 1. __For each change__, follow the next steps:
 1. (may be optional) Commit change (to create a new commit has for docker to use as a tag)
@@ -101,6 +107,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
     </details>
 1. Repeat "Portal" step 6 at "[…] Values to Change".
 1. Repeat "Portal" step 6.
+
+</details>
 
 ### Method C
 
