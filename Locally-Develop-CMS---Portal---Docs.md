@@ -17,12 +17,12 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 
 <details><summary>Suggestions</summary>
 
-- in _standalone_ CMS `secrets.py`, add `INCLUDES_CORE_PORTAL = False`
+- in _standalone_ CMS `settings_local.py`, add `INCLUDES_CORE_PORTAL = False`
 - add unique homepage content to both CMS homepages
 - add a link to the other CMS in the navigation of each:
     - "Portal CMS → S.A.D. CMS" (use "Advanced settings" to redirect to http://localhost:8000)
     - "S.A.D. CMS → Portal CMS" (use "Advanced settings" to redirect to https://cep.dev)
-- change the logo for each using their respective `secrets.py` files
+- change the logo for each using their respective `settings_local.py` files
 
 </details>
 
@@ -41,7 +41,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. (If no `taccsite_cms/secrets.py` file),
     1. Create `taccsite_cms/secrets.py`.
     2. Copy `DATABASES = { ... }` from `taccsite_cms/settings.py` to `taccsite_cms/secrets.py`.
-1. In the `taccsite_cms/settings.local.py` file, replace "core_cms_postgres" with "sad_cms_postgres".
+1. In the `taccsite_cms/secrets.py` file, replace "core_cms_postgres" with "sad_cms_postgres".
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
 1. Rebuild the `cms` docker container using custom docker compose file.
 
