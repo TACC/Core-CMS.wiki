@@ -78,8 +78,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
     Where `1234567` is a string of characters.
 
     </details>
-1. Repeat "Portal" step 7 at "[…] Values to Change".
-1. Repeat "Portal" step 9.
+1. Repeat "Portal" step 6 at "[…] Values to Change".
+1. Repeat "Portal" step 8.
 
 ### Method B
 
@@ -97,8 +97,8 @@ If you used `make build` and `make start`, you are using a docker compose file w
     Where `1234567` is a string of characters.
 
     </details>
-1. Repeat "Portal" step 7 at "[…] Values to Change".
-1. Repeat "Portal" step 9.
+1. Repeat "Portal" step 6 at "[…] Values to Change".
+1. Repeat "Portal" step 6.
 
 ### Method C
 
