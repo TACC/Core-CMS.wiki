@@ -118,7 +118,7 @@ If you used `make build` and `make start`, you are using a docker compose file w
 1. Add `server/docs-standalone` on its own line in `.git/info/exclude`.*
 
     > * This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
-1. In the `docker-compose.custom.yml` file, disable a specific volume in `services`:`cms`:`volumes`.
+1. In the `docker-compose.custom.yml` file, disable volume in `services`:`cms`:`volumes`.
 
     <details><summary>Volumes to Disable</summary>
 
