@@ -7,7 +7,7 @@
     # Navigate into submodule (from root of this repo)
     cd taccsite_custom
     # Checkout different commit of submodule repo
-    git checkout master_or_other_branch_or_commit
+    git checkout main_or_other_branch_or_commit
     # Update commit of submodule repo (as necessary)
     git pull # (or git fetch […], etc.)
     ```
