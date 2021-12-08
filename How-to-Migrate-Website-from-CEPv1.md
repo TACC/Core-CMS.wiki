@@ -1,4 +1,4 @@
-# Steps
+### Steps
 
 1. __If__ you did not [create your project by cloning `example-cms`](#custom-resources), __then__:
     1. Copy `templates/fullwidth.html` from `taccsite_custom/example-cms/` to `taccsite_custom/name-of-project/`.
