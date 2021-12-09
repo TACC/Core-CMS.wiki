@@ -1,10 +1,10 @@
-### Why Have a Custom Compose File?
+## Purpose
 
 To avoid conflict when running https://github.com/TACC/Core-Portal/ and https://github.com/TACC/Core-CMS/ locally.
 
 To be able to run multiple CMS instances simultaneously on one machine.
 
-### Steps
+## Steps
 
 1. Copy `docker-compose.dev.yml` as `docker-compose.custom.yml`.
 1. In the `docker-compose.custom.yml` file, replace `core_cms` with `sad_cms`, e.g.:
