@@ -37,10 +37,16 @@
     - `git diff`
 1. Ensure only _expected differences_‡§ appear.
 
-> \* This is done so you can later compare the changes between built files on two branches using `git diff` (n.b. you copy the `build` directory so it can be tracked with Git _because the `build` directory is ignored by Git_).
->
-> † [Use `rsync` to avoid OSX `cp` issues.](https://stackoverflow.com/a/53349667/11817077)
->
-> ‡ Refer to the PR or issue which linked you to this guide.
->
-> § If the diff of `taccsite_custom` shows `-dirty`, that is expected—you made changes inside intentionally by creating the `build.test` directory.
+---
+
+<details><summary>Footnotes</summary>
+
+\* This is done so you can later compare the changes between built files on two branches using `git diff` (n.b. you copy the `build` directory so it can be tracked with Git _because the `build` directory is ignored by Git_).
+
+† [Use `rsync` to avoid OSX `cp` issues.](https://stackoverflow.com/a/53349667/11817077)
+
+‡ Refer to the PR or issue which linked you to this guide.
+
+§ If the diff of `taccsite_custom` shows `-dirty`, that is expected—you made changes inside intentionally by creating the `build.test` directory.
+
+</details>
