@@ -1,3 +1,5 @@
+## Steps
+
 > __Notice__: Each screenshot represents only one of two available interfaces that both support the illustrated step.
 
 1. Create a new page.
