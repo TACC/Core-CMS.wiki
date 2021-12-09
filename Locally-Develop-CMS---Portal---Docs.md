@@ -1,10 +1,10 @@
-# Audience
+## Audience
 
 Developers who already have a https://github.com/TACC/Core-Portal/ running, but want to run and develop on a https://github.com/TACC/Core-CMS/ and [taccaci/frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) simulataneously.
 
-# Setup
+## Setup
 
-## Notice
+### Notice
 
 This setup will result in __two__ CMS instances, but __one__ CMS directory with static assets, templates, settings, et cetera.
 
@@ -30,9 +30,9 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 
 </details>
 
-## CMS
+### CMS
 
-### If You Did _Not_ Use a Custom Docker Compose File, Then Do So
+#### If You Did _Not_ Use a Custom Docker Compose File, Then Do So
 
 The default docker compose file has container name(s) that will conflict with Portal's.
 
@@ -55,9 +55,9 @@ The default docker compose file has container name(s) that will conflict with Po
 
 > __Note__: Commands or changes that reference `core_cms` or `core_cms_...` should instead be `sad_cms` or `sad_cms_...`.
 
-## Docs
+### Docs
 
-### Method A
+#### Method A
 
 > This method is newly documented, and may be unreliable or not streamlined.
 
@@ -83,7 +83,7 @@ The default docker compose file has container name(s) that will conflict with Po
 
 </details>
 
-### Method B
+#### Method B
 
 > This method is newly documented, and may be unreliable or not streamlined.
 
@@ -107,7 +107,7 @@ The default docker compose file has container name(s) that will conflict with Po
 
 </details>
 
-### Method C
+#### Method C
 
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
@@ -140,7 +140,7 @@ The default docker compose file has container name(s) that will conflict with Po
     </details>
 1. Wait for build to complete (inside Docker container).
 
-## Portal
+### Portal
 
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal) in which you know how to develop.
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
@@ -232,7 +232,7 @@ The default docker compose file has container name(s) that will conflict with Po
 1. Start (i.e. bring `up`) the docker containers.
 1. (If `cms` service has error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 
-# Troubleshooting
+## Troubleshooting
 
 <details><summary>Header Content Load Returns Server Error</summary>
 
@@ -260,9 +260,9 @@ The Nginx service has likely crashed.
 
 </details>
 
-# Workflow Changes
+## Workflow Changes
 
-## Build CMS Static Assets
+### Build CMS Static Assets
 
 To make sure Stand-Alone CMS and Portal CMS both receive re-built CSS assets, run:
 
@@ -270,7 +270,7 @@ To make sure Stand-Alone CMS and Portal CMS both receive re-built CSS assets, ru
 npm run build && docker exec -it sad_cms python3 manage.py collectstatic --no-input && docker exec -it core_portal_cms python3 manage.py collectstatic --no-input
 ```
 
-# Footnotes
+## Footnotes
 
 > ³ When you rebuild, the Node build output may be absent (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
 > 
