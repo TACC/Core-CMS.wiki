@@ -1,8 +1,8 @@
-# Via Remote CMS Docker Image on Remote Server
+## Via Remote CMS Docker Image on Remote Server
 
 1. Deploy branch on available development server for the relevant project.
 
-# Via Local CMS Docker Image on Local Standalone CMS
+## Via Local CMS Docker Image on Local Standalone CMS
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS/blob/main/README.md).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
@@ -10,7 +10,7 @@
 1. Run command `npm run build`.
 1. Start (i.e. bring `up`) the docker containers.
 
-# Via Remote CMS Docker Image on Local Standalone CMS
+## Via Remote CMS Docker Image on Local Standalone CMS
 
 1. Have an existing [Core-CMS](https://github.com/TACC/Core-CMS).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
@@ -41,7 +41,7 @@
 1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. In the CMS container, run `python manage.py collectstatic --no-input`.
 
-# Via Remote CMS Docker Image on Local Portal (with CMS)
+## Via Remote CMS Docker Image on Local Portal (with CMS)
 
 > __Warning__: These steps have __not__ been thoroughly verified.
 
@@ -95,7 +95,7 @@
 
 </details>
 
-# Via Local CMS on Local Portal
+## Via Local CMS on Local Portal
 
 Advanced. See [[Locally Develop CMS + Portal + Docs]].
 
