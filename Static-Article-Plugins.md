@@ -1,3 +1,7 @@
+## Status
+
+__Archived.__ We will not have "Static Article Plugins", because they are too high-maintenance compared to much simpler solutions.
+
 ## Intent
 
 Support addition of news articles that originate from the TACC news site.
