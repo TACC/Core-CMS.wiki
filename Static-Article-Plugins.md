@@ -1,4 +1,4 @@
-# Intent
+## Intent
 
 Support addition of news articles that originate from the TACC news site.
 
@@ -12,20 +12,20 @@ Support addition of news articles that originate from the TACC news site.
 
 > \* Not feasible because of constraints on time, of knowledge, and from incomplete architecture.
 
-# To Do
+## To Do
 
-## Add Image via Child Plugin Instead of Via Fields
+### Add Image via Child Plugin Instead of Via Fields
 
 Instead, the image fields should be in the plugin, __not__ via a child plugin, but a solution has not yet been implemented.
 
-### Hope for the Future
+#### Hope for the Future
 
 The `AbstractLink` model has been successfully extended:
 - [`how-to-extend-django-cms-plugin.md`](https://github.com/TACC/Core-CMS/tree/d45277200f4aa807f112f8953a6cb25a40596ff4/taccsite_cms/contrib/_docs/how-to-extend-django-cms-plugin.md)
 - [`taccsite_static_article_preview`](https://github.com/TACC/Core-CMS/tree/d45277200f4aa807f112f8953a6cb25a40596ff4/taccsite_cms/contrib/taccsite_static_article_preview)
 - [`taccsite_static_article_list`](https://github.com/TACC/Core-CMS/tree/d45277200f4aa807f112f8953a6cb25a40596ff4/taccsite_cms/contrib/taccsite_static_article_list)
 
-### Failed Attempt
+#### Failed Attempt
 
 1. Build model so it extends `AbstractPicture` from `djangocms-picture`.
 2. Tweak model to sweep bugs under the rug.
@@ -36,7 +36,7 @@ The `AbstractLink` model has been successfully extended:
     - [one should not try to reduce `AbstractPicture`](https://stackoverflow.com/a/3674714/11817077)
     - [one should not subclass a subclass of `CMSPlugin`](https://github.com/django-cms/django-cms/blob/3.7.4/cms/models/pluginmodel.py#L104)
 
-### Abandoned Code
+#### Abandoned Code
 
 ```python
 from djangocms_picture.models import AbstractPicture
