@@ -232,7 +232,7 @@ The default docker compose file has container name(s) that will conflict with Po
 1. Start (i.e. bring `up`) the docker containers.
 1. (If `cms` service has error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 
-## Troubleshooting
+# Troubleshooting
 
 <details><summary>Header Content Load Returns Server Error</summary>
 
@@ -260,9 +260,9 @@ The Nginx service has likely crashed.
 
 </details>
 
-## Workflow Changes
+# Workflow Changes
 
-### Build CMS Static Assets
+## Build CMS Static Assets
 
 To make sure Stand-Alone CMS and Portal CMS both receive re-built CSS assets, run:
 
@@ -270,7 +270,7 @@ To make sure Stand-Alone CMS and Portal CMS both receive re-built CSS assets, ru
 npm run build && docker exec -it sad_cms python3 manage.py collectstatic --no-input && docker exec -it core_portal_cms python3 manage.py collectstatic --no-input
 ```
 
-## Footnotes
+# Footnotes
 
 > ³ When you rebuild, the Node build output may be absent (because `- .:/code` entry for `volumes` overwrites containers files originating from image).
 > 
