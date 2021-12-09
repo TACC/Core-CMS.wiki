@@ -2,9 +2,9 @@ Site search requires an index of content available to search.
 
 ### Requirements
 
-> __Notice__: Copied from [Core-Portal/wiki: How to Build Search Index](https://github.com/TACC/Core-Portal/wiki/How-to-Build-Search-Index). May be overkill for a standalone CMS.
-
 <details>
+
+> __Notice__: Copied from [Core-Portal/wiki: How to Build Search Index](https://github.com/TACC/Core-Portal/wiki/How-to-Build-Search-Index). May be overkill for a standalone CMS.
 
 - At least one page in CMS (see above).
 - At least [15% of free disk space](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html).
