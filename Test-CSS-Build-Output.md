@@ -1,12 +1,12 @@
-# Steps
+## Steps
 
-## Overview
+### Overview
 
 1. Build Core and relevant project CSS on `main` (using its submodule commit).
 1. Build Core and relevant project CSS on relevant branch to test (using its submodule commit). 
 1. Confirm that built files have expected difference (if any is expected).
 
-## Unabridged
+### Unabridged
 
 1. Checkout `main`:
     - `git checkout main`
