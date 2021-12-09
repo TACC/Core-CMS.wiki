@@ -1,3 +1,7 @@
+# Audience
+
+Developers who already have a https://github.com/TACC/Core-Portal/ running, but want to run and develop on a https://github.com/TACC/Core-CMS/ and [taccaci/frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) simulataneously.
+
 # Setup
 
 ## Notice
@@ -32,16 +36,7 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 
 The default docker compose file has container name(s) that will conflict with Portal's.
 
-1. Copy `docker-compose.dev.yml` as `docker-compose.custom.yml`.
-1. In the `docker-compose.custom.yml` file, replace `core_cms` with `sad_cms`, e.g.:
-    - `core_cms` → `sad_cms`
-    - `core_cms_postgres` → `sad_cms_postgres`
-    - `core_cms_postgres_data` → `sad_cms_postgres_data`
-    - ...
-1. (If no `taccsite_cms/secrets.py` file),
-    1. Create `taccsite_cms/secrets.py`.
-    2. Copy `DATABASES = { ... }` from `taccsite_cms/settings.py` to `taccsite_cms/secrets.py`.
-1. In the `taccsite_cms/secrets.py` file, replace "core_cms_postgres" with "sad_cms_postgres".
+1. Follow [How to Use a Custom Docker Compose File](https://github.com/TACC/Core-CMS/wiki/How-to-Use-a-Custom-Docker-Compose-File).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
 1. Rebuild the `cms` docker container using custom docker compose file.
 
