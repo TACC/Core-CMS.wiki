@@ -1,6 +1,6 @@
 ## Status
 
-__Archived.__ We will not have "Static Article Plugins", because they are too high-maintenance compared to much simpler solutions.
+__Archived.__ We will not have "Static Article Plugins"; they are too high-maintenance compared to much simpler solutions.
 
 ## Intent
 
