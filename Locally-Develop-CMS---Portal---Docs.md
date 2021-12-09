@@ -30,7 +30,7 @@ Consider distinguishing _standalone_ CMS and _Portal_ CMS, because they will loo
 
 ### If You Did _Not_ Use a Custom Docker Compose File, Then Do So
 
-If you used `make build` and `make start`, you are using a docker compose file with container name(s) that will conflict with Portal.
+The default docker compose file has container name(s) that will conflict with Portal's.
 
 1. Copy `docker-compose.dev.yml` as `docker-compose.custom.yml`.
 1. In the `docker-compose.custom.yml` file, replace `core_cms` with `sad_cms`, e.g.:
