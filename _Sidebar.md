@@ -12,6 +12,7 @@
     - [[How to Update Version]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
+    - [[Not Found: core markup nav]]
 - Proposals
     - [(Core-Portal) Ideas to Share Components Across CMS And Portal](https://github.com/TACC/Core-Portal/wiki/Ideas-to-Share-Components-Across-CMS-And-Portal)
     - [[Static Article Plugins]]
