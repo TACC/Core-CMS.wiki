@@ -169,27 +169,44 @@ The default docker compose file has container name(s) that will conflict with Po
 
 1. Update the relevant `docker-compose` config file to sync local stand-alone CMS content:
 
-    <details><summary>Volumes to Add to and Change in Nginx</summary>
+    <details><summary>Volumes to Add to and Change in <code>cms</code> Container</summary>
 
-    To ensure Nginx container has actual directory contents, not broken symlink(s).
+    To ensure CMS container mostly uses stand-alone CMS, not Portal's internal CMS.
 
-    1. Add these replacements in `services`:`nginx`:`volumes`:
+    1. Add these replacements in `services`:`cms`:`volumes`:
 
-        - `../../cms/` → `../../cms-standalone/`
+        - `../../cms-standalone:/code`
+        - `../cms/settings_local.py:/code/taccsite_cms/settings_local.py`
 
-    2. Make these replacements in `services`:`nginx`:`volumes`:
+    2. Add new file `server/conf/cms/settings_local.py` with content
+        ```
+        INCLUDES_CORE_PORTAL = True
+        ```
 
-        - `../../cms/` → `../../cms-standalone/`*
+        > This tells the stand-alone CMS to provide CMS navigation markup (for the Portal).
 
-        > \* __Except__ for `../../cms/media`, because it was __not__ changed in `services`:`cms`:`volumes`.\
+    3. Make these replacements in `services`:`cms`:`volumes`:
 
-    3. (If using "Docs" "Method C") Make these replacements in `services`:`nginx`:`volumes`:
-
-        - `../../docs/` → `../../docs-standalone/`
+        - `../../cms-standalone/static:/code/static` → `../../cms-standalone/static:/code/static`
 
     </details>
 
-    <details><summary>Values to Change (only for "Docs" "Method A" and "Method B")</summary>
+    <details><summary>Volumes to Add to <code>nginx</code> Container</summary>
+
+    To ensure Nginx container has actual directory contents, not broken symlink(s).
+
+    1. Add these volumes in `services`:`nginx`:`volumes`:
+
+        - `../../cms-standalone/static:/srv/www/portal/server/cms/static`
+        - `../../cms/media:/srv/www/portal/server/cms/media`
+
+    2. (If using "Docs" "Method C") Add these volumes in `services`:`nginx`:`volumes`:
+
+        - `../../docs-standalone:/srv/www/portal/server/docs`
+
+    </details>
+
+    <details><summary>Values to Change in <code>docs</code> Container (only for "Docs" "Method A" and "Method B")</summary>
 
     Replace the `services`:`docs`:`image` with the one from "Docs" "Method A/B" step 4.
 
