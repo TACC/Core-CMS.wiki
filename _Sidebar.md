@@ -10,7 +10,7 @@
     - [[Prevent Cache]]
     - [[Core CMS Plugins]]
     - [[How to Update Version]]
-    - [[Stylesheet Source Directory Readme]]
+    - [[CSS Source Directory Readme]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
     - [[Not Found: core/markup/nav|Not-Found:--core-markup-nav]]
