@@ -112,10 +112,10 @@ The default docker compose file has container name(s) that will conflict with Po
 1. Have an existing [frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) in which you know how to develop.
 1. Checkout relevant branch.⁵
 1. Copy `docker-compose.yml` as `docker-compose.custom.yml`.
-1. Add `server/docs-standalone` on its own line in `.git/info/exclude`.*
+1. Add `docker-compose.custom.yml` on its own line in `.git/info/exclude`.*
 
     > * This tells Git to ignore this new directory with __no__ need to edit `.gitignore`.
-1. In the `docker-compose.custom.yml` file, disable volume in `services`:`cms`:`volumes`.
+1. In the `docker-compose.custom.yml` file, disable volume in `services`:`frontera_docs`:`volumes`.
 
     <details><summary>Volumes to Disable</summary>
 
@@ -133,12 +133,12 @@ The default docker compose file has container name(s) that will conflict with Po
 
     - If testing a change to requirements or docker config, then rebuild _without cache_ ([source][rebuild-container]):
         1. `docker-compose -f docker-compose.custom.yml build --no-cache frontera_docs`
-        2. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d frontera_docs`
+        2. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps frontera_docs`
     - If testing a change to just docs and assets, then you may recreate and restart:
-        1. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps -d frontera_docs`
+        1. `docker-compose -f docker-compose.custom.yml up --force-recreate --no-deps frontera_docs`
 
     </details>
-1. Wait for build to complete (inside Docker container).
+1. Wait for build to complete.
 
 ### Portal
 
