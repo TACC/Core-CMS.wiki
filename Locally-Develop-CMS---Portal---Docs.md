@@ -38,7 +38,7 @@ The default docker compose file has container name(s) that will conflict with Po
 
 1. Follow [How to Use a Custom Docker Compose File](https://github.com/TACC/Core-CMS/wiki/How-to-Use-a-Custom-Docker-Compose-File).
 1. (If docker containers are running) Stop (i.e. bring `down`) the docker containers.
-1. Rebuild the `cms` docker container using custom docker compose file.
+1. Rebuild and/or Restart the `cms` docker container using custom docker compose file.
 
     <details><summary>Commands to Run</summary>
 
@@ -127,7 +127,7 @@ The default docker compose file has container name(s) that will conflict with Po
     </details>
 
 1. __For each change__, follow the next steps:
-1. Rebuild the `docs` docker container _without cache_. ([source][rebuild-container])
+1. Rebuild and/or Restart the `docs` docker container _without cache_. ([source][rebuild-container])
 
     <details><summary>Commands to Run</summary>
 
@@ -212,7 +212,7 @@ The default docker compose file has container name(s) that will conflict with Po
 
     </details>
 
-1. Rebuild the `cms` docker container _without cache_. ([source][rebuild-container])
+1. Restart the `cms` docker container _without cache_. ([source][rebuild-container])
 
     <details><summary>Commands to Run</summary>
 
@@ -224,7 +224,7 @@ The default docker compose file has container name(s) that will conflict with Po
 
     </details>
 
-1. Rebuild the `docs` docker container _without cache_. ([source][rebuild-container])
+1. Restart the `docs` docker container _without cache_. ([source][rebuild-container])
 
     <details><summary>Commands to Run</summary>
 
@@ -236,7 +236,7 @@ The default docker compose file has container name(s) that will conflict with Po
 
     </details>
 
-1. (might be necessary) (could be overkill) Rebuild the `nginx` docker container _without cache_. ([source][rebuild-container])
+1. (might be necessary) (could be overkill) Restart the `nginx` docker container _without cache_. ([source][rebuild-container])
 
     <details><summary>Commands to Run</summary>
 
