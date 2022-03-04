@@ -11,6 +11,7 @@
     - [[Core CMS Plugins]]
     - [[How to Update Version]]
     - [[CSS Source Directory Readme]]
+    - [[How to Use DjangoCMS Transfer]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
     - [[Not Found: core/markup/nav|Not-Found:--core-markup-nav]]
