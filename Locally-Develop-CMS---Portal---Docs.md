@@ -53,7 +53,7 @@ The default docker compose file has container name(s) that will conflict with Po
 1. (If error contacting database) Stop (i.e. bring `down`) then Restart (i.e. bring `up`) the docker containers.⁴
 1. (If building assets locally) In the CMS container, run `python manage.py collectstatic --no-input`.
 
-> __Important__: Any code or command referencing `core_cms` or `core_cms_...` must instead be `sad_cms` or `sad_cms_...`, e.g.:
+> __⚠__ Any code or command referencing `core_cms` or `core_cms_...` must instead be `sad_cms` or `sad_cms_...`, e.g.:
 > - in `docker-compose.custom.yml`
 > - in `secrets.py`
 > - in `README.md` (do not edit, just remember to change if copying its commands)
