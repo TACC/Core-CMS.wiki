@@ -31,7 +31,7 @@
     __`python3 manage.py cms list apphooks`__
 
     ```shell
-    BlogApp[instance: Blog] (draft/published)
+    BlogApp[instance: ...] (draft/published)
     ```
 
 2. Uninstall relevant "apphooks":
@@ -61,10 +61,17 @@
 
 4. Reverse migrations for `djangocms_blog` _app_.¹
 
-    __`python3 manage.py cms uninstall apphooks BlogApp --noinput`__
+    __`python3 manage.py migrate djangocms_blog zero`__
 
     ```shell
-    no 'BlogApp' apphooks found
+    Operations to perform:
+      Unapply all migrations: djangocms_blog
+    Running migrations:
+      Rendering model states... DONE
+      ...
+      Unapplying djangocms_blog.0003_auto_20141201_2252... OK
+      Unapplying djangocms_blog.0002_post_sites... OK
+      Unapplying djangocms_blog.0001_initial... OK
     ```
 
 5. Remove "NEWS / BLOG" settings. (Restart server.)﹡

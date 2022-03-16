@@ -85,7 +85,7 @@
     __`python3 manage.py cms list apphooks`__
 
     ```shell
-    BlogApp[instance: Blog] (draft/published)
+    BlogApp[instance: ...] (draft/published)
     ```
 
 8. Confirm `djangocms_blog` _app_ is installed and active.
