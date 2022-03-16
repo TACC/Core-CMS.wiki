@@ -1,5 +1,3 @@
-## Steps
-
 <details><summary>Legend</summary>
 
 1. Step to perform:
@@ -13,6 +11,8 @@
     > ☑ Note
 
 </details>
+
+## Steps
 
 > ☑ The `djangocms-blog` _package_ and all its dependencies are installed in Core CMS by default.⁰
 
