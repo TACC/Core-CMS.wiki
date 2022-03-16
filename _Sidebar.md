@@ -12,7 +12,7 @@
     - [[How to Update Version]]
     - [[CSS Source Directory Readme]]
     - [[How to Use DjangoCMS Transfer]]
-    - [[How to Uninstall DjangoCMS Blog/News]]
+    - [[How to Uninstall DjangoCMS Blog i.e. News]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
     - [[Not Found: core/markup/nav|Not-Found:--core-markup-nav]]
