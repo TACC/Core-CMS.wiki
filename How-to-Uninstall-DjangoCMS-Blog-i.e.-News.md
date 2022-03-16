@@ -18,13 +18,13 @@
 
 0. (Optional) Confirm "app" is installed and active.
 
-    1. Open CMS Pages admin UI. News page has 🧩 icon?﹡
+    1. Open CMS Pages admin UI. News page has 🧩. icon?﹡
     2. Open News page while logged in. Admin toolbar has "Blog" link?
     3. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
 
     <br />
 
-    > ﹡ In same column where Home page has 🏠 icon.
+    > ﹡ In same column where Home page has 🏠. icon.
 
 1. Confirm "apphooks" are installed:
 
@@ -52,12 +52,12 @@
     no 'BlogApp' apphooks found
     ```
 
-    1. Open CMS Pages admin UI. News page has __no__ 🧩 icon.﹡
+    1. Open CMS Pages admin UI. News page has __no__ 🧩. icon.﹡
     2. Open News page while logged in. Admin toolbar has __no__ "Blog" link.
 
     <br />
 
-    > ﹡ In same column where Home page has 🏠 icon.
+    > ﹡ In same column where Home page has 🏠. icon.
 
 4. Reverse migrations for `djangocms_blog`.¹
 
