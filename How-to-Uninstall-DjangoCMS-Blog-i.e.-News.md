@@ -14,8 +14,6 @@
 
 </details>
 
-### Steps
-
 > ☑ The `djangocms-blog` _package_ and all its dependencies are installed in Core CMS by default.⁰
 
 0. Confirm `djangocms_blog` _app_ is installed and active.
