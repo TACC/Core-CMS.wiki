@@ -12,6 +12,7 @@
     - [[How to Update Version]]
     - [[CSS Source Directory Readme]]
     - [[How to Use DjangoCMS Transfer]]
+    - [[How to Install DjangoCMS Blog i.e. News]]
     - [[How to Uninstall DjangoCMS Blog i.e. News]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
