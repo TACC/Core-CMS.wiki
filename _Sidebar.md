@@ -14,6 +14,7 @@
     - [[How to Use DjangoCMS Transfer]]
     - [[How to Install DjangoCMS Blog i.e. News]]
     - [[How to Uninstall DjangoCMS Blog i.e. News]]
+    - [[How to Restart the CMS Server]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
     - [[Not Found: core/markup/nav|Not-Found:--core-markup-nav]]
