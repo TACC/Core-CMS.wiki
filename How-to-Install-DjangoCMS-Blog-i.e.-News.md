@@ -102,6 +102,6 @@
 
 ¹ Migrate __after__ adding `djangocms_blog` to `INSTALLED_APPS` (which should happen as a result of adding "NEWS / BLOG" settings) or else migrations can not occur (because `djangocms_blog` will not exist in the project to provide the migrations).
 
-² Remote servers deployed with a build system can be restarted by re-deploying. Remote servers deployed manually can be restarted by commands specific to the machine. Local servers can be restarted by making noop change to `settings.py` (ex: save file in editor or `touch taccsite_cms/settings.py`).
+² See [How to Restart the CMS Server](https://github.com/TACC/Core-CMS/wiki/How-to-Restart-the-CMS-Server).
 
 ³ A CMS admin on the CMD staff usually serves this role. Or maybe you serve this role.
