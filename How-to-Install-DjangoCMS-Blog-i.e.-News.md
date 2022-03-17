@@ -52,13 +52,7 @@
       ...
     ```
 
-    After this, if home page is opened, there is an error.
-
-4. (Optional) Confirm `djangocms_blog` _app_ migrations were successful.
-
-    - Open home page. See __no__ error.
-
-5. Add Blog config i.e. "apphook" config.
+4. Add Blog config i.e. "apphook" config.
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS BLOG", add a Blog config.
@@ -68,7 +62,7 @@
         - OBJECT NAME: The CMS name for a Blog item. (default: "Article")
     4. (Optional) Ask a CMS admin aware of the client needs³ fro remaining values.
 
-6. Add Blog instance i.e. "apphook".
+5. Add Blog instance i.e. "apphook".
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS", add a Page.
@@ -77,10 +71,12 @@
         - SLUG
     4. Save the page.
     5. Edit the Page's Advanced Settings.
-    6. Set APPLICATION to "Blog".
-    7. Confirm APPLICATION CONFIGURATIONS is set to the correct config.
+    6. Set the following values:
+        - ATTACHED MENU: "Blog menu"
+        - APPLICATION: "Blog"
+        - APPLICATION CONFIGURATIONS: (auto set upon setting APPLICATION)
 
-7. (Optional) Confirm Blog is configured i.e. "apphooks" are in place:
+6. (Optional) Confirm Blog is configured i.e. "apphooks" are in place:
 
     __`python3 manage.py cms list apphooks`__
 
@@ -88,7 +84,7 @@
     BlogApp[instance: ...] (draft/published)
     ```
 
-8. Confirm `djangocms_blog` _app_ is installed and active.
+7. Confirm `djangocms_blog` _app_ is installed and active.
 
     1. Open CMS Pages admin UI. Blog/News page has 🧩. icon?﹡
     2. Open Blog/News page while logged in. Admin toolbar has "Blog" link?
