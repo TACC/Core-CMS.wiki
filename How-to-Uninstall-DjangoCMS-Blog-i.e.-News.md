@@ -52,6 +52,7 @@
     no 'BlogApp' apphooks found
     ```
 
+    0. Restart server.²
     1. Open CMS Pages admin UI. Blog/News page has __no__ 🧩. icon.﹡
     2. Open Blog/News page while logged in. Admin toolbar has __no__ "Blog" link.
 
@@ -74,13 +75,17 @@
       Unapplying djangocms_blog.0001_initial... OK
     ```
 
-5. Remove "NEWS / BLOG" settings. (Restart server.)﹡
+5. Delete the Blog/News page.
+
+   > ⚠ If you skip this step, _then **re-install** blog_, you **might** have an error about a missing `BlogConfig`.
+
+6. Remove "NEWS / BLOG" settings. (Restart server.)﹡
 
     > ﹡ Just editting a `settings_custom.py` __might__ be adequate to restart server.²
 
     > ⚠ If settings has `BLOG_AUTO_SETUP = True`, then do __not__ do anything to restart server or else "apphooks" will be recreated.
 
-6. Confirm `djangocms_blog` _app_ is __not__ installed __nor__ active.
+7. Confirm `djangocms_blog` _app_ is __not__ installed __nor__ active.
 
     1. Open CMS Pages admin UI. Blog/News page has __no__ 🧩. icon.﹡
     2. Open Blog/News page while logged in. Admin toolbar has __no__ "Blog" link.

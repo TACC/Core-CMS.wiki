@@ -30,13 +30,11 @@
 
     > ﹡ Just editting a `settings_custom.py` __might__ be adequate to restart server.²
 
-    > ☑ If settings has `BLOG_AUTO_SETUP = True`, then skip to final step.
-
 2. Confirm `djangocms_blog` _app_ is installed.
 
     1. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
 
-    Also, if home page is opened, there is an error.
+    Also, if any CMS page is opened, there is a `djangocms_blog...` error.
 
 3. Migrate `djangocms_blog` _app_.¹
 
@@ -51,6 +49,8 @@
       Applying djangocms_blog.0003_auto_20141201_2252...
       ...
     ```
+
+    > ☑ If settings has `BLOG_AUTO_SETUP = True`, then skip to final step.
 
 4. Add Blog config i.e. "apphook" config.
 
