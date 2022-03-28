@@ -60,9 +60,9 @@
         - INSTANCE NAME: Uncertain. Set to the same value as "APPLICATION TITLE". (default: "Blog")
         - APPLICATION TITLE: Title of the `BlogConfig` instance created by Auto setup. (default: "Blog")
         - OBJECT NAME: The CMS name for a Blog item. (default: "Article")
-    4. (Optional) Ask a CMS admin aware of the client needs³ fro remaining values.
+    4. (Optional) Ask a CMS admin aware of the client needs³ for remaining values.
 
-5. Add Blog instance i.e. "apphook".
+5. Add Blog instance i.e. "apphook" to a Page.
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS", add a Page.
@@ -74,7 +74,14 @@
     6. Set the following values:
         - ATTACHED MENU: "Blog menu"
         - APPLICATION: "Blog"
-        - APPLICATION CONFIGURATIONS: (auto set upon setting APPLICATION)
+        - APPLICATION CONFIGURATIONS: (appears only after choosing APPLICATION)
+          _(Check whether auto-set value is accurate.)_
+    7. Publish page.*
+    8. Restart server.*
+
+    <br />
+
+    > ﹡ Page must be published before server restart. Otherwise, new page will not render blog content.
 
 6. (Optional) Confirm Blog is configured i.e. "apphooks" are in place:
 
@@ -94,6 +101,14 @@
 
     > ﹡ In same column where Home page has 🏠. icon.
 
+8. Confirm new Blog instance is working.
+
+    1. Add and publish an article. Article shows up on new page?
+    2. Open new page while logged in. Page shows "No articles found"?
+
+    <br />
+
+    > ☑ If article is not published, it will not show.
 
 
 ---
