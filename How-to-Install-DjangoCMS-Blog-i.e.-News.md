@@ -113,7 +113,7 @@
 
 ---
 
-⁰ After [FP-1487], the _package_ `djangocms_blog` might __not__ be installed by default.
+⁰ After [FP-1487](https://jira.tacc.utexas.edu/browse/FP-1487), the _package_ `djangocms_blog` might __not__ be installed by default.
 
 ¹ Migrate __after__ adding `djangocms_blog` to `INSTALLED_APPS` (which should happen as a result of adding "NEWS / BLOG" settings) or else migrations can not occur (because `djangocms_blog` will not exist in the project to provide the migrations).
 
