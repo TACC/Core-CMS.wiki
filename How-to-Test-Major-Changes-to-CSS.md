@@ -27,7 +27,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     </details>
 3. <details><summary>Confirm CSS on <strong>new</strong> branch builds for <code>frontera-cms</code>.</summary>
 
-	Follow __this__ branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
+	Follow __new__ branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
   	</details>
 4. <details><summary>Replace that copied old build output with new build output (do not stage).</summary>
@@ -75,7 +75,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     </details>
 10. <details><summary>Confirm CSS <strong>new</strong> branch builds for <code>core-cms</code>.</summary>
 
-	Follow __this__ branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
+	Follow __new__ branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
   	</details>
 11. <details><summary>Replace that copied old build output with new build output (do not stage).</summary>
