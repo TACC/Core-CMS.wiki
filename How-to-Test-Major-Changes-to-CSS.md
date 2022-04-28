@@ -2,13 +2,14 @@
 
 Confirm similar or identical build output for project(s) on **default** branch versus **the branch to test**.
 
-When checking out branches, do **not** forget to `git submodule update`, otherwise the test _will_ fail.
+> When checking out branches:
+> - __If__ branch has change to dependency or version of dependency, __then__ run `npm ci`.
+> - __If__ branch has change to `taccsite_custom`, __then__ run `git submodule update`.
 
 0. <details><summary>Clean out any previous testing you may have done with these steps.</summary>
 
     ```bash
     git rm -rf taccsite_cms/static/site_cms/css/build-for-compare
-    npm ci
     ```
 
 1. <details><summary>Confirm CSS on <strong>default</strong> branch builds for <code>frontera-cms</code>.</summary>
