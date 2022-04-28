@@ -13,7 +13,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 
 1. <details><summary>Confirm <strong>old</strong> CSS build process works for <code>frontera-cms</code>.</summary>
 
-	Follow `main` branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
+	Follow **default** branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
   	</details>
 2. <details><summary>Copy build output to new directory, and stage the change with Git.</summary>
@@ -49,7 +49,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 6. <details><summary>Confirm you see <strong>only</strong> relevant staged changes.</summary>
 
     - (via `git status`) You should _only_ see "Changes to be committed" for `build-for-compare/`.
-    - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.¹
+    - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.
 
     </details>
 7. <details><summary>Clean out <strong>new</strong> build process.</summary>
@@ -61,7 +61,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 
 8. <details><summary>Confirm <strong>old</strong> CSS build process works for <code>core-cms</code>.</summary>
 
-	Follow `main` branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
+	Follow **default** branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
   	</details>
 9. <details><summary>Copy build output to new directory, and stage the change with Git.</summary>
@@ -96,11 +96,9 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 13. <details><summary>Confirm you see <strong>only</strong> staged changes.</summary>
 
     - (via `git status`) You should _only_ see "Changes to be committed" for `build-for-compare/`.
-    - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.¹
+    - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.
 
     </details>
 14. Repeat as desired for each project.
 
 ---
-
-¹ Files `taccsite_cms/settings.json` and `taccsite_cms/.env` will appear as new. You may ignore them. They are for `main` branch, but removed from **this** branch.
