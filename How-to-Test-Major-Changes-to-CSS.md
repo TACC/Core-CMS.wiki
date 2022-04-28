@@ -21,7 +21,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     ```bash
     rm -rf taccsite_cms/static/site_cms/css/build-for-compare
     cp -r taccsite_cms/static/site_cms/css/build taccsite_cms/static/site_cms/css/build-for-compare
-    git add taccsite_cms/static/site_cms/css/buid-for-compare
+    git add taccsite_cms/static/site_cms/css/build-for-compare
     ```
 
     </details>
@@ -34,7 +34,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 
     ```bash
     rm -rf taccsite_cms/static/site_cms/css/build-for-compare
-    cp -r taccsite_cms/static/site_cms/css/build taccsite_cms/static/site_cms/css/buid-for-compare
+    cp -r taccsite_cms/static/site_cms/css/build taccsite_cms/static/site_cms/css/build-for-compare
     ```
 
     </details>
