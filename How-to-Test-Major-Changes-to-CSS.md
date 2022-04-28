@@ -4,14 +4,14 @@ Confirm identical build output for project(s) on **default** branch versus **the
 
 When checking out branches, do **not** forget to `git submodule update`, otherwise the test _will_ fail.
 
-0. <details><summary>Clean out any previous testing following these steps.</summary>
+0. <details><summary>Clean out any previous testing you may have done with these steps.</summary>
 
     ```bash
     git rm -rf taccsite_cms/static/site_cms/css/build-for-compare
     rm -rf node_modules
     ```
 
-1. <details><summary>Confirm <strong>old</strong> CSS build process works for <code>frontera-cms</code>.</summary>
+1. <details><summary>Confirm CSS on <strong>default</strong> branch builds for <code>frontera-cms</code>.</summary>
 
 	Follow **default** branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
@@ -25,7 +25,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     ```
 
     </details>
-3. <details><summary>Confirm <strong>new</strong> CSS build process works for <code>frontera-cms</code>.</summary>
+3. <details><summary>Confirm CSS on <strong>new</strong> branch builds for <code>frontera-cms</code>.</summary>
 
 	Follow __this__ branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
@@ -52,14 +52,14 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.
 
     </details>
-7. <details><summary>Clean out <strong>new</strong> build process.</summary>
+7. <details><summary>Clean out <strong>new</strong> branch's built CSS.</summary>
 
     ```bash
     git rm -rf taccsite_cms/static/site_cms/css/build-for-compare
     rm -rf node_modules
     ```
 
-8. <details><summary>Confirm <strong>old</strong> CSS build process works for <code>core-cms</code>.</summary>
+8. <details><summary>Confirm CSS on <strong>default</strong> branch builds for <code>core-cms</code>.</summary>
 
 	Follow **default** branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
@@ -73,7 +73,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     ```
 
     </details>
-10. <details><summary>Confirm <strong>new</strong> CSS build process works for <code>core-cms</code>.</summary>
+10. <details><summary>Confirm CSS <strong>new</strong> branch builds for <code>core-cms</code>.</summary>
 
 	Follow __this__ branch's instructions to build for Frontera CMS. (No need to `collectstatic`.)
 
@@ -100,5 +100,3 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 
     </details>
 14. Repeat as desired for each project.
-
----
