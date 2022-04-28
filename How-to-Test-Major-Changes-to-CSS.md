@@ -8,7 +8,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
 
     ```bash
     git rm -rf taccsite_cms/static/site_cms/css/build-for-compare
-    rm -rf node_modules
+    npm ci
     ```
 
 1. <details><summary>Confirm CSS on <strong>default</strong> branch builds for <code>frontera-cms</code>.</summary>
@@ -51,14 +51,14 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     - (via `git status`) You _should_ see "Changes to be committed" for `build-for-compare/`.
     - (via `git status`) You _may_ see "Changes not staged for commit" for `build-for-compare/`.
 
-    The test instructions that led you to this document will clarify whether you should see "Changes not staged for commit" (represents build output change) and if so, what should have changed.
+    <br />The test instructions that led you to this document will clarify whether you should see "Changes not staged for commit" (represents build output change) and if so, what should have changed.
 
     </details>
 7. <details><summary>Clean out <strong>new</strong> branch's built CSS.</summary>
 
     ```bash
     git rm -rf taccsite_cms/static/site_cms/css/build-for-compare
-    rm -rf node_modules
+    npm ci
     ```
 
 8. <details><summary>Confirm CSS on <strong>default</strong> branch builds for <code>core-cms</code>.</summary>
@@ -100,7 +100,7 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     - (via `git status`) You _should_ see "Changes to be committed" for `build-for-compare/`.
     - (via `git status`) You _may_ see "Changes not staged for commit" for `build-for-compare/`.
 
-    The test instructions that led you to this document will clarify whether you should see "Changes not staged for commit" (represents build output change) and if so, what should have changed.
+    <br />The test instructions that led you to this document will clarify whether you should see "Changes not staged for commit" (represents build output change) and if so, what should have changed.
 
     </details>
 14. Repeat as desired for each project.
