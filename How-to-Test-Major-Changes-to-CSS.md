@@ -1,6 +1,6 @@
 ## Steps
 
-Confirm identical build output for project(s) on **default** branch versus **the branch to test**.
+Confirm similar or identical build output for project(s) on **default** branch versus **the branch to test**.
 
 When checking out branches, do **not** forget to `git submodule update`, otherwise the test _will_ fail.
 
@@ -48,8 +48,10 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     </details>
 6. <details><summary>Confirm you see <strong>only</strong> relevant staged changes.</summary>
 
-    - (via `git status`) You should _only_ see "Changes to be committed" for `build-for-compare/`.
-    - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.
+    - (via `git status`) You _should_ see "Changes to be committed" for `build-for-compare/`.
+    - (via `git status`) You _may_ see "Changes not staged for commit" for `build-for-compare/`.
+
+    The test instructions that led you to this document will clarify whether you should see "Changes not staged for commit" (represents build output change) and if so, what should have changed.
 
     </details>
 7. <details><summary>Clean out <strong>new</strong> branch's built CSS.</summary>
@@ -95,8 +97,10 @@ When checking out branches, do **not** forget to `git submodule update`, otherwi
     </details>
 13. <details><summary>Confirm you see <strong>only</strong> staged changes.</summary>
 
-    - (via `git status`) You should _only_ see "Changes to be committed" for `build-for-compare/`.
-    - (via `git status`) You should _not_ see "Changes not staged for commit" for `build-for-compare/`.
+    - (via `git status`) You _should_ see "Changes to be committed" for `build-for-compare/`.
+    - (via `git status`) You _may_ see "Changes not staged for commit" for `build-for-compare/`.
+
+    The test instructions that led you to this document will clarify whether you should see "Changes not staged for commit" (represents build output change) and if so, what should have changed.
 
     </details>
 14. Repeat as desired for each project.
