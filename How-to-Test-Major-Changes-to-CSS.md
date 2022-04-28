@@ -1,6 +1,6 @@
 ## Steps
 
-Confirm identical build output for project(s) on *`main`* branch versus **the branch to test**.
+Confirm identical build output for project(s) on **default** branch versus **the branch to test**.
 
 When checking out branches, do **not** forget to `git submodule update`, otherwise the test _will_ fail.
 
