@@ -1,5 +1,7 @@
 ### Steps
 
+These instructions assume you are in [TACC/Core-CMS](https://github.com/TACC/Core-CMS) and have already run `git submodule init` and `gist submodule update`.
+
 1. Change the pinned commit of submodule.\
     _(Downloads code from different commit of `cms-site-resources` repo to `taccsite_custom/`.)_
 
