@@ -262,10 +262,7 @@ The CMS service has likely crashed.
     - If you see `ModuleNotFoundError: No module named 'test_without_migrations'`, then continue to next step.
     - If you see `ModuleNotFoundError: No module named 'some_module.you_know_exists'`, then check `settings.py` for syntax error within `INSTALLED_APPS`.
     - If you see something else, then this document has no specific guidance.
-2. `docker exec -it core_portal_cms /bin/bash`
-    - `pip3 install --no-cache-dir -r requirements.txt`
-    - `exit`
-3. Restart the CMS service. Methods:
+2. Restart the CMS service. Methods:
     - In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
     - `docker-compose -f server/conf/docker/docker-compose-dev.all.custom.yml restart cms`
 
