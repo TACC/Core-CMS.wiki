@@ -267,7 +267,7 @@ The CMS service has likely crashed.
     - `exit`
 3. Restart the CMS service. Methods:
     - In Docker Desktop's Dashboard, in the `core_portal_cms`, click "↻" button.
-    - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart cms`
+    - `docker-compose -f server/conf/docker/docker-compose-dev.all.custom.yml restart cms`
 
 </details>
 <details><summary>Either <code>cep.dev</code> or <code>cep.dev/workbench</code> Returns 502 Server Error</summary>
@@ -276,7 +276,7 @@ The Nginx service has likely crashed.
 
 1. Restart the Nginx service:
     - In Docker Desktop's Dashboard, in the `core_portal_nginx`, click "↻" button.
-    - `docker-compose -f server/conf/docker/docker-compose-dev.all.debug.yml restart nginx`
+    - `docker-compose -f server/conf/docker/docker-compose-dev.all.custom.yml restart nginx`
 
 </details>
 
