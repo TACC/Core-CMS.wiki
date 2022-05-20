@@ -27,11 +27,11 @@
         - APPLICATION CONFIGURATIONS: (appears only after choosing APPLICATION)
           _(Check whether auto-set value is accurate.)_
     7. Publish page.*
-    8. Restart server.*
+    8. __Restart server.__*
 
     <br />
 
-    > ﹡ Page must be published before server restart. Otherwise, new page will not render blog content.
+    > ﹡ __Page must be published before server restart.__ Otherwise, new page will not render blog menu nor content.
 
 7. Confirm `djangocms_blog` _app_ is installed and active.
 
