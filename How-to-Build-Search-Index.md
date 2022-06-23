@@ -1,6 +1,6 @@
 Site search requires an index of content available to search.
 
-### Requirements
+## Requirements
 
 <details>
 
