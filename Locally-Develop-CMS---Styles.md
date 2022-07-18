@@ -48,7 +48,7 @@ Test workspace available as a repo:
 
     ❌ This currently fails with `Error: Fractal themes must inherit from the base Theme class.`
 
-    💡 The problem seems to be with de-duping. See [#512](https://github.com/TACC/Core-CMS/pull/) "Known Issues".
+    💡 The problem seems to be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
 ### D. ❌ Using [`npx link`](https://github.com/privatenumber/link)
 
@@ -71,7 +71,7 @@ Test workspace available as a repo:
 
     ❌ This currently fails with `Error: Fractal themes must inherit from the base Theme class.`
 
-    💡 The problem seems to be with de-duping. See [#512](https://github.com/TACC/Core-CMS/pull/) "Known Issues".
+    💡 The problem seems to be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
 ### E. 👎 Using [@tacc/core-styles](https://www.npmjs.com/package/@tacc/core-styles)
 
