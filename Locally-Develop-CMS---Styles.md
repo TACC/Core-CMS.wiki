@@ -92,9 +92,11 @@ The following ideas _might_ affect [tup-ui].
 
 ---
 
-### 🤔 F. Return Core-Styles to [its own repo][core-styles]
+### 👎 F. Return Core-Styles to [its own repo][core-styles]
 
 Because `core-styles` being a sub-directory makes it tricky for clients to pin, we could move core-styles to [its own repo][core-styles] again, then all clients could just test `core-styles` by installing it off the relevant branch.
+
+❌ Seems to defeat the purpose of having a monorepo.
 
 ### ❓ G. Investigate [Git Subtree][git-subtree]
 
