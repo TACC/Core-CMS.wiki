@@ -1,6 +1,8 @@
 ## Options
 
 [tup-ui]: https://github.com/TACC/tup-ui/
+[core-styles]: https://github.com/TACC/Core-Styles
+[git-subtree]: https://www.atlassian.com/git/tutorials/git-subtree
 
 ### A. ✅ Using [`npm pack`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description)
 
@@ -83,3 +85,19 @@ Test workspace available as a repo:
 2. Publish a new version of `@tacc/core-styles`.
 
 > ⚠️ We should **not** publish versions just for testing!
+
+---
+
+The following changes are untested.
+
+---
+
+### 🤔 F. Return Core-Styles to [its own repo][core-styles]
+
+Because `core-styles` being a sub-directory makes it tricky for clients to pin, we could move core-styles to [its own repo][core-styles] again, then all clients could just test `core-styles` by installing it off the relevant branch.
+
+### ❓ G. Investigate [Git Subtree][git-subtree]
+
+The [`git subtree`][git-subtree] feature allows cloning just a sub-directory of a repo.
+
+> ⚠️ I do not yet know how it can help nor how to use it. — Wes B.
