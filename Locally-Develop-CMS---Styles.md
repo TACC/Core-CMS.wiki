@@ -48,7 +48,7 @@ Test workspace available as a repo:
 
     ❌ This currently fails with `Error: Fractal themes must inherit from the base Theme class.`
 
-    💡 The problem seems to be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
+    💡 The problem might be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
 ### D. ❌ Using [`npx link`](https://github.com/privatenumber/link)
 
