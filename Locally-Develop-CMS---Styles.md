@@ -46,9 +46,13 @@ Test workspace available as a repo:
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
-    ❌ This currently fails with `Error: Fractal themes must inherit from the base Theme class.`
+    ❌ This currently fails (at `npm run build:css`) with an error about `postcss-cli` being unavailable.
 
-    💡 The problem seems to be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
+    ❌ Using `npm link` [has 4 "footgun" problems](https://hirok.io/posts/avoid-npm-link#4-footguns-of-npm-link).
+
+    ❌ Running `npm run build:demo --project=core-cms`) would cause `Error: Fractal themes must inherit from the base Theme class.`
+
+    💡 The problem might be with [de-duping](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
 ### D. ❌ Using [`npx link`](https://github.com/privatenumber/link)
 
@@ -69,7 +73,7 @@ Test workspace available as a repo:
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
-    ❌ This currently fails with `Error: Fractal themes must inherit from the base Theme class.`
+    ❌ This currently fails (at `npm run build:demo`) with `Error: Fractal themes must inherit from the base Theme class.`
 
     💡 The problem might be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
