@@ -88,7 +88,7 @@ Test workspace available as a repo:
 
 ---
 
-The following changes are untested.
+The following ideas _might_ affect [tup-ui].
 
 ---
 
