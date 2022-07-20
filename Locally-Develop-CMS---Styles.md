@@ -2,6 +2,7 @@
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-styles]: https://github.com/TACC/Core-Styles
+[core-cms]: https://github.com/TACC/Core-CMS
 [git-subtree]: https://www.atlassian.com/git/tutorials/git-subtree
 
 ### A. ✅ Using [`npm pack`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description)
@@ -26,8 +27,43 @@
 
 ### B. ✅ Using [NPM Workspaces](https://docs.npmjs.com/cli/v8/using-npm/workspaces)
 
-Test workspace available as a repo:
-- https://github.com/wesleyboar/Core-Workspace
+Either:
+1. Clone template repository https://github.com/wesleyboar/Core-Workspace.
+2. Follow the steps in its Readme.
+
+Or:
+
+<details><summary>Set up your own <a href="https://docs.npmjs.com/cli/v8/using-npm/workspaces">NPM workspace<a/> <sub>(click to toggle steps)</sub></summary>
+
+1. Create a directory that has a clone of the [Core-CMS] and [tup-ui] repos.
+    - If they are already in such a parent directory, you may continue these steps from that directory.
+2. Add a `package.json` into the directory.
+3. <details><summary>In <code>package.json</code>, add <code>workspaces</code> object of package paths. <sub>(click to toggle example)</sub></summary>
+
+    ```
+      "workspaces": [
+        "core-cms",
+        "tup-ui/libs/core-styles"
+      ],
+    ```
+    </details>
+4. In the directory, run `npm ci`.
+5. In the directory, run `npm run core-cms: npx link ../tup-ui/libs/core-styles`.
+6. Development within [Core-CMS] should automatically use Core-Styles from [tup-ui].
+7. <details><summary>(Optional) You may add convenience scripts within the <code>package.json</code>. <sub>(click to toggle example)</sub></summary>
+
+   ```
+      "scripts": {
+        "core-cms:": "cd core-cms &&",
+        "core-cms:demo": "npm run core-styles: npm run build:css --project=$npm_config_project && npm run core-cms: npm run build --project=$npm_config_project",
+        "core-styles:": "cd tup-ui/libs/core-styles &&",
+        "core-styles:demo": "npm run core-styles: npm run build:css && npm run core-styles: npm run start",
+        "postinstall": "npm run core-cms: npx link ../tup-ui/libs/core-styles"
+      },
+    ```
+    </details>
+
+</details>
 
 ### C. ❌ Using [`npm link`](https://github.com/privatenumber/link)
 
