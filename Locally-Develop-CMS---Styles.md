@@ -1,3 +1,8 @@
+## Prerequisites
+
+1. Your [Core-CMS] clone must be on a branch or commit at or later than `task/fp-1499-cms-pattern-library--general-fix-for-import-paths`.
+2. Your [Core-Styles] clone must be on a branch or commit at or later than `task/fp-1499-cms-pattern-library--general-fix-for-import-paths`.
+
 ## Options
 
 [tup-ui]: https://github.com/TACC/tup-ui/
@@ -57,8 +62,7 @@ Or:
         "core-cms:": "cd core-cms &&",
         "core-cms:demo": "npm run core-styles: npm run build:css --project=$npm_config_project && npm run core-cms: npm run build --project=$npm_config_project",
         "core-styles:": "cd tup-ui/libs/core-styles &&",
-        "core-styles:demo": "npm run core-styles: npm run build:css && npm run core-styles: npm run start",
-        "postinstall": "npm run core-cms: npx link ../tup-ui/libs/core-styles"
+        "core-styles:demo": "npm run core-styles: npm run build:css && npm run core-styles: npm run start"
       },
     ```
     </details>
@@ -88,7 +92,7 @@ Or:
 
     ❌ Using `npm link` [has 4 "footgun" problems](https://hirok.io/posts/avoid-npm-link#4-footguns-of-npm-link).
 
-    ❌ Running `npm run build:demo --project=core-cms`) would cause `Error: Fractal themes must inherit from the base Theme class.`
+    ❌ Running `npm run build:demo --project=core-cms` causes `Error: Fractal themes must inherit from the base Theme class.`
 
     💡 The problem might be with [de-duping](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
@@ -128,11 +132,11 @@ The following ideas _might_ affect [tup-ui].
 
 ---
 
-### 👎 F. Return Core-Styles to [its own repo][core-styles]
+### 💡 F. Return Core-Styles to [its own repo][core-styles]
 
 Because `core-styles` being a sub-directory makes it tricky for clients to pin, we could move core-styles to [its own repo][core-styles] again, then all clients could just test `core-styles` by installing it off the relevant branch.
 
-❌ Seems to defeat the purpose of having a monorepo.
+😕 Seems to defeat the purpose of having a monorepo.
 
 ### ❓ G. Investigate [Git Subtree][git-subtree]
 
