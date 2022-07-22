@@ -37,7 +37,7 @@ Or:
 
 1. Create a directory that has a clone of the [Core-CMS] and [tup-ui] repos.
     - If they are already in such a parent directory, you may continue these steps from that directory.
-2. Add a `package.json` into the directory.
+2. Add a `package.json` into the workspace directory.
 3. <details><summary>In <code>package.json</code>, add <code>workspaces</code> object of package paths. <sub>(click to toggle example)</sub></summary>
 
     ```
@@ -47,10 +47,10 @@ Or:
       ],
     ```
     </details>
-4. In the directory, run `npm ci`.
-5. In the directory, run `npm run core-cms: npx link ../tup-ui/libs/core-styles`.
-6. Development within [Core-CMS] should automatically use Core-Styles from [tup-ui].
-7. <details><summary>(Optional) You may add convenience scripts within the <code>package.json</code>. <sub>(click to toggle example)</sub></summary>
+4. In the workspace directory, run `npm ci`.
+5. In the [Core-CMS] directory, run `npx link ../tup-ui/libs/core-styles`.
+    - Afterward, development within [Core-CMS] should automatically use Core-Styles from [tup-ui].
+6. <details><summary>(Optional) You may add convenience scripts within the <code>package.json</code>. <sub>(click to toggle example)</sub></summary>
 
    ```
       "scripts": {
