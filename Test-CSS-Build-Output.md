@@ -13,8 +13,7 @@
 1. Update `tacciste_custom`:
     - `git submodule update`
         _If nothing happens, that is okay—it just means it is already up to date._
-1. Set `CUSTOM_ASSET_DIR=the-project` in `.env`.
-1. Build CSS: `npm run build`.
+1. Build CSS: `npm run build --project=name-of-project-to-test`.
 1. __Confirm there is *no* error output.__
 1. Copy built CSS to temporary directory for comparison:*
     - `cp -r taccsite_cms/static/site_cms/css/build taccsite_cms/static/site_cms/css/build.test`
@@ -24,11 +23,10 @@
     2. `cd taccsite_custom`
     3. `git add the-project/static/the-project/css/build.test`
     4. `cd ../`
-1. Checkout `quick/simplify-css-processing`.
-    - `git checkout quick/simplify-css-processing`
+1. Checkout the branch to test.
 1. Update `tacciste_custom`:
     - `git submodule update`§
-1. Build CSS: `npm run build`.
+1. Build CSS: `npm run build --project=name-of-project-to-test`.
 1. __Confirm there is *no* error output.__
 1. Overwrite previously copied built CSS with copy of newly built CSS:\*†
     - `rsync -a --delete taccsite_cms/static/site_cms/css/build/ taccsite_cms/static/site_cms/css/build.test/`
