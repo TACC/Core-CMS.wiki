@@ -6,7 +6,7 @@
     - [[Add CMS Page Using Template]]
     - [[How to Build Search Index]]
     - [[Locally Develop CMS + Portal + Docs]]
-    - [[Locally Develop CMS + Styles]]
+    - [[Locally Develop CMS & Styles]]
     - [[Test CSS Build Output]]
     - [[Prevent Cache]]
     - [[Core CMS Plugins]]
