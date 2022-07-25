@@ -166,7 +166,10 @@ The following ideas _might_ affect [tup-ui].
 
 Because `core-styles` being a sub-directory makes it tricky for clients to pin, we could move core-styles to [its own repo][core-styles] again, then all clients could just test `core-styles` by installing it off the relevant branch.
 
-😕 Seems to defeat the purpose of having a monorepo.
+😕 Seems to defeat the purpose of having a monorepo.\
+😕 Will not work if CMS relies on Core-Styles `dist/` (not just `source/`).¹
+
+<sup>¹ Because `dist/` is not committed to Git, thus requires build step to create, which requires any **other** solution.</sup>
 
 </details>
 
