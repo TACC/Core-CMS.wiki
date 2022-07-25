@@ -14,14 +14,16 @@
 
 1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
 2. checkout branch that is appropriate for your development (or testing)
-3. `cd tup-ui/libs/core-styles`
+3. **navigate to Core-Styles in `tup-ui` clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`</sub>
 4. `npm ci`
     _so you can build_
 5. `npm run build`
     _so you have a `dist`_
 5. `npm run pack`
     _so you have a proper package to install_
-6. **return to `core-cms` clone**
+6. **navigate to `core-cms` clone**\
+    <sub>e.g. `cd ../Core-CMS`</sub>
 7. `npm ci`
     _so you can build_
 8. `npm install path-to/core-styles/the-tarball.tgz`
@@ -30,7 +32,7 @@
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
-### B. ✅ Using [NPM Workspaces](https://docs.npmjs.com/cli/v8/using-npm/workspaces)
+### B. ✅ Using [NPM Workspaces](https://docs.npmjs.com/cli/v8/using-npm/workspaces) **and** [`npx link`](https://github.com/privatenumber/link)
 
 Either:
 1. Clone template repository https://github.com/wesleyboar/Core-Workspace.
@@ -73,12 +75,14 @@ Or:
 
 1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
 2. checkout branch that is appropriate for your development (or testing)
-3. `cd tup-ui/libs/core-styles`
+3. **navigate to Core-Styles in `tup-ui` clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`</sub>
 4. `npm ci`
     _so you can build_
 5. `npm run build`
     _so you have a `dist`_
-6. **return to `core-cms` clone**
+6. **navigate to `core-cms` clone**\
+    <sub>e.g. `cd ../Core-CMS`</sub>
 7. `npm ci`
     _so you can build_
 8. `npx link path-to/core-styles`
@@ -100,24 +104,26 @@ Or:
 
 1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
 2. checkout branch that is appropriate for your development (or testing)
-3. `cd tup-ui/libs/core-styles`
+3. **navigate to Core-Styles in `tup-ui` clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`</sub>
 4. `npm ci`
+    _so you can build/pack_
+5. **navigate to `core-cms` clone**\
+    <sub>e.g. `cd ../Core-CMS`</sub>
+6. `npm ci`
     _so you can build_
-5. `npm run build`
-    _so you have a `dist`_
-6. **return to `core-cms` clone**
-7. `npm ci`
-    _so you can build_
-8. `npx link path-to/core-styles`
+7. `npx link path-to/core-styles`
     _so app can load @tacc/core-styles from local clone_\
     <sub>e.g. `npx link ../tup-ui/libs/core-styles`</sub>
     <sub>(ignore symlink error about `cli.js`, or see "Known Issues")</sub>
-9. `npm run build --project=core-cms`\
+8. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
     ❌ This currently fails (at `npm run build:demo`) with `Error: Fractal themes must inherit from the base Theme class.`
 
     💡 The problem might be with de-duping. See [frctl/fractal#821 comment](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
+
+    ℹ️ Using `npx link` with NPM workspaces is successful.
 
 ### E. 👎 Using [@tacc/core-styles](https://www.npmjs.com/package/@tacc/core-styles)
 
