@@ -160,7 +160,7 @@ The following ideas _might_ affect [tup-ui].
 
 ---
 
-### 💡 F. Return Core-Styles to [its own repo][core-styles]
+### F. 💡 Return Core-Styles to [its own repo][core-styles]
 
 <details><summary>Use Core-Styles standalone repo <sub>(click to toggle steps)</sub></summary>
 
@@ -173,7 +173,7 @@ Because `core-styles` being a sub-directory makes it tricky for clients to pin, 
 
 </details>
 
-### ❓ G. Investigate [Git Subtree][git-subtree]
+### G. ❓ Investigate [Git Subtree][git-subtree]
 
 <details><summary>Use the Git alternative to Git submodule <sub>(click to toggle steps)</sub></summary>
 
