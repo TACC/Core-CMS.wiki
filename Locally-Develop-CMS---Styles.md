@@ -12,6 +12,8 @@
 
 ### A. ✅ Using [`npm pack`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description)
 
+<details><summary>Pack Core-Styles locally and tell Core-CMS to use local package <sub>(click to toggle steps)</sub></summary>
+
 1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
 2. checkout branch that is appropriate for your development (or testing)
 3. **navigate to Core-Styles in `tup-ui` clone**\
@@ -26,21 +28,25 @@
     <sub>e.g. `cd ../Core-CMS`</sub>
 7. `npm ci`
     _so you can build_
-8. `npm install path-to/core-styles/the-tarball.tgz`
+8. `npm install path-to/core-styles/the-tarball.tgz`\
+    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>
     _so app can load @tacc/core-styles from local package_\
     <sub>e.g. `npx link ../tup-ui/libs/core-styles/tacc-core-styles-0.8.0-beta.tgz`</sub>
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
+</details>
+
 ### B. ✅ Using [NPM Workspaces](https://docs.npmjs.com/cli/v8/using-npm/workspaces) **and** [`npx link`](https://github.com/privatenumber/link)
 
-Either:
+<details><summary><strong>Either</strong> use a template repository <sub>(click to toggle steps)</sub></summary>
+
 1. Clone template repository https://github.com/wesleyboar/Core-Workspace.
 2. Follow the steps in its Readme.
 
-Or:
+</details>
 
-<details><summary>Set up your own <a href="https://docs.npmjs.com/cli/v8/using-npm/workspaces">NPM workspace<a/> <sub>(click to toggle steps)</sub></summary>
+<details><summary><strong>Or</strong> set up your own <a href="https://docs.npmjs.com/cli/v8/using-npm/workspaces">NPM workspace<a/> <sub>(click to toggle steps)</sub></summary>
 
 1. Create a directory that has a clone of the [Core-CMS] and [tup-ui] repos.
     - If they are already in such a parent directory, you may continue these steps from that directory.
@@ -55,7 +61,8 @@ Or:
     ```
     </details>
 4. In the workspace directory, run `npm ci`.
-5. In the [Core-CMS] directory, run `npx link ../tup-ui/libs/core-styles`.
+5. In the [Core-CMS] directory, run `npx link ../tup-ui/libs/core-styles`.\
+    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>
     - Afterward, development within [Core-CMS] should automatically use Core-Styles from [tup-ui].
 6. <details><summary>(Optional) You may add convenience scripts within the <code>package.json</code>. <sub>(click to toggle example)</sub></summary>
 
@@ -64,7 +71,8 @@ Or:
         "core-cms:": "cd core-cms &&",
         "core-cms:demo": "npm run core-styles: npm run build:css --project=$npm_config_project && npm run core-cms: npm run build --project=$npm_config_project",
         "core-styles:": "cd tup-ui/libs/core-styles &&",
-        "core-styles:demo": "npm run core-styles: npm run build:css && npm run core-styles: npm run start"
+        "core-styles:demo": "npm run core-styles: npm run build:css && npm run core-styles: npm run start",
+        "postinstall": "npm run core-cms: npx link ../tup-ui/libs/core-styles"
       },
     ```
     </details>
@@ -72,6 +80,8 @@ Or:
 </details>
 
 ### C. ❌ Using [`npm link`](https://github.com/privatenumber/link)
+
+<details><summary>Tell Core-CMS to use your local Core-Styles (via NPM) <sub>(click to toggle steps)</sub></summary>
 
 1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
 2. checkout branch that is appropriate for your development (or testing)
@@ -85,9 +95,10 @@ Or:
     <sub>e.g. `cd ../Core-CMS`</sub>
 7. `npm ci`
     _so you can build_
-8. `npx link path-to/core-styles`
+8. `npm link path-to/core-styles`
     _so app can load @tacc/core-styles from local clone_\
     <sub>e.g. `npx link ../tup-ui/libs/core-styles`</sub>\
+    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>\
     <sub>(ignore symlink error about `cli.js`, or see "Known Issues")</sub>
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
@@ -100,7 +111,11 @@ Or:
 
     💡 The problem might be with [de-duping](https://github.com/frctl/fractal/issues/821#issuecomment-769168488).
 
+</details>
+
 ### D. ❌ Using [`npx link`](https://github.com/privatenumber/link)
+
+<details><summary>Tell Core-CMS to use your local Core-Styles (via third-party Node package) <sub>(click to toggle steps)</sub></summary>
 
 1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
 2. checkout branch that is appropriate for your development (or testing)
@@ -114,7 +129,8 @@ Or:
     _so you can build_
 7. `npx link path-to/core-styles`
     _so app can load @tacc/core-styles from local clone_\
-    <sub>e.g. `npx link ../tup-ui/libs/core-styles`</sub>
+    <sub>e.g. `npx link ../tup-ui/libs/core-styles`</sub>\
+    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>\
     <sub>(ignore symlink error about `cli.js`, or see "Known Issues")</sub>
 8. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
@@ -125,12 +141,18 @@ Or:
 
     ℹ️ Using `npx link` with NPM workspaces is successful.
 
+</details>
+
 ### E. 👎 Using [@tacc/core-styles](https://www.npmjs.com/package/@tacc/core-styles)
+
+<details><summary>Publish version to NPM just for peer testing <sub>(click to toggle steps)</sub></summary>
 
 1. Test a change very well.
 2. Publish a new version of `@tacc/core-styles`.
 
 > ⚠️ We should **not** publish versions just for testing!
+
+</details>
 
 ---
 
@@ -140,12 +162,20 @@ The following ideas _might_ affect [tup-ui].
 
 ### 💡 F. Return Core-Styles to [its own repo][core-styles]
 
+<details><summary>Use Core-Styles standalone repo <sub>(click to toggle steps)</sub></summary>
+
 Because `core-styles` being a sub-directory makes it tricky for clients to pin, we could move core-styles to [its own repo][core-styles] again, then all clients could just test `core-styles` by installing it off the relevant branch.
 
 😕 Seems to defeat the purpose of having a monorepo.
 
+</details>
+
 ### ❓ G. Investigate [Git Subtree][git-subtree]
+
+<details><summary>Use the Git alternative to Git submodule <sub>(click to toggle steps)</sub></summary>
 
 The [`git subtree`][git-subtree] feature allows cloning just a sub-directory of a repo.
 
 > ⚠️ I do not yet know how it can help nor how to use it. — Wes B.
+
+</details>
