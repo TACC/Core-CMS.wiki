@@ -23,5 +23,5 @@
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
     - [[Not Found: core/markup/nav|Not-Found:--core-markup-nav]]
 - Proposals
-    - [(Core-Portal) Ideas to Share Components Across CMS And Portal](https://github.com/TACC/Core-Portal/wiki/Ideas-to-Share-Components-Across-CMS-And-Portal)
+    - [(Core-Portal) Ideas to Share Components Across CMS And Portal And TUP](https://github.com/TACC/Core-Portal/wiki/Ideas-to-Share-Components-Across-CMS-And-Portal-And-TUP)
     - [[Static Article Plugins]]
