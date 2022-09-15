@@ -19,6 +19,7 @@
     - [[How to Restart the CMS Server]]
     - [[How to Test Core-Styles Version Change]]
     - [[How to Test Major Changes to CSS]]
+    - [[How to Set Your User as Staff (or Superuser)]]
  - Troubleshooting
     - [[AttributeError _CONSOLE_LOG_ENABLED]]
     - [[Not Found: core/markup/nav|Not-Found:--core-markup-nav]]
