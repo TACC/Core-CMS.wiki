@@ -2,7 +2,7 @@
 
 Developers who already have a https://github.com/TACC/Core-Portal/ running, but want to run and develop on a https://github.com/TACC/Core-CMS/ and [taccaci/frontera-tech-docs](https://bitbucket.org/taccaci/frontera-tech-docs/) simulataneously.
 
-> ⚠️ There may be a simpler solution. Wesley B has not revisited this since he learned more Docker knowledge.
+> ⚠️ There may be a simpler solution. Wesley B has not revisited this since having learned more Docker knowledge.
 
 ## Setup
 
