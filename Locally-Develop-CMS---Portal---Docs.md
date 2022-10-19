@@ -269,7 +269,7 @@ The CMS service has likely crashed.
     - `docker-compose -f server/conf/docker/docker-compose-dev.all.custom.yml restart cms`
 
 </details>
-<details><summary>Either <code>cep.dev</code> or <code>cep.dev/workbench</code> Returns 502 Server Error</summary>
+<details><summary>Either <code>cep.dev</code> or <code>cep.dev/workbench</code> Returns Server Error "502 Bad Gateway"</summary>
 
 The Nginx service has likely crashed.
 
