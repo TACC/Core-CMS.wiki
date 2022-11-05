@@ -14,24 +14,23 @@
 
 <details><summary>Pack Core-Styles locally and tell Core-CMS to use local package <sub>(click to toggle steps)</sub></summary>
 
-1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
+1. **clone [tup-ui] or [Core-Styles]**
 2. checkout branch that is appropriate for your development (or testing)
-3. **navigate to Core-Styles in `tup-ui` clone**\
-    <sub>e.g. `cd tup-ui/libs/core-styles`</sub>
+3. **navigate to Core Styles clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`, `Core-Styles`</sub>
 4. `npm ci`
     _so you can build_
 5. `npm run build`
     _so you have a `dist`_
 5. `npm run pack`
     _so you have a proper package to install_
-6. **navigate to `core-cms` clone**\
+6. **navigate to Core CMS clone**\
     <sub>e.g. `cd ../Core-CMS`</sub>
 7. `npm ci`
     _so you can build_
-8. `npm install path-to/core-styles/the-tarball.tgz`\
-    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>
+8. `npm install --no-save path-to/core-styles/the-tarball.tgz`\
     _so app can load @tacc/core-styles from local package_\
-    <sub>e.g. `npx link ../tup-ui/libs/core-styles/tacc-core-styles-0.8.0-beta.tgz`</sub>
+    <sub>e.g. `npm install --no-save ../tup-ui/libs/core-styles/tacc-core-styles-0.8.0-beta.tgz`</sub>
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
