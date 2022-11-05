@@ -60,7 +60,7 @@
     ```
     </details>
 4. In the workspace directory, run `npm ci`.
-5. In the [Core-CMS] directory, run `npx link --no-save ../tup-ui/libs/core-styles`.\
+5. In the [Core-CMS] directory, run `npx link --no-save ../tup-ui/libs/core-styles`.
     - Afterward, development within [Core-CMS] should automatically use Core Styles from your local clone.
 6. <details><summary>(Optional) You may add convenience scripts within the <code>package.json</code>. <sub>(click to toggle example)</sub></summary>
 
