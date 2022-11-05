@@ -47,7 +47,7 @@
 
 <details><summary><strong>Or</strong> set up your own <a href="https://docs.npmjs.com/cli/v8/using-npm/workspaces">NPM workspace<a/> <sub>(click to toggle steps)</sub></summary>
 
-1. Create a directory that has a clone of the [Core-CMS] and [tup-ui] repos.
+1. Create a directory that has a clone of the [Core-CMS] and [tup-ui] or [Core-Styles] repos.
     - If they are already in such a parent directory, you may continue these steps from that directory.
 2. Add a `package.json` into the workspace directory.
 3. <details><summary>In <code>package.json</code>, add <code>workspaces</code> object of package paths. <sub>(click to toggle example)</sub></summary>
@@ -62,9 +62,10 @@
 4. In the workspace directory, run `npm ci`.
 5. In the [Core-CMS] directory, run `npx link ../tup-ui/libs/core-styles`.\
     <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>
-    - Afterward, development within [Core-CMS] should automatically use Core-Styles from [tup-ui].
+    - Afterward, development within [Core-CMS] should automatically use Core Styles from your local clone.
 6. <details><summary>(Optional) You may add convenience scripts within the <code>package.json</code>. <sub>(click to toggle example)</sub></summary>
 
+   with [tup-ui]:
    ```
       "scripts": {
         "core-cms:": "cd core-cms &&",
@@ -74,30 +75,40 @@
         "postinstall": "npm run core-cms: npx link ../tup-ui/libs/core-styles"
       },
     ```
+
+   with [Core-Styles]:
+   ```
+      "scripts": {
+        "core-cms:": "cd core-cms &&",
+        "core-cms:demo": "npm run core-styles: npm run build:css --project=$npm_config_project && npm run core-cms: npm run build --project=$npm_config_project",
+        "core-styles:": "cd core-styles &&",
+        "core-styles:demo": "npm run core-styles: npm run build:css && npm run core-styles: npm run start",
+        "postinstall": "npm run core-cms: npx link ../core-styles"
+      },
+    ```
     </details>
 
 </details>
 
 ### C. ❌ Using [`npm link`](https://github.com/privatenumber/link)
 
-<details><summary>Tell Core-CMS to use your local Core-Styles (via NPM) <sub>(click to toggle steps)</sub></summary>
+<details><summary>Tell Core CMS to use your local Core Styles (via NPM) <sub>(click to toggle steps)</sub></summary>
 
-1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
+1. **clone [tup-ui] or [Core-Styles]**
 2. checkout branch that is appropriate for your development (or testing)
-3. **navigate to Core-Styles in `tup-ui` clone**\
-    <sub>e.g. `cd tup-ui/libs/core-styles`</sub>
+3. **navigate to Core Styles clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`, `cd Core-Styles`</sub>
 4. `npm ci`
     _so you can build_
 5. `npm run build`
     _so you have a `dist`_
-6. **navigate to `core-cms` clone**\
+6. **navigate to Core CMS clone**\
     <sub>e.g. `cd ../Core-CMS`</sub>
 7. `npm ci`
     _so you can build_
 8. `npm link path-to/core-styles`
     _so app can load @tacc/core-styles from local clone_\
-    <sub>e.g. `npx link ../tup-ui/libs/core-styles`</sub>\
-    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>\
+    <sub>e.g. `npx link --no-save ../tup-ui/libs/core-styles`, `npx link --no-save ../Core-Styles`</sub>\
     <sub>(ignore symlink error about `cli.js`, or see "Known Issues")</sub>
 9. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
@@ -116,20 +127,19 @@
 
 <details><summary>Tell Core-CMS to use your local Core-Styles (via third-party Node package) <sub>(click to toggle steps)</sub></summary>
 
-1. **clone [tup-ui] _to use the appropriate branch of core-styles_**
+1. **clone [tup-ui] or [Core-Styles]**
 2. checkout branch that is appropriate for your development (or testing)
-3. **navigate to Core-Styles in `tup-ui` clone**\
-    <sub>e.g. `cd tup-ui/libs/core-styles`</sub>
+3. **navigate to Core Styles clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`, `cd Core-Styles`</sub>
 4. `npm ci`
     _so you can build/pack_
-5. **navigate to `core-cms` clone**\
+5. **navigate to Core CMS clone**\
     <sub>e.g. `cd ../Core-CMS`</sub>
 6. `npm ci`
     _so you can build_
 7. `npx link path-to/core-styles`
     _so app can load @tacc/core-styles from local clone_\
-    <sub>e.g. `npx link ../tup-ui/libs/core-styles`</sub>\
-    <sub>(to avoid updating 'package.json`, add ` --no-save`)</sub>\
+    <sub>e.g. `npx link --no-save ../tup-ui/libs/core-styles`, `npx link --no-save ../Core-Styles`</sub>\
     <sub>(ignore symlink error about `cli.js`, or see "Known Issues")</sub>
 8. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
