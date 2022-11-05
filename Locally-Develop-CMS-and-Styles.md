@@ -1,8 +1,3 @@
-## Prerequisites
-
-1. Your [Core-CMS] clone must be at or past the HEAD of branch `task/fp-1499-cms-pattern-library--general-fix-for-import-paths`.
-2. Your [tup-ui] clone must be at or past the HEAD of branch `task/fp-1499-cms-pattern-library--general-fix-for-import-paths`.
-
 ## Options
 
 [tup-ui]: https://github.com/TACC/tup-ui/
