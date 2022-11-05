@@ -52,10 +52,19 @@
 2. Add a `package.json` into the workspace directory.
 3. <details><summary>In <code>package.json</code>, add <code>workspaces</code> object of package paths. <sub>(click to toggle example)</sub></summary>
 
+   with [tup-ui]:
     ```
       "workspaces": [
-        "core-cms",
+        "Core-CMS",
         "tup-ui/libs/core-styles"
+      ],
+    ```
+
+   with [Core-Styles]:
+    ```
+      "workspaces": [
+        "Core-CMS",
+        "Core-Styles"
       ],
     ```
     </details>
