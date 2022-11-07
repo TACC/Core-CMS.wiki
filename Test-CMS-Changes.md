@@ -43,7 +43,7 @@
 
 ## Via Remote CMS Docker Image on Local Portal (with CMS)
 
-> __Warning__: These steps have __not__ been thoroughly verified.
+> ⚠️ __Warning__: These steps have __not__ been thoroughly verified.
 
 1. Have an existing [Core-Portal](https://github.com/TACC/Core-Portal).
 1. (If docker containers are running) Stop (i.e. bring `down`) the dockers.
