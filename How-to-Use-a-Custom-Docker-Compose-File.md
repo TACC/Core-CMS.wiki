@@ -18,8 +18,4 @@
 
 ---
 
-<details><summary>Footnotes</summary>
-
-\* The `sad_` prefix means "Stand-Alone Django". It is used in other documents (like [Locally Develop CMS + Portal + Docs](https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS---Portal---Docs)). You may use another prefix.
-
-</details>
+<sup>\* The prefix is not required to be `sad_`. You may use another prefix. The `sad_` stands for "Stand-Alone Django", and is used in other documents (like [Locally Develop CMS + Portal + Docs](https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS---Portal---Docs)).</sup>
