@@ -7,12 +7,12 @@
 
 ### ☆. ✅ [`npm install`](https://docs.npmjs.com/cli/v8/commands/npm-install#description) from Core-Styles
 
-<details><summary>Pin Core-Styles NPM install in Core-CMS to use branch, commit, tag <sub>(click to toggle steps)</sub></summary>
+<details><summary>Pin <a href="https://github.com/TACC/Core-Styles" target="_blank">Core-Styles</a> NPM install in Core-CMS to use branch, commit, tag <sub>(click to toggle steps)</sub></summary>
 
 1. **clone [tup-ui] or [Core-Styles]**
 2. checkout branch that is appropriate for your development (or testing)
 3. **navigate to Core Styles clone**\
-    <sub>e.g. `cd tup-ui/libs/core-styles`, `Core-Styles`</sub>
+    <sub>e.g. `Core-Styles`</sub>
 4. commit development
     _so you can push_
 5. `git push`
@@ -22,6 +22,8 @@
 7. `npm install --save-dev github:TACC/Core-Styles...`\
     _so app can load @tacc/core-styles at specific state_\
     <sub>e.g. `npm ...Core-Styles#6229442`, `npm ...Core-Styles#task/fp-123-describe-task`, `npm ...Core-Styles@v0.11.0`</sub>
+
+<sub>⚠️ This solution is less obvious for [tup-ui]. It can be done via [obtuse command (arcane repair)](https://stackoverflow.com/a/39195334/11817077), [git submodules (team dislike)](https://git-scm.com/book/en/v2/Git-Tools-Submodules), or [third-party service (unreliable maintenance)](https://gitpkg.now.sh/) ([source](https://github.com/TACC/Core-Styles/wiki/Where-to-Maintain-This-Repo)).</sub>
 
 </details>
 
