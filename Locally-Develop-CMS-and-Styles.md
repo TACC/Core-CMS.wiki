@@ -5,6 +5,26 @@
 [core-cms]: https://github.com/TACC/Core-CMS
 [git-subtree]: https://www.atlassian.com/git/tutorials/git-subtree
 
+### ☆. ✅ Using [`npm install`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description) from [TACC/Core-Styles][core-styles]
+
+<details><summary>Pin Core-Styles NPM install in Core-CMS to use branch, commit, tag <sub>(click to toggle steps)</sub></summary>
+
+1. **clone [tup-ui] or [Core-Styles]**
+2. checkout branch that is appropriate for your development (or testing)
+3. **navigate to Core Styles clone**\
+    <sub>e.g. `cd tup-ui/libs/core-styles`, `Core-Styles`</sub>
+4. commit development
+    _so you can push_
+5. `git push`
+    _so client can access it_
+6. **navigate to Core CMS clone**\
+    <sub>e.g. `cd ../Core-CMS`</sub>
+7. `npm install --save-dev github:TACC/Core-Styles...`\
+    _so app can load @tacc/core-styles at specific state_\
+    <sub>e.g. `npm ...Core-Styles#6229442`, `npm ...Core-Styles#task/fp-123-describe-task`, `npm ...Core-Styles@v0.11.0`</sub>
+
+</details>
+
 ### A. ✅ Using [`npm pack`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description)
 
 <details><summary>Pack Core-Styles locally and tell Core-CMS to use local package <sub>(click to toggle steps)</sub></summary>
@@ -17,16 +37,16 @@
     _so you can build_
 5. `npm run build`
     _so you have a `dist`_
-5. `npm run pack`
+6. `npm run pack`
     _so you have a proper package to install_
-6. **navigate to Core CMS clone**\
+7. **navigate to Core CMS clone**\
     <sub>e.g. `cd ../Core-CMS`</sub>
-7. `npm ci`
+8. `npm ci`
     _so you can build_
-8. `npm install --no-save path-to/core-styles/the-tarball.tgz`\
+9. `npm install --no-save path-to/core-styles/the-tarball.tgz`\
     _so app can load @tacc/core-styles from local package_\
     <sub>e.g. `npm install --no-save ../tup-ui/libs/core-styles/tacc-core-styles-0.8.0-beta.tgz`</sub>
-9. `npm run build --project=core-cms`\
+10. `npm run build --project=core-cms`\
     <sub>(**requires** a project e.g. `core-cms`, `frontera-cms`, `texascale-org`)</sub>
 
 </details>
