@@ -7,7 +7,7 @@
 
 ### ☆. ✅ [`npm install`](https://docs.npmjs.com/cli/v8/commands/npm-install#description) from Core-Styles
 
-<details><summary>Pin <a href="https://github.com/TACC/Core-Styles" target="_blank">Core-Styles</a> NPM install in Core-CMS to use branch, commit, tag <sub>(click to toggle steps)</sub></summary>
+<details><summary>Pin Core-Styles NPM install in Core-CMS at use branch, commit, tag <sub>(click to toggle steps)</sub></summary>
 
 1. **clone [tup-ui] or [Core-Styles]**
 2. checkout branch that is appropriate for your development (or testing)
