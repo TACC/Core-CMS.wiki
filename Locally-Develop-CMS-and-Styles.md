@@ -5,7 +5,7 @@
 [core-cms]: https://github.com/TACC/Core-CMS
 [git-subtree]: https://www.atlassian.com/git/tutorials/git-subtree
 
-### ☆. ✅ [`npm install`](https://docs.npmjs.com/cli/v8/commands/npm-install#description) from [TACC/Core-Styles][core-styles]
+### ☆. ✅ [`npm install`](https://docs.npmjs.com/cli/v8/commands/npm-install#description) from Core-Styles
 
 <details><summary>Pin Core-Styles NPM install in Core-CMS to use branch, commit, tag <sub>(click to toggle steps)</sub></summary>
 
@@ -25,7 +25,7 @@
 
 </details>
 
-### A. ✅ Using [`npm pack`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description)
+### A. ✅ [`npm pack`](https://docs.npmjs.com/cli/v8/commands/npm-pack#description) in Core-Styles
 
 <details><summary>Pack Core-Styles locally and tell Core-CMS to use local package <sub>(click to toggle steps)</sub></summary>
 
