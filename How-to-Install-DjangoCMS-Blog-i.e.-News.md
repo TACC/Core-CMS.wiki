@@ -28,7 +28,7 @@
 
 1. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/main/taccsite_cms/settings_custom.example.py#L81-L83)﹡. (Restart server.)†
 
-    > ﹡ Settings may have moved since reference commit.
+    > ﹡ Settings may have moved since reference commit.\
     > † Just editing a `settings_custom.py` __might__ be adequate to restart server.²
 
 2. Confirm `djangocms_blog` _app_ is installed.
