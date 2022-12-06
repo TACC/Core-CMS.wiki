@@ -39,7 +39,7 @@
 
 3. (In CMS container) Migrate `djangocms_blog` _app_.¹
 
-    __`python3 manage.py migrate djangocms_blog`__
+    __`python3 manage.py migrate`__
 
     ```shell
     Operations to perform:
