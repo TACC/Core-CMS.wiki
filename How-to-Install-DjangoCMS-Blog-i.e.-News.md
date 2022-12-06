@@ -31,13 +31,18 @@
     > ﹡ Settings may have moved since reference commit.\
     > † Just editing a `settings_custom.py` __might__ be adequate to restart server.²
 
-2. Confirm `djangocms_blog` _app_ is installed.
+2. Add [taggit entry](https://github.com/TACC/Core-CMS/blob/main/taccsite_cms/settings_custom.example.py#L100-L103)﹡ to URLs config. (Restart server.)†
+
+    > ﹡ URLs config example may have moved since reference commit.\
+    > † Just editing a `settings_custom.py` __might__ be adequate to restart server.²
+
+3. Confirm `djangocms_blog` _app_ is installed.
 
     1. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
 
     Also, if any CMS page is opened, there is a `djangocms_blog...` error.
 
-3. (In CMS container) Migrate `djangocms_blog` _app_.¹
+4. (In CMS container) Migrate `djangocms_blog` _app_.¹
 
     __`python3 manage.py migrate`__
 
@@ -51,9 +56,9 @@
       ...
     ```
 
-    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 7.
+    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 8.
 
-4. Add Blog config i.e. "apphook" config.
+5. Add Blog config i.e. "apphook" config.
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS BLOG", add a Blog config.
@@ -63,7 +68,7 @@
         - OBJECT NAME: The CMS name for a Blog item. (default: "Article")
     4. (Optional) Ask a CMS admin aware of the client needs³ for remaining values.
 
-5. Add Blog instance i.e. "apphook" to a Page.
+6. Add Blog instance i.e. "apphook" to a Page.
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS", add a Page.
@@ -84,7 +89,7 @@
 
     > ﹡ Page must be published before server restart. Otherwise, new page will not render blog content.
 
-6. (Optional) Confirm Blog is configured i.e. "apphooks" are in place:
+7. (Optional) Confirm Blog is configured i.e. "apphooks" are in place:
 
     __`python3 manage.py cms list apphooks`__
 
@@ -92,17 +97,17 @@
     BlogApp[instance: ...] (draft/published)
     ```
 
-7. Confirm `djangocms_blog` _app_ is installed and active.
+8. Confirm `djangocms_blog` _app_ is installed and active.
 
     1. Open CMS Pages admin UI. Blog/News page has 🧩. icon?﹡
     2. Open Blog/News page while logged in. Admin toolbar has "Blog" link?
-    3. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
+    3. Open CMS Administration UI. Section "DJANGO CMS BLOG" exists?
 
     <br />
 
     > ﹡ In same column where Home page has 🏠. icon.
 
-8. Confirm new Blog instance is working.
+9. Confirm new Blog instance is working.
 
     1. Add and publish an article. Article shows up on new page?
     2. Open new page while logged in. Page shows "No articles found"?
