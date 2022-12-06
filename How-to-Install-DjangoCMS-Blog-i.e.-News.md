@@ -37,7 +37,7 @@
 
     Also, if any CMS page is opened, there is a `djangocms_blog...` error.
 
-3. Migrate `djangocms_blog` _app_.¹
+3. (In CMS container) Migrate `djangocms_blog` _app_.¹
 
     __`python3 manage.py migrate djangocms_blog`__
 
