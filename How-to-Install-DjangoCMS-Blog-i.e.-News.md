@@ -51,7 +51,7 @@
       ...
     ```
 
-    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to final step.
+    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 7.
 
 4. Add Blog config i.e. "apphook" config.
 
