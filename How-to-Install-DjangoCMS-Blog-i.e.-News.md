@@ -8,13 +8,13 @@
     output
     ```
 
-    > ☑ Note
+    > ℹ️ Note
 
 </details>
 
 ## Steps
 
-> ☑ The `djangocms-blog` _package_ and all its dependencies are installed in Core CMS by default.⁰
+> ℹ️ The `djangocms-blog` _package_ and all its dependencies are installed in Core CMS by default.⁰
 
 0. Confirm _app_ is __not__ installed __nor__ active.
 
@@ -50,7 +50,7 @@
       ...
     ```
 
-    > ☑ If settings has `BLOG_AUTO_SETUP = True`, then skip to final step.
+    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to final step.
 
 4. Add Blog config i.e. "apphook" config.
 
@@ -108,7 +108,7 @@
 
     <br />
 
-    > ☑ If article is not published, it will not show.
+    > ℹ️ If article is not published, it will not show.
 
 
 ---
