@@ -58,8 +58,8 @@
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS BLOG", add a Blog config.
     3. Talk a CMS admin aware of the client needs³ to set the following values:
-        - INSTANCE NAME: Uncertain. Set to the same value as "APPLICATION TITLE". (default: "Blog")
-        - APPLICATION TITLE: Title of the `BlogConfig` instance created by Auto setup. (default: "Blog")
+        - INSTANCE NAME: Uncertain. Set to the same value as "APPLICATION TITLE". (default: "Blog", suggested: ? )
+        - APPLICATION TITLE: Title of the `BlogConfig` instance created by Auto setup. (default: "Blog", suggested: "News")
         - OBJECT NAME: The CMS name for a Blog item. (default: "Article")
     4. (Optional) Ask a CMS admin aware of the client needs³ for remaining values.
 
