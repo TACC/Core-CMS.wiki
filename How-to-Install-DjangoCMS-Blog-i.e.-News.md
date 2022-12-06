@@ -19,8 +19,8 @@
 0. Confirm _app_ is __not__ installed __nor__ active.
 
     1. Open CMS Administation UI. Section "DJANGO CMS BLOG" __absent__.
-    2. Open Blog/News page while logged in. Admin toolbar has __no__ "Blog" link.
-    3. Open CMS Pages admin UI. Blog/News page has __no__ 🧩. icon.﹡
+    2. (if Blog/News page present) Open Blog/News page while logged in. Admin toolbar has __no__ "Blog" link.
+    3. (if Blog/News page present) Open CMS Pages admin UI. Blog/News page has __no__ 🧩. icon.﹡
 
     <br />
 
@@ -28,7 +28,7 @@
 
 1. Add "NEWS / BLOG" settings. (Restart server.)﹡
 
-    > ﹡ Just editting a `settings_custom.py` __might__ be adequate to restart server.²
+    > ﹡ Just editing a `settings_custom.py` __might__ be adequate to restart server.²
 
 2. Confirm `djangocms_blog` _app_ is installed.
 
