@@ -1,9 +1,5 @@
 After a user logs in via Portal, they cannot immediately login to CMS. Their user must be given "Staff status".
 
-See [CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpage.action?pageId=61833231).
-
-<details><summary>Archived</summary>
-
 ### Steps
 
 #### via Django CMS Admin (as another admin)
@@ -48,8 +44,7 @@ See [CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpag
     print(events)
     ```
 
-</details>
-
 ### Related
 
 - [TACC/Core-Portal: How to Set Your User as Staff or Superuser](https://github.com/TACC/Core-Portal/wiki/How-to-Set-Your-User-as-Staff-or-Superuser)
+- [Confluence: CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpage.action?pageId=61833231)
