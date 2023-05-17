@@ -1,5 +1,9 @@
 After a user logs in via Portal, they cannot immediately login to CMS. Their user must be given "Staff status".
 
+See [CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpage.action?pageId=61833231).
+
+<details><summary>Archived</summary>
+
 ### Steps
 
 #### via Django CMS Admin (as another admin)
@@ -43,6 +47,8 @@ After a user logs in via Portal, they cannot immediately login to CMS. Their use
     events = SetupEvent.objects.all().filter(user=my_user)
     print(events)
     ```
+
+</details>
 
 ### Related
 
