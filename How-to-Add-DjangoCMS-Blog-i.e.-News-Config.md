@@ -17,8 +17,8 @@
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS", add a Page.
     3. Have a CMS admin aware of the client needs³ to set the following values:
-        - TITLE
-        - SLUG
+        - TITLE (probably: "News")
+        - SLUG (probably: "news")
     4. Save the page.
     5. Edit the Page's Advanced Settings.
     6. Set the following values:
