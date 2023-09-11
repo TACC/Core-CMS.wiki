@@ -35,7 +35,7 @@
 
     Also, if any CMS page is opened, there is a `djangocms_blog...` error.
 
-    <details>
+    </details>
 
 6. <details><summary>(In CMS container) Migrate <code>djangocms_blog</code> app.¹</summary>
 
@@ -53,7 +53,7 @@
 
     > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 10.
 
-    <details>
+    </details>
 
 7. <details><summary>Add Blog config i.e. "apphook" config.</summary>
 
@@ -64,6 +64,8 @@
         - APPLICATION TITLE: Title of the `BlogConfig` instance created by Auto setup. (default: "Blog", suggested: "News")
         - OBJECT NAME: The CMS name for a Blog item. (default: "Article")
     4. (Optional) Ask a CMS admin aware of the client needs³ for remaining values.
+
+    </details>
 
 8. <details><summary>Add Blog instance i.e. "apphook" to a Page.</summary>
 
@@ -86,7 +88,7 @@
 
     > ﹡ Page must be published before server restart. Otherwise, new page will not render blog content.
 
-    <details>
+    </details>
 
 9. <details><summary>(Optional) Confirm Blog is configured i.e. "apphooks" are in place.</summary>
 
@@ -108,7 +110,7 @@
 
     > ﹡ In same column where Home page has 🏠. icon.
 
-    <details>
+    </details>
 
 11. <details><summary>Confirm new Blog instance is working.</summary>
 
