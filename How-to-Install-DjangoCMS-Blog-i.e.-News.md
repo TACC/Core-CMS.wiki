@@ -23,6 +23,8 @@
 
     > ﹡ In same column where Home page has 🏠. icon.
 
+    </details>
+
 3. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/v3.12.0-beta.3/taccsite_cms/settings_custom.example.py#L135-L182).
 
 4. Restart server (if not already restarted by having edited `settings_custom.py`).²
