@@ -29,13 +29,15 @@
 
 4. Restart server (if not already restarted by having edited `settings_custom.py`).²
 
-5. <details><summary>Confirm <code>djangocms_blog</code> app is installed.
+5. <details><summary>Confirm <code>djangocms_blog</code> app is now installed.</summary>
 
     1. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
 
     Also, if any CMS page is opened, there is a `djangocms_blog...` error.
 
-6. (In CMS container) Migrate `djangocms_blog` _app_.¹
+    <details>
+
+6. <details><summary>(In CMS container) Migrate <code>djangocms_blog</code> _app_.¹</summary>
 
     __`python3 manage.py migrate`__
 
@@ -49,9 +51,11 @@
       ...
     ```
 
-    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 8.
+    > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 10.
 
-7. Add Blog config i.e. "apphook" config.
+    <details>
+
+7. <details><summary>Add Blog config i.e. "apphook" config.</summary>
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS BLOG", add a Blog config.
@@ -61,7 +65,7 @@
         - OBJECT NAME: The CMS name for a Blog item. (default: "Article")
     4. (Optional) Ask a CMS admin aware of the client needs³ for remaining values.
 
-8. Add Blog instance i.e. "apphook" to a Page.
+8. <details><summary>Add Blog instance i.e. "apphook" to a Page.</summary>
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS", add a Page.
@@ -82,7 +86,9 @@
 
     > ﹡ Page must be published before server restart. Otherwise, new page will not render blog content.
 
-9. (Optional) Confirm Blog is configured i.e. "apphooks" are in place:
+    <details>
+
+9. <details><summary>(Optional) Confirm Blog is configured i.e. "apphooks" are in place.</summary>
 
     __`python3 manage.py cms list apphooks`__
 
@@ -90,7 +96,9 @@
     BlogApp[instance: ...] (draft/published)
     ```
 
-10. Confirm `djangocms_blog` _app_ is installed and active.
+    </details>
+
+10. <details><summary>Confirm <code>djangocms_blog</code> _app_ is now installed and active.</summary>
 
     1. Open CMS Pages admin UI. Blog/News page has 🧩. icon?﹡
     2. Open Blog/News page while logged in. Admin toolbar has "Blog" link?
@@ -100,7 +108,9 @@
 
     > ﹡ In same column where Home page has 🏠. icon.
 
-11. Confirm new Blog instance is working.
+    <details>
+
+11. <details><summary>Confirm new Blog instance is working.</summary>
 
     1. Add and publish an article. Article shows up on new page?
     2. Open new page while logged in. Page shows "No articles found"?
@@ -109,6 +119,7 @@
 
     > ℹ️ If article is not published, it will not show.
 
+    </details>
 
 ---
 
