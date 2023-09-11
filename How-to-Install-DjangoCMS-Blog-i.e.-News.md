@@ -37,7 +37,7 @@
 
     <details>
 
-6. <details><summary>(In CMS container) Migrate <code>djangocms_blog</code> _app_.¹</summary>
+6. <details><summary>(In CMS container) Migrate <code>djangocms_blog</code> app.¹</summary>
 
     __`python3 manage.py migrate`__
 
@@ -98,7 +98,7 @@
 
     </details>
 
-10. <details><summary>Confirm <code>djangocms_blog</code> _app_ is now installed and active.</summary>
+10. <details><summary>Confirm <code>djangocms_blog</code> app is now installed and active.</summary>
 
     1. Open CMS Pages admin UI. Blog/News page has 🧩. icon?﹡
     2. Open Blog/News page while logged in. Admin toolbar has "Blog" link?
