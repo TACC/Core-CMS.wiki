@@ -1,14 +1,14 @@
 ## Steps
 
-### Download Database
+### Download Remote Database
 
 ⚠️ Not documented yet. (Basically, use Jenkins.)
 
-### Download Media
+### Download Remote Media
 
 ⚠️ Not documented yet. (Basically, get it from TUP dev server.)
 
-### Load Database
+### Update Local Database
 
 1. In `docker-compose.dev.yml`, within `services:` `postgres:` `volumes:` add a new volume:
     ```
@@ -56,6 +56,6 @@
     ```
     or via Docker Desktop UI.
 
-### Load Media
+### Update Local Media
 
 ⚠️ Not documented yet.
