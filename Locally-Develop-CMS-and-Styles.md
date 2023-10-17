@@ -35,7 +35,7 @@ To undo your testing of Core-Styles:
 
 1. <sub>(within the container)</sub>\
    Install Core-Styles as it was before your install e.g.\
-    `npm install @tacc/core-styles@v2.17.0`
+    `npm install @tacc/core-styles@2.17.0`
 2. <sub>(within the container)</sub>\
    Rebuild stylesheets (and collect the static files).
 
