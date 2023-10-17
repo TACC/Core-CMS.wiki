@@ -13,7 +13,8 @@ Within a CMS ([Core][Core-CMS], [Custom][Core-CMS-Custom], or [TUP][TUP-UI]), vi
     | [custom CMS][core-cms-custom] | `docker exec -it core_cms /bin/bash` |
     | [TUP-UI] | `docker exec -it tup_cms /bin/bash` |
 4. Note which version of [Core-Styles] is installed e.g.\
-    `npm list @tacc/core-styles`
+    `npm list @tacc/core-styles`\
+    <sub>Remember this. You will use it "To Revert Changes".</sub>
 5. <sub>(within the container)</sub>\
    Install [Core-Styles] at your development branch e.g.\
    `npm install TACC/Core-Styles#name_of_your_branch`
