@@ -1,5 +1,13 @@
 ## Steps
 
+### Download Database
+
+⚠️ Not documented yet. (Basically, use Jenkins.)
+
+### Download Media
+
+⚠️ Not documented yet. (Basically, get it from TUP dev server.)
+
 ### Load Database
 
 1. In `docker-compose.dev.yml`, within `services:` `postgres:` `volumes:` add a new volume:
@@ -48,6 +56,6 @@
     ```
     or via Docker Desktop UI.
 
-### Load Images
+### Load Media
 
 ⚠️ Not documented yet.
