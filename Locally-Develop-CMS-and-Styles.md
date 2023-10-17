@@ -4,27 +4,39 @@ Within a CMS ([Core][Core-CMS], [Custom][Core-CMS-Custom], or [TUP][TUP-UI]), vi
 
 ## Steps
 
-1. Clone [Core-Styles] (if you haven't already).
-2. Navigate to your Core Styles clone e.g. `cd Core-Styles`.
-3. Checkout branch that is appropriate for your development (or testing).
-4. Commit any changes.
-5. Push those changes e.g. `git push`.
-6. Navigate to CMS clone e.g. `cd ../Core-CMS`.
-7. Enter the CMS container e.g.
-    - `docker exec -it core_cms /bin/bash`
-    - `docker exec -it tup_cms /bin/bash`
-8. (within the container)\
-   Install Core-Styles at your development branch e.g.
-    - `npm install --save-dev TACC/Core-Styles#task/wp-123-describe-task`
-    - `npm install --save-dev TACC/Core-Styles#6229442`
-    - `npm install --save-dev TACC/Core-Styles@v2.17.0`
-9. (within the container)\
-   Rebuild stylesheets and collect static files:
-    - `npm run build:css && python manage.py collectstatic --no-input`
-    - `npm run build:css --project="tup_cms" && python manage.py collectstatic --no-input`
-    - `npm run build:css --project="ecep_cms" && python manage.py collectstatic --no-input`
-10. Open your instance of the CMS (https://localshost:8000/) and test the change.
-    - You may need to clear browser cache.
+1. Enter your [Core-Styles] clone.
+2. In a branch appropriate for your development, commit and push changes.
+3. Enter your CMS container i.e.
+    | for this CMS | run this command |
+    | - | - |
+    | [Core-CMS] | `docker exec -it core_cms /bin/bash` |
+    | [custom CMS][core-cms-custom] | `docker exec -it core_cms /bin/bash` |
+    | [TUP-UI] | `docker exec -it tup_cms /bin/bash` |
+4. Note which version of [Core-Styles] is installed e.g.\
+    `npm list @tacc/core-styles`
+5. <sub>(within the container)</sub>\
+   Install [Core-Styles] at your development branch e.g.\
+   `npm install TACC/Core-Styles#name_of_your_branch`
+6. <sub>(within the container)</sub>\
+   Rebuild stylesheets (and collect the static files) i.e.
+    | for this CMS | run this command |
+    | - | - |
+    | [Core-CMS] | `npm run build:css && python manage.py collectstatic --no-input` |
+    | [custom CMS][core-cms-custom] | `npm run build:css --project="__CUSTOM_CMS_DIR_NAME__" && python manage.py collectstatic --no-input` |
+    | | _Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom]._ |
+    | [TUP-UI] | `npm run build:css --project="tup_cms" && python manage.py collectstatic --no-input` |
+7. [Open your instance of the CMS](https://localhost:8000/) and test the change.\
+    <sup>You may need to clear browser cache.</sup>
+
+### To Revert Changes
+
+To undo your testing of Core-Styles:
+
+1. <sub>(within the container)</sub>\
+   Install Core-Styles as it was before your install e.g.\
+    `npm install @tacc/core-styles@v2.17.0`
+2. <sub>(within the container)</sub>\
+   Rebuild stylesheets (and collect the static files).
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-styles]: https://github.com/TACC/Core-Styles
