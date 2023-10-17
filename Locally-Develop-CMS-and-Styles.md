@@ -1,9 +1,38 @@
-## Options
+## Overview
+
+Within a CMS ([Core][Core-CMS], [Custom][Core-CMS-Custom], or [TUP][TUP-UI]), via the container, install Core-Styles at a specific branch (or commit or tag).
+
+## Steps
+
+1. Clone [Core-Styles] (if you haven't already).
+2. Navigate to your Core Styles clone e.g. `cd Core-Styles`.
+3. Checkout branch that is appropriate for your development (or testing).
+4. Commit any changes.
+5. Push those changes e.g. `git push`.
+6. Navigate to CMS clone e.g. `cd ../Core-CMS`.
+7. Enter the CMS container e.g.
+    - `docker exec -it core_cms /bin/bash`
+    - `docker exec -it tup_cms /bin/bash`
+8. (within the container)\
+   Install Core-Styles at your development branch e.g.
+    - `npm install --save-dev TACC/Core-Styles#task/wp-123-describe-task`
+    - `npm install --save-dev TACC/Core-Styles#6229442`
+    - `npm install --save-dev TACC/Core-Styles@v2.17.0`
+8. (within the container)\
+   Rebuild stylesheets and collect static files:
+    - `npm run build:css && python manage.py collectstatic --no-input`
+    - `npm run build:css --project="tup_cms" && python manage.py collectstatic --no-input`
+    - `npm run build:css --project="ecep_cms" && python manage.py collectstatic --no-input`
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-styles]: https://github.com/TACC/Core-Styles
 [core-cms]: https://github.com/TACC/Core-CMS
+[core-cms-custom]: https://github.com/TACC/Core-CMS-Custom
 [git-subtree]: https://www.atlassian.com/git/tutorials/git-subtree
+
+## Archive
+
+<details><summary>Outdated Instructions</summary>
 
 ### ☆. ✅ [`npm install`](https://docs.npmjs.com/cli/v8/commands/npm-install#description) from Core-Styles
 
@@ -214,5 +243,7 @@ Because `core-styles` being a sub-directory makes it tricky for clients to pin, 
 The [`git subtree`][git-subtree] feature allows cloning just a sub-directory of a repo.
 
 > ⚠️ I do not yet know how it can help nor how to use it. — Wes B.
+
+</details>
 
 </details>
