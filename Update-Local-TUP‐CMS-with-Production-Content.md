@@ -2,7 +2,7 @@
 
 ### Load Database
 
-1. In `docker-compose.dev.yml`, within `services:``postgres:``volumes:` add a new volume:
+1. In `docker-compose.dev.yml`, within `services:` `postgres:` `volumes:` add a new volume:
     ```
       - ./src/data:/var/tmp/data
     ```
