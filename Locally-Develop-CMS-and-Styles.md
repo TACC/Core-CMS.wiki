@@ -18,11 +18,13 @@ Within a CMS ([Core][Core-CMS], [Custom][Core-CMS-Custom], or [TUP][TUP-UI]), vi
     - `npm install --save-dev TACC/Core-Styles#task/wp-123-describe-task`
     - `npm install --save-dev TACC/Core-Styles#6229442`
     - `npm install --save-dev TACC/Core-Styles@v2.17.0`
-8. (within the container)\
+9. (within the container)\
    Rebuild stylesheets and collect static files:
     - `npm run build:css && python manage.py collectstatic --no-input`
     - `npm run build:css --project="tup_cms" && python manage.py collectstatic --no-input`
     - `npm run build:css --project="ecep_cms" && python manage.py collectstatic --no-input`
+10. Open your instance of the CMS (https://localshost:8000/) and test the change.
+    - You may need to clear browser cache.
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-styles]: https://github.com/TACC/Core-Styles
