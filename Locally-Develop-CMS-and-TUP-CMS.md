@@ -1,6 +1,6 @@
 ## Overview
 
-In [Core-CMS] make changes. Snapshot the container. In [TUP][TUP-UI], use the local CMS image.
+In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local CMS image.
 
 ## Steps
 
