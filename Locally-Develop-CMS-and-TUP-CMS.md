@@ -1,0 +1,29 @@
+## Overview
+
+In [Core-CMS] make changes. Snapshot the container. In [TUP][TUP-UI], use the local CMS image.
+
+## Steps
+
+> **Note**
+> Whenever switching from one repo's containers to another, shut down the containers of the former.
+
+[tup-ui]: https://github.com/TACC/tup-ui/
+[core-cms]: https://github.com/TACC/Core-CMS
+
+## TACC/Core-CMS
+
+1. `docker-compose -f docker-compose.dev.yml up --detach`
+2. `docker exec -it core_cms /bin/bash`
+3. `npm run build:css && python manage.py collectstatic --no-input`
+4. `exit`
+5. `docker commit core_cms`\
+    <sub>Of the output `sha256:f33...`, copy the `f33...`. It is your `__IMAGE_ID__`.</sub>
+6. `docker tag __IMAGE_ID__ __LOCAL_TAG_NAME__`\
+    <sub>You may choose any name you would like for `__LOCAL_TAG_NAME__`.</sub>
+
+## TACC/tup-ui
+
+7. Edit `apps/tup-cms/Dockerfile`.
+8. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.
+9. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
+10. `nx serve tup-cms`
