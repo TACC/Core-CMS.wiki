@@ -21,6 +21,8 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 6. `docker tag __IMAGE_ID__ __LOCAL_TAG_NAME__`\
     <sub>You may choose any name you would like for `__LOCAL_TAG_NAME__`.</sub>
 
+<sup>The container snapshot steps are a streamlined version of [(internal) How to Create Docker Image from Local Container](https://confluence.tacc.utexas.edu/x/FgDbDQ).</sup>
+
 ## TACC/tup-ui
 
 7. Edit `apps/tup-cms/Dockerfile`.
