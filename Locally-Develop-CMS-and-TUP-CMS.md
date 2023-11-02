@@ -12,10 +12,9 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 > **Note**
 > If another CMS container is running, shut it down.
 
-1. `docker-compose -f docker-compose.dev.yml build`
-    > **Important**
-    > For **every** test of [TACC/Core-CMS][core-cms] change on [TACC/tup-ui][tup-ui], this is (unexpectedly) required.\
-    > For **initial** setup of [TACC/Core-CMS][core-cms] for testing, this is necessary.
+1. `docker-compose -f docker-compose.dev.yml build`\
+    <sub>For **every** test of [TACC/Core-CMS][core-cms] change on [TACC/tup-ui][tup-ui], this is (unexpectedly) required.\
+    For **initial** setup of [TACC/Core-CMS][core-cms] for testing, if image is not already built, this is necessary.</sub>
 2. `docker-compose -f docker-compose.dev.yml up --detach`
 3. `docker exec -it core_cms /bin/bash`
 4. `npm run build:css && python manage.py collectstatic --no-input`
