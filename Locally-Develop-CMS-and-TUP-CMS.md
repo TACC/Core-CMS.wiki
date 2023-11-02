@@ -30,4 +30,4 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 7. Edit `apps/tup-cms/Dockerfile`.
 8. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.
 9. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
-10. `nx serve tup-cms`
+10. `npx nx serve tup-cms`
