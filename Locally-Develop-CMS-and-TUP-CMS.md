@@ -12,8 +12,10 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 > **Note**
 > If another CMS container is running, shut it down.
 
-1. if docker container is not already built:\
-    `docker-compose -f docker-compose.dev.yml build`
+1. `docker-compose -f docker-compose.dev.yml build`
+    > **Important**
+    > For **every** test of [TACC/Core-CMS][core-cms] change on [TACC/tup-ui][tup-ui], this is (unexpectedly) required.\
+    > For **initial** setup of [TACC/Core-CMS][core-cms] for testing, this is necessary.
 2. `docker-compose -f docker-compose.dev.yml up --detach`
 3. `docker exec -it core_cms /bin/bash`
 4. `npm run build:css && python manage.py collectstatic --no-input`
@@ -32,5 +34,6 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 
 8. Edit `apps/tup-cms/Dockerfile`.
 9. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.
+    <sub>Or the tag name of any other image you want to test.</sub>
 10. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
 11. `npx nx serve tup-cms`
