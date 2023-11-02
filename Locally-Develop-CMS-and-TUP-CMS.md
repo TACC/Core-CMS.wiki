@@ -17,7 +17,7 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
     For **initial** setup of [TACC/Core-CMS][core-cms] for testing, if image is not already built, this is necessary.</sub>
 2. `docker-compose -f docker-compose.dev.yml up --detach`
 3. `docker commit core_cms`\
-    <sub>Of the output `sha256:f33...`, copy the `f33...`. It is your `__IMAGE_ID__`.</sub>
+    <sub>The output (with or without `sha256:`) is your `__IMAGE_ID__`.</sub>
 4. `docker tag __IMAGE_ID__ __LOCAL_TAG_NAME__`\
     <sub>You may choose any name you would like for `__LOCAL_TAG_NAME__`.</sub>
 
