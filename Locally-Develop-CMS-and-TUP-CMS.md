@@ -12,9 +12,12 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 > **Note**
 > If another CMS container is running, shut it down.
 
+> **Important**
+> If you have changed any dependencies (e.g. [Locally Develop CMS and Styles](https://github.com/TACC/Core-CMS/wiki/Locally-Develop-CMS-and-Styles)), pin those changes via appropriate lock file (e.g. `npm install --save …`); otherwise the `build` step will overwrite those changes.
+
 1. `docker-compose -f docker-compose.dev.yml build`\
-    <sub>For **every** test of [TACC/Core-CMS][core-cms] change on [TACC/tup-ui][tup-ui], this is (unexpectedly) required.\
-    For **initial** setup of [TACC/Core-CMS][core-cms] for testing, if image is not already built, this is necessary.</sub>
+    <sub>For **every** test of [TACC/Core-CMS][core-cms] change on [TACC/tup-ui][tup-ui], this is (unexpectedly) required.</sub>\
+    </sub>For **initial** setup of [TACC/Core-CMS][core-cms] for testing, if image is not already built, this is necessary.</sub>
 2. `docker-compose -f docker-compose.dev.yml up --detach`
 3. `docker commit core_cms`\
     <sub>The output (with or without `sha256:`) is your `__IMAGE_ID__`.</sub>
