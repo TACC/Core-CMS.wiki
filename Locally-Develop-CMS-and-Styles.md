@@ -17,7 +17,7 @@ Within a CMS ([Core][Core-CMS], [Custom][Core-CMS-Custom], or [TUP][TUP-UI]), vi
     <sub>Remember this. You will use it "To Revert Changes".</sub>
 5. <sub>(within the container)</sub>\
    Install [Core-Styles] at your development branch e.g.\
-   `npm install TACC/Core-Styles#name_of_your_branch`
+   `npm install --save TACC/Core-Styles#name_of_your_branch`
 6. <sub>(within the container)</sub>\
    Rebuild stylesheets (and collect the static files) i.e.
     | for this CMS | run this command |
@@ -35,9 +35,11 @@ To undo your testing of Core-Styles:
 
 1. <sub>(within the container)</sub>\
    Install Core-Styles as it was before your install e.g.\
-    `npm install @tacc/core-styles@2.17.0`
+    `npm install --save @tacc/core-styles@2.17.0`
 2. <sub>(within the container)</sub>\
    Rebuild stylesheets (and collect the static files).
+3. <sub>(not in the container)</sub>\
+    Undo any changes to `package.json` or `package-lock.json` that you did not intend to commit.
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-styles]: https://github.com/TACC/Core-Styles
