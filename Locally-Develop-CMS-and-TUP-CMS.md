@@ -12,7 +12,8 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 
 ## TACC/Core-CMS
 
-1. `docker-compose -f docker-compose.dev.yml build`
+1. if docker container is not already built:\
+    `docker-compose -f docker-compose.dev.yml build`
 2. `docker-compose -f docker-compose.dev.yml up --detach`
 3. `docker exec -it core_cms /bin/bash`
 4. `npm run build:css && python manage.py collectstatic --no-input`
