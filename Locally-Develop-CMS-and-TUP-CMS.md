@@ -4,13 +4,13 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 
 ## Steps
 
-> **Note**
-> Whenever switching from one repo's containers to another, shut down the containers of the former.
-
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-cms]: https://github.com/TACC/Core-CMS
 
-## TACC/Core-CMS
+### TACC/Core-CMS
+
+> **Note**
+> If another CMS container is running, shut it down.
 
 1. if docker container is not already built:\
     `docker-compose -f docker-compose.dev.yml build`
@@ -25,9 +25,12 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 
 <sup>The container snapshot steps are a streamlined version of [(internal) How to Create Docker Image from Local Container](https://confluence.tacc.utexas.edu/x/FgDbDQ).</sup>
 
-## TACC/tup-ui
+### TACC/tup-ui
 
-7. Edit `apps/tup-cms/Dockerfile`.
-8. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.
-9. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
-10. `npx nx serve tup-cms`
+> **Note**
+> If another CMS container is running, shut it down.
+
+8. Edit `apps/tup-cms/Dockerfile`.
+9. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.
+10. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
+11. `npx nx serve tup-cms`
