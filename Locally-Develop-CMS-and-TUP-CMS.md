@@ -32,7 +32,7 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
 > If another CMS container is running, shut it down.
 
 5. Open `apps/tup-cms/Dockerfile` for editing.
-6. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.
+6. Change `FROM taccwma/core-cms:...` to `FROM __LOCAL_TAG_NAME__`.\
     <sub>Or the tag name of any other image you want to test.</sub>
 7. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
 8. `npx nx serve tup-cms`
