@@ -6,26 +6,33 @@ Within a CMS* install Core-Styles at a specific branch (or commit or tag).
 
 ## Steps
 
-1. Enter your [Core-Styles] clone.
-2. In a branch appropriate for your development, commit and push changes.
-3. Note which version of [Core-Styles] is installed e.g.\
+### In [Core-Styles] Clone
+
+1. In a branch appropriate for your development, commit and push changes.
+
+### In [Core-CMS] Clone
+
+> **Important**
+> Develop with `docker-compose -f ./docker-compose.dev.yml …`, **not** `make …`.
+
+1. Note which version of [Core-Styles] is installed e.g.\
     `npm list @tacc/core-styles`\
     <sub>Remember this. You will use it "To Revert Changes".</sub>
-4. Install [Core-Styles] at your development branch e.g.\
+2. Install [Core-Styles] at your development branch e.g.\
    `npm install --save TACC/Core-Styles#name_of_your_branch`
-5. Rebuild stylesheets e.g.
+3. Rebuild stylesheets e.g.
     | for this **target** CMS | run this command **in Core-CMS** |
     | - | - |
-    | [Core-CMS]<br>[Core-CMS-Custom]<br>[TUP-UI]| `npm run build:css` |
-    | [Core-CMS-Resources] | `npm run build:css --project="__CUSTOM_CMS_DIR_NAME__"`<br><sub>Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom].</sub> |
-6. Collect static assets e.g.\
+    | [Core-CMS]<br>[Core-CMS-Custom]<br>[TUP-UI]| `npm run build:css --build-id="$(git describe --always)"` |
+    | [Core-CMS-Resources] | `npm run build:css --build-id="$(git describe --always)" --project="__CUSTOM_CMS_DIR_NAME__"`<br><sub>Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom].</sub> |
+4. Collect static assets e.g.\
     `docker exec -it core_cms sh -c "python manage.py collectstatic --no-input"`
-7. [Open your instance of the CMS](http://localhost:8000/) and test the change.\
+5. [Open your instance of the CMS](http://localhost:8000/) and test the change.\
     <sub>You may need to clear browser cache.</sub>
 
-### To Revert Changes
+#### To Revert Changes
 
-To undo your testing of Core-Styles:
+To undo your testing of Core-Styles in Core-CMS:
 
 1. Install Core-Styles as it was before your install e.g.\
     `npm install --save @tacc/core-styles@2.17.0`
