@@ -1,50 +1,42 @@
 ## Overview
 
-Within a CMS ([Core][Core-CMS], [Custom][Core-CMS-Custom], or [TUP][TUP-UI]), via the container, install Core-Styles at a specific branch (or commit or tag).
+Within a CMS* install Core-Styles at a specific branch (or commit or tag).
+
+<sup>\* [Core-CMS] or [Core-CMS-Custom] or [TUP-UI] or [Core-CMS-Resources]</sup>
 
 ## Steps
 
 1. Enter your [Core-Styles] clone.
 2. In a branch appropriate for your development, commit and push changes.
-3. Enter your CMS container i.e.
-    | for this CMS | run this command |
-    | - | - |
-    | [Core-CMS] | `docker exec -it core_cms /bin/bash` |
-    | [custom CMS][core-cms-custom] | `docker exec -it core_cms /bin/bash` |
-    | [TUP-UI] | `docker exec -it tup_cms /bin/bash` |
-4. Note which version of [Core-Styles] is installed e.g.\
+3. Note which version of [Core-Styles] is installed e.g.\
     `npm list @tacc/core-styles`\
     <sub>Remember this. You will use it "To Revert Changes".</sub>
-5. <sub>(within the container)</sub>\
-   Install [Core-Styles] at your development branch e.g.\
+4. Install [Core-Styles] at your development branch e.g.\
    `npm install --save TACC/Core-Styles#name_of_your_branch`
-6. <sub>(within the container)</sub>\
-   Rebuild stylesheets (and collect the static files) i.e.
-    | for this CMS | run this command |
+5. Rebuild stylesheets e.g.
+    | for this **target** CMS | run this command **in Core-CMS** |
     | - | - |
-    | [Core-CMS] | `npm run build:css && python manage.py collectstatic --no-input` |
-    | [custom CMS][core-cms-custom] | `npm run build:css --project="__CUSTOM_CMS_DIR_NAME__" && python manage.py collectstatic --no-input` |
-    | | _Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom]._ |
-    | [TUP-UI] | `npm run build:css --project="tup_cms" && python manage.py collectstatic --no-input` |
+    | [Core-CMS]<br>[Core-CMS-Custom]<br>[TUP-UI]| `npm run build:css` |
+    | [Core-CMS-Resources] | `npm run build:css --project="__CUSTOM_CMS_DIR_NAME__"`<br><sub>Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom].</sub> |
+6. Collect static assets e.g.\
+    `docker exec -it core_cms sh -c "python manage.py collectstatic --no-input"`
 7. [Open your instance of the CMS](https://localhost:8000/) and test the change.\
-    <sup>You may need to clear browser cache.</sup>
+    <sub>You may need to clear browser cache.</sub>
 
 ### To Revert Changes
 
 To undo your testing of Core-Styles:
 
-1. <sub>(within the container)</sub>\
-   Install Core-Styles as it was before your install e.g.\
+1. Install Core-Styles as it was before your install e.g.\
     `npm install --save @tacc/core-styles@2.17.0`
-2. <sub>(within the container)</sub>\
-   Rebuild stylesheets (and collect the static files).
-3. <sub>(not in the container)</sub>\
-    Undo any changes to `package.json` or `package-lock.json` that you did not intend to commit.
+2. Rebuild stylesheets (and collect the static files).
+3. Undo any changes to `package.json` or `package-lock.json` that you did not intend to commit.
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-styles]: https://github.com/TACC/Core-Styles
 [core-cms]: https://github.com/TACC/Core-CMS
 [core-cms-custom]: https://github.com/TACC/Core-CMS-Custom
+[core-cms-resources]: https://github.com/TACC/Core-CMS-Resources
 [git-subtree]: https://www.atlassian.com/git/tutorials/git-subtree
 
 ## Archive
