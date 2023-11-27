@@ -20,7 +20,7 @@ Within a CMS* install Core-Styles at a specific branch (or commit or tag).
     | [Core-CMS-Resources] | `npm run build:css --project="__CUSTOM_CMS_DIR_NAME__"`<br><sub>Where `__CUSTOM_CMS_DIR_NAME__` is the name of the custom CMS directory in [Core-CMS-Custom].</sub> |
 6. Collect static assets e.g.\
     `docker exec -it core_cms sh -c "python manage.py collectstatic --no-input"`
-7. [Open your instance of the CMS](https://localhost:8000/) and test the change.\
+7. [Open your instance of the CMS](http://localhost:8000/) and test the change.\
     <sub>You may need to clear browser cache.</sub>
 
 ### To Revert Changes
