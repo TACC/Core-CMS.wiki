@@ -13,7 +13,7 @@ Within a CMS* install Core-Styles at a specific branch (or commit or tag).
 ### In [Core-CMS] Clone
 
 > **Important**
-> Develop with `docker-compose -f ./docker-compose.dev.yml …`, **not** `make …`.
+> Develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
 
 1. Note which version of [Core-Styles] is installed e.g.\
     `npm list @tacc/core-styles`\
