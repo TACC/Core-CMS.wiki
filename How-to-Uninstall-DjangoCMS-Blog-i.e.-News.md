@@ -26,17 +26,21 @@
 
     > ﹡ In same column where Home page has 🏠. icon.
 
-1. (Optional) Confirm "apphooks" are in place:
+1. Enter CMS container.
 
-    __`python3 manage.py cms list apphooks`__
+    `docker exec core_cms /bin/bash`
+
+2. (Optional) Confirm "apphooks" are in place:
+
+    `python3 manage.py cms list apphooks`
 
     ```shell
     BlogApp[instance: ...] (draft/published)
     ```
 
-2. Uninstall relevant "apphooks":
+3. Uninstall relevant "apphooks":
 
-    __`python3 manage.py cms uninstall apphooks BlogApp --noinput`__
+    `python3 manage.py cms uninstall apphooks BlogApp --noinput"`
 
     ```shell
     2 'BlogApp' apphooks uninstalled
@@ -44,9 +48,9 @@
 
     > ⚠ If settings has `BLOG_AUTO_SETUP = True`, then do __not__ `… list apphooks` again or else "apphooks" will be recreated.
 
-3. (Optional) Confirm "apphooks" are missing.
+4. (Optional) Confirm "apphooks" are missing.
 
-    __`python3 manage.py cms uninstall apphooks BlogApp --noinput`__
+    `python3 manage.py cms uninstall apphooks BlogApp --noinput"`
 
     ```shell
     no 'BlogApp' apphooks found
@@ -60,9 +64,9 @@
 
     > ﹡ In same column where Home page has 🏠. icon.
 
-4. Reverse migrations for `djangocms_blog` _app_.¹
+5. Reverse migrations for `djangocms_blog` _app_.¹
 
-    __`python3 manage.py migrate djangocms_blog zero`__
+    `python3 manage.py migrate djangocms_blog zero`
 
     ```shell
     Operations to perform:
@@ -75,17 +79,17 @@
       Unapplying djangocms_blog.0001_initial... OK
     ```
 
-5. Delete the Blog/News page.
+6. Delete the Blog/News page.
 
    > ⚠ If you skip this step, _then **re-install** blog_, you **might** have an error about a missing `BlogConfig`.
 
-6. Remove "NEWS / BLOG" settings. (Restart server.)﹡
+7. Remove "NEWS / BLOG" settings **and** `autotaggit` urls. (Restart server.)﹡
 
-    > ﹡ Just editting a `settings_custom.py` __might__ be adequate to restart server.²
+    > ﹡ Just editting `settings_custom.py` and `urls_custom.py` __might__ be adequate to restart server.²
 
     > ⚠ If settings has `BLOG_AUTO_SETUP = True`, then do __not__ do anything to restart server or else "apphooks" will be recreated.
 
-7. Confirm `djangocms_blog` _app_ is __not__ installed __nor__ active.
+8. Confirm `djangocms_blog` _app_ is __not__ installed __nor__ active.
 
     1. Open CMS Pages admin UI. Blog/News page has __no__ 🧩. icon.﹡
     2. Open Blog/News page while logged in. Admin toolbar has __no__ "Blog" link.
