@@ -25,19 +25,11 @@
 
     </details>
 
-3. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/v3.12.0-beta.3/taccsite_cms/settings_custom.example.py#L135-L182).
+3. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/v3.12.0-beta.3/taccsite_cms/settings_custom.example.py#L135-L182) to your `taccsite_cms/settings_local.py`.
 
-4. Restart server (if not already restarted by having edited `settings_custom.py`).²
+4. Restart server (if not already restarted by having edited `settings_local.py`).²
 
-5. <details><summary>Confirm <code>djangocms_blog</code> app is now installed.</summary>
-
-    1. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
-
-    Also, if any CMS page is opened, there is a `djangocms_blog...` error.
-
-    </details>
-
-6. <details><summary>(In CMS container) Migrate <code>djangocms_blog</code> app.¹</summary>
+5. <details><summary>(In CMS container) Migrate <code>djangocms_blog</code> app.¹</summary>
 
     __`python3 manage.py migrate`__
 
@@ -52,6 +44,14 @@
     ```
 
     > ℹ️ If settings has `BLOG_AUTO_SETUP = True`, then skip to step 10.
+
+    </details>
+
+6. <details><summary>Confirm <code>djangocms_blog</code> app is now installed.</summary>
+
+    1. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
+
+    Also, if any CMS page is opened, there is a `djangocms_blog...` error.
 
     </details>
 
