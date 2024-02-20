@@ -1,6 +1,6 @@
 ## Overview
 
-Within a CMS* install Core-Styles at a specific branch (or commit or tag).
+Within a client repo (e.g. a CMS*) install Core-Styles at a specific branch (or commit or tag).
 
 <sup>\* [Core-CMS] or [Core-CMS-Custom] or [TUP-UI] or [Core-CMS-Resources]</sup>
 
@@ -10,7 +10,7 @@ Within a CMS* install Core-Styles at a specific branch (or commit or tag).
 
 1. In a branch appropriate for your development, commit and push changes.
 
-### In [Core-CMS] Clone
+### In Client Repo Clone
 
 > **Important**
 > Develop with `docker-compose -f ./docker-compose.dev.yml up`, **not** `make start`.
@@ -20,6 +20,9 @@ Within a CMS* install Core-Styles at a specific branch (or commit or tag).
     <sub>Remember this. You will use it "To Revert Changes".</sub>
 2. Install [Core-Styles] at your development branch e.g.\
    `npm install --save TACC/Core-Styles#name_of_your_branch`
+
+#### Steps in [Core-CMS]
+
 3. Rebuild stylesheets e.g.
     | for this **target** CMS | run this command **in Core-CMS** |
     | - | - |
@@ -32,7 +35,7 @@ Within a CMS* install Core-Styles at a specific branch (or commit or tag).
 
 #### To Revert Changes
 
-To undo your testing of Core-Styles in Core-CMS:
+To undo your testing of [Core-Styles] in a client repo:
 
 1. Install Core-Styles as it was before your install e.g.\
     `npm install --save @tacc/core-styles@2.17.0`
