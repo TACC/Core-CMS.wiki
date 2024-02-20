@@ -1,1 +1,1 @@
-Migrated to [TACC/Core-Styles: Locally Develop with Client Codebase Simultaneously](https://github.com/TACC/Core-Styles/wiki/Locally-Develop-with-Client-Codebase-Simultaneously).
+Migrated to [TACC/Core-Styles: Develop with Client Codebase Simultaneously](https://github.com/TACC/Core-Styles/wiki/Develop-with-Client-Codebase-Simultaneously).
