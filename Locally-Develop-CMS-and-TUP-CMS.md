@@ -1,13 +1,24 @@
 ## Overview
 
-In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local CMS image.
+In [Core-CMS] make changes. Build a CMS image. In client repo, use the CMS image snapshot.
 
 ## Steps
 
 [tup-ui]: https://github.com/TACC/tup-ui/
 [core-cms]: https://github.com/TACC/Core-CMS
+[core-cms-custom]: https://github.com/TACC/Core-CMS-Custom
 
-### TACC/Core-CMS
+### First, In [Core-CMS] Clone
+
+Build and save a CMS container image.
+
+<details><summary><strong>Build a CMS Image Remotely</strong> (Requires Access)</summary>
+
+Follow [(internal) How To Docs - How To Build & Deploy a CMS Website - Core-CMS](https://tacc-main.atlassian.net/wiki/x/YAVv).
+
+</details>
+
+<details><summary><strong>Build a CMS Image Locally</strong> (More Steps)</summary>
 
 > **Note**
 > If another CMS container is running, shut it down.
@@ -26,9 +37,15 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
     <sub>You may choose any name you would like for `__LOCAL_TAG_NAME__`.</sub>
 7. `docker-compose -f docker-compose.dev.yml stop`
 
-<sup>The container snapshot steps are a streamlined version of [(internal) How to Create Docker Image from Local Container](https://confluence.tacc.utexas.edu/x/FgDbDQ).</sup>
+<sup>The container snapshot steps are a streamlined version of [(internal) How to Create Docker Image from Local Container](https://tacc-main.atlassian.net/wiki/x/qRlv).</sup>
 
-### TACC/tup-ui
+</details>
+
+### Then, In Client Repo Clone
+
+Use the CMS container image.
+
+#### [TUP-UI]
 
 > **Note**
 > If another CMS container is running, shut it down.
@@ -38,4 +55,12 @@ In [Core-CMS] make changes. Snapshot the container. In [TUP-UI], use the local C
     <sub>Or the tag name of any other image you want to test.</sub>
 10. `docker-compose -f apps/tup-cms/docker-compose.dev.yml build --no-cache`
 11. `npx nx serve tup-cms`
-12. Verify your change is present on your tup-ui.
+12. Verify your change is present.
+
+#### [Core-CMS-Custom]
+
+Undocumented.
+
+#### a Different Client of [Core-CMS]
+
+Refer to client repo documentation.
