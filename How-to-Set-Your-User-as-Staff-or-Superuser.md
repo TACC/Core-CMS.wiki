@@ -47,4 +47,5 @@ After a user logs in via Portal, they cannot immediately login to CMS. Their use
 ### Related
 
 - [TACC/Core-Portal: How to Set Your User as Staff or Superuser](https://github.com/TACC/Core-Portal/wiki/How-to-Set-Your-User-as-Staff-or-Superuser)
+- [DesignSafe-CI/portal: How to Set Your User as Staff or Superuser](https://github.com/DesignSafe-CI/portal/wiki/How-to-Set-Your-User-as-Staff-or-Superuser)
 - [Confluence: CMS Setup & Configuration](https://confluence.tacc.utexas.edu/pages/viewpage.action?pageId=61833231)
