@@ -6,10 +6,6 @@
     2. If so, a blog is already installed and active.
     3. Proceed to next step to check whether blog is configured.
 
-    <br />
-
-    > ﹡ In same column where Home page has 🏠. icon.
-
     </details>
 
 2. <details><summary>(Optional) Check whether blog is already configured.</summary>
