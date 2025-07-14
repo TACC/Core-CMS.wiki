@@ -21,11 +21,11 @@
 
     </details>
 
-3. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/v4.2.1/taccsite_cms/settings_custom.example.py#L137-L186) to your `taccsite_cms/settings_local.py`.
+3. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/v4.34.0/taccsite_cms/settings_custom.example.py#L104-L113) to your `taccsite_cms/settings_custom.py`.
 
-4. Add [`taggit_autosuggest` URLs](https://github.com/TACC/Core-CMS/blob/v4.2.1/taccsite_cms/settings_custom.example.py#L156C1-L161C2) to your `taccsite_cms/url_custom.py`.
+4. Add [`taggit_autosuggest` URLs](https://github.com/TACC/Core-CMS/blob/v4.34.0/taccsite_cms/urls_custom.example.py#L8-L92) to your `taccsite_cms/url_custom.py`.
 
-5. Restart server (if not already restarted by having edited `settings_local.py`).²
+5. Restart server (if not already restarted automatically after having edited `settings_custom.py`).²
 
 6. <details><summary>Run migrations for the <code>djangocms_blog</code> app.¹</summary>
 
