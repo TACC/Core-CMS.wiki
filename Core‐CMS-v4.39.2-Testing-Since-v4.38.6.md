@@ -14,6 +14,8 @@ How to test [`v4.39.2-rc3` since `v4.38.6`](https://github.com/TACC/Core-CMS/com
 2. [Header Logo Accessibility](https://github.com/TACC/Core-CMS/pull/1089/changes/3572c8ca)
     - Link `title` attribute is like "APCD (All-Payer Claims Database) Homepage".
     - Image `alt` attribute is like "APCD (All-Payer Claims Database) Logo".
+3. Link color is brighter.\
+   (for better contrast with text to achieve ADA compliance)
 
 ### Regression
 
