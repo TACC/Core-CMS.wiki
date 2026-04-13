@@ -2,6 +2,8 @@
 
 How to test [`v4.39.2-rc3` since `v4.38.6`](https://github.com/TACC/Core-CMS/compare/v4.38.6...v4.39.2-rc3).
 
+<sup>Includes consequential changes from [Core-Styles `v2.56.0` since `v2.53.3`](https://github.com/TACC/Core-Styles/compare/v2.53.3...v2.56.0).</sup>
+
 ## Required
 
 ### Fixes
@@ -14,7 +16,7 @@ How to test [`v4.39.2-rc3` since `v4.38.6`](https://github.com/TACC/Core-CMS/com
 2. [Header Logo Accessibility](https://github.com/TACC/Core-CMS/pull/1089/changes/3572c8ca)
     - Link `title` attribute is like "APCD (All-Payer Claims Database) Homepage".
     - Image `alt` attribute is like "APCD (All-Payer Claims Database) Logo".
-3. Link color is brighter.\
+3. [Link Color Brighter](https://github.com/TACC/Core-Styles/pull/590)\
    (for better contrast with text to achieve ADA compliance)
 
 ### Regression
