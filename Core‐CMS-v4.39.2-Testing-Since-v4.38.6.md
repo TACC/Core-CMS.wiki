@@ -1,3 +1,7 @@
+## Scope
+
+How to test [`v4.39.2-rc3` since `v4.38.6`](https://github.com/TACC/Core-CMS/compare/v4.38.6...v4.39.2-rc3).
+
 ## Required
 
 ### Fixes
