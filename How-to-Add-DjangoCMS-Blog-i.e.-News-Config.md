@@ -1,3 +1,18 @@
+# Add Blog Automatically
+
+> [!TIP]
+> Do it this way. If it doesn't work (rare), then fix/debug via "Add Blog Manually".
+
+1. Include [`BLOG_AUTO_` settings](https://github.com/TACC/Core-CMS/blob/v4.39.2/taccsite_cms/settings/settings_custom.example.py#L101-L110) in a website's custom settings.
+2. Deploy CMS with new settings.
+3. Open website; open News page.
+4. (if Blog menu is missing) Restart server (or re-deploy).
+
+# Add Blog Manually
+
+> [!WARNING]
+> These steps are more for fixing or debugging "Add Blog Automatically".
+
 ## Steps
 
 > This document assumes `djangocms-blog` is already installed with one config.
