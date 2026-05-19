@@ -21,13 +21,15 @@
 
     </details>
 
-3. Add ["NEWS / BLOG" settings](https://github.com/TACC/Core-CMS/blob/v4.34.0/taccsite_cms/settings_custom.example.py#L104-L113) to your `taccsite_cms/settings_custom.py`.
+3. Add [`DJANGOCMS_BLOG` settings](https://github.com/TACC/Core-CMS/blob/v4.39.2/taccsite_cms/settings/settings_custom.example.py#L101-L110) to project's CMS `settings_custom.py`.
 
-4. Add [`taggit_autosuggest` URLs](https://github.com/TACC/Core-CMS/blob/v4.34.0/taccsite_cms/urls_custom.example.py#L8-L92) to your `taccsite_cms/url_custom.py`.
+4. Add [`DJANGOCMS_BLOG` URL suite](https://github.com/TACC/Core-CMS/blob/v4.39.2/taccsite_cms/urls_custom.example.py#L8-L9) to project's CMS `url_custom.py`.
 
-5. Restart server (if not already restarted automatically after having edited `settings_custom.py`).²
+5. Add [`DJANGOCMS_BLOG` app suite](https://github.com/TACC/Core-CMS/blob/v4.39.2/taccsite_cms/custom_app_settings.example.py#L6-L11) to project's CMS `custom_app_settings.py`.
 
-6. <details><summary>Run migrations for the <code>djangocms_blog</code> app.¹</summary>
+6. Restart server (if not already restarted automatically after having edited `settings_custom.py`).²
+
+7. <details><summary>Run migrations for the <code>djangocms_blog</code> app.¹</summary>
 
     `docker exec -it core_cms sh -c "python manage.py migrate"`
 
@@ -43,7 +45,7 @@
 
     </details>
 
-7. <details><summary>Confirm <code>djangocms_blog</code> app is now installed.</summary>
+8. <details><summary>Confirm <code>djangocms_blog</code> app is now installed.</summary>
 
     1. Open CMS Administation UI. Section "DJANGO CMS BLOG" exists?
 
@@ -51,9 +53,9 @@
 
     </details>
 
-8. If `settings_local.py` has `BLOG_AUTO_SETUP = True`, then skip to step 12.
+9. If `settings_local.py` has `BLOG_AUTO_SETUP = True`, then skip to step 12.
 
-9. <details><summary>Add Blog config i.e. "apphook" config.</summary>
+10. <details><summary>Add Blog config i.e. "apphook" config.</summary>
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS BLOG", add a Blog config.
@@ -65,7 +67,7 @@
 
     </details>
 
-10. <details><summary>Add Blog instance i.e. "apphook" to a Page.</summary>
+11. <details><summary>Add Blog instance i.e. "apphook" to a Page.</summary>
 
     1. Open CMS Administation UI.
     2. In section "DJANGO CMS", add a Page.
@@ -88,7 +90,7 @@
 
     </details>
 
-11. <details><summary>(Optional) Confirm Blog is configured i.e. "apphooks" are in place.</summary>
+12. <details><summary>(Optional) Confirm Blog is configured i.e. "apphooks" are in place.</summary>
 
     __`python3 manage.py cms list apphooks`__
 
@@ -98,7 +100,7 @@
 
     </details>
 
-12. <details><summary>Confirm <code>djangocms_blog</code> app is now installed and active.</summary>
+13. <details><summary>Confirm <code>djangocms_blog</code> app is now installed and active.</summary>
 
     1. Open CMS Pages admin UI. Blog/News page has 🧩. icon?﹡
     2. Open Blog/News page while logged in. Admin toolbar has "Blog" link?
@@ -110,7 +112,7 @@
 
     </details>
 
-13. <details><summary>Confirm new Blog instance is working.</summary>
+14. <details><summary>Confirm new Blog instance is working.</summary>
 
     1. Add and publish an article. Article shows up on new page?
     2. Open new page while logged in. Page shows "No articles found"?
